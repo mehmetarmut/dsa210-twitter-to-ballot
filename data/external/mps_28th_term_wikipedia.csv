@@ -11,9 +11,9 @@ Adana,Sadullah Kısacık
 Adana,Ayhan Barut
 Adana,Muharrem Varlı
 Adana,Ayşe Sibel Ersoy
-Adana,Ayyüce Türkeş
+Adana,Ayyüce Türkeş Taş
 Adana,Bilal Bilici
-Adana,Tülay Hatimoğulları
+Adana,Tülay Hatimoğulları Oruç
 Adıyaman,Resul Kurt
 Adıyaman,İshak Şan
 Adıyaman,Mustafa Alkayış
@@ -36,13 +36,13 @@ Aksaray,Turan Yaldır
 Amasya,Haluk İpek
 Amasya,Hasan Çilez
 Amasya,Reşat Karagöz
-Ankara (I),Gamze Taşcıer
+Ankara (I),Gamze Taşçıer
 Ankara (I),Deniz Demir
 Ankara (I),Okan Konuralp
 Ankara (I),Sadullah Ergin
 Ankara (I),Mustafa Nedim Yamalı
 Ankara (I),Aliye Timisi Ersever
-Ankara (I),Tuğrul Türkeş
+Ankara (I),Yıldırım Tuğrul Türkeş
 Ankara (I),Jülide Sarıeroğlu
 Ankara (I),Murat Alparslan
 Ankara (I),Zehranur Aydemir
@@ -88,7 +88,7 @@ Antalya,Abdurrahman Başkan
 Antalya,Hilmi Durgun
 Antalya,Uğur Poyraz
 Antalya,Aykut Kaya
-Antalya,Saruhan Oluç
+Antalya,Hakkı Saruhan Oruç
 Ardahan,Kaan Koç
 Ardahan,Özgür Erdem İncesu
 Artvin,Faruk Çelik
@@ -132,7 +132,7 @@ Bolu,İsmail Akgül
 Burdur,Adem Korkmaz
 Burdur,Mustafa Oğuz
 Burdur,İzzet Akbulut
-Bursa (I),Efkan Âlâ
+Bursa (I),Efkan Ala
 Bursa (I),Refik Özen
 Bursa (I),Ahmet Kılıç
 Bursa (I),Emine Yavuz Gözgeç
@@ -171,16 +171,16 @@ Denizli,Sema Silkin Ün
 Denizli,Yasin Öztürk
 Diyarbakır,Berdan Öztürk
 Diyarbakır,Halide Türkoğlu
-Diyarbakır,Cengiz Çandar
+Diyarbakır,Osman Cengiz Çandar
 Diyarbakır,Adalet Kaya
 Diyarbakır,Serhat Eren
 Diyarbakır,Sevilay Çelenk Özen
 Diyarbakır,Mehmet Kamaç
 Diyarbakır,Ceylan Akça Cupolo
-Diyarbakır,Galip Ensarioğlu
+Diyarbakır,Mehmet Galip Ensarioğlu
 Diyarbakır,Mehmet Sait Yaz
 Diyarbakır,Suna Kepolu Ataman
-Diyarbakır,Sezgin Tanrıkulu
+Diyarbakır,Mustafa Sezgin Tanrıkulu
 Düzce,Ayşe Keşir
 Düzce,Ercan Öztürk
 Düzce,Talih Özcan
@@ -228,7 +228,7 @@ Giresun,Ertuğrul Gazi Konal
 Gümüşhane,Celalettin Köse
 Gümüşhane,Musa Küçük
 Hakkâri,Vezir Coşkun Parlak
-Hakkâri,Öznur Bartın
+Hakkâri,Öznur Bartin
 Hakkâri,Onur Düşünmez
 Hatay,Adem Yeşildal
 Hatay,Abdulkadir Özel
@@ -240,19 +240,19 @@ Hatay,Servet Mullaoğlu
 Hatay,Necmettin Çalışkan
 Hatay,Lütfi Kaşıkçı
 Hatay,Adnan Şefik Çirkin
-Hatay,Can Atalay
+Hatay,Şerafettin Can Atalay
 Iğdır,Cantürk Alagöz
 Iğdır,Yılmaz Hun
 Isparta,Mehmet Uğur Gökgöz
 Isparta,Osman Zabun
-Isparta,Yalım Halıcı
+Isparta,Hikmet Yalım Halıcı
 Isparta,Hasan Basri Sönmez
 İstanbul (I),Murat Kurum
 İstanbul (I),Erkan Kandemir
 İstanbul (I),Hasan Turan
 İstanbul (I),Müşerref Pervin Tuba Durgut
 İstanbul (I),Hulusi Şentürk
-İstanbul (I),Hulki Cevizoğlu
+İstanbul (I),Mustafa Hulki Cevizoğlu
 İstanbul (I),Tuğba Işık Ercan
 İstanbul (I),İsmail Erdem
 İstanbul (I),Yahya Çelik
@@ -275,12 +275,12 @@ Isparta,Hasan Basri Sönmez
 İstanbul (I),Suat Özçağdaş
 İstanbul (I),Nimet Özdemir
 İstanbul (I),Burak Akburak
-İstanbul (I),Cihan Paçacı
-İstanbul (I),Semih Yalçın
+İstanbul (I),Mustafa Cihan Paçacı
+İstanbul (I),Edip Semih Yalçın
 İstanbul (I),İzzet Ulvi Yönter
 İstanbul (I),Sırrı Süreyya Önder
-İstanbul (I),Kezban Konukçu
-İstanbul (I),Sera Kadıgil
+İstanbul (I),Keziban Konukcu Kok
+İstanbul (I),Saliha Sera Kadıgil
 İstanbul (I),Suat Pamukçu
 İstanbul (II),Süleyman Soylu
 İstanbul (II),Halit Yerebakan
@@ -297,18 +297,18 @@ Isparta,Hasan Basri Sönmez
 İstanbul (II),Namık Tan
 İstanbul (II),Yunus Emre
 İstanbul (II),Gökan Zeybek
-İstanbul (II),Enis Berberoğlu
+İstanbul (II),Kadri Enis Berberoğlu
 İstanbul (II),Yüksel Mansur Kılınç
 İstanbul (II),Mustafa Kaya
 İstanbul (II),İsa Mesih Şahin
 İstanbul (II),Evrim Rızvanoğlu
-İstanbul (II),Buğra Kavuncu
-İstanbul (II),Salim Ensarioğlu
+İstanbul (II),Mehmet Satuk Buğra Kavuncu
+İstanbul (II),Mehmet Salim Ensarioğlu
 İstanbul (II),Cengiz Çiçek
 İstanbul (II),Özgül Saki
 İstanbul (II),Celal Adan
 İstanbul (II),Ahmet Şık
-İstanbul (II),Fatih Erbakan
+İstanbul (II),Muhammed Ali Fatih Erbakan
 İstanbul (III),Numan Kurtulmuş
 İstanbul (III),Özlem Zengin
 İstanbul (III),Cüneyt Yüksel
@@ -346,11 +346,11 @@ Isparta,Hasan Basri Sönmez
 İstanbul (III),Erkan Baş
 İstanbul (III),Doğan Bekin
 İzmir (I),Yüksel Taşkın
-İzmir (I),Tuncay Özkan
+İzmir (I),Ahmet Tuncay Özkan
 İzmir (I),Sevda Erdan Kılıç
 İzmir (I),Murat Bakan
 İzmir (I),Ednan Arslan
-İzmir (I),Seda Kâya Ösen
+İzmir (I),Seda Kaya Ösen
 İzmir (I),Haydar Altıntaş
 İzmir (I),Mehmet Kasapoğlu
 İzmir (I),Mahmut Atilla Kaya
@@ -367,13 +367,13 @@ Isparta,Hasan Basri Sönmez
 İzmir (II),Deniz Yücel
 İzmir (II),Mustafa Bilici
 İzmir (II),Eyyüp Kadir İnan
-İzmir (II),Alpay Özalan
+İzmir (II),Fehmi Alpay Özalan
 İzmir (II),Ceyda Bölünmez Çankırı
 İzmir (II),Yaşar Kırkpınar
 İzmir (II),Tamer Osmanağaoğlu
 İzmir (II),Hüsmen Kırkpınar
 İzmir (II),İbrahim Akın
-Kahramanmaraş,Vahit Kirişci
+Kahramanmaraş,Vahit Kirişçi
 Kahramanmaraş,Ömer Oruç Bilal Debgici
 Kahramanmaraş,Mevlüt Kurt
 Kahramanmaraş,Tuba Köksal
@@ -389,7 +389,7 @@ Karaman,Osman Sağlam
 Karaman,İsmail Atakan Ünver
 Kars,Adem Çalkın
 Kars,İnan Akgün Alp
-Kars,Gülistan Kılıç Koçyiğit
+Kars,Gülüstan Kılıç Koçyiğit
 Kastamonu,Halil Uluay
 Kastamonu,Fatma Serap Ekmekci
 Kastamonu,Hasan Baltacı
@@ -433,7 +433,7 @@ Konya,Selman Özboyacı
 Konya,Meryem Göka
 Konya,Abdullah Ağralı
 Konya,Mehmet Baykan
-Konya,Ziya Altunyaldız
+Konya,Ziya Altunyıldız
 Konya,Latif Selvi
 Konya,Mustafa Hakan Özer
 Konya,Barış Bektaş
@@ -488,7 +488,7 @@ Muğla,Süreyya Öneş Derici
 Muğla,Selçuk Özdağ
 Muğla,Kadem Mete
 Muğla,Yakup Otgöz
-Muğla,Metin Ergun
+Muğla,Metin Ergün
 Muş,Sezai Temelli
 Muş,Sümeyye Boz
 Muş,Mehmet Emin Şimşek
@@ -512,12 +512,12 @@ Rize,Muhammed Avcı
 Rize,Harun Mertoğlu
 Rize,Tahsin Ocaklı
 Sakarya,Lütfi Bayraktar
-Sakarya,Çiğdem Erdoğan
+Sakarya,Çiğdem Erdoğan Atabek
 Sakarya,Ali İnci
 Sakarya,Ertuğrul Kocacık
 Sakarya,Murat Kaya
 Sakarya,Ayça Taşkent
-Sakarya,Muhammed Levent Bülbül
+Sakarya,Muhammet Levent Bülbül
 Sakarya,Ümit Dikbayır
 Samsun,Mehmet Muş
 Samsun,Çiğdem Karaaslan
@@ -539,7 +539,7 @@ Sivas,Rukiye Toy
 Sivas,Ulaş Karasu
 Sivas,Ahmet Özyürek
 Şanlıurfa,Bekir Bozdağ
-Şanlıurfa,Emin Önen
+Şanlıurfa,Abdulkadir Emin Önen
 Şanlıurfa,Abdürrahim Dusak
 Şanlıurfa,Mehmet Ali Cevheri
 Şanlıurfa,Cevahir Asuman Yazmacı
@@ -554,7 +554,7 @@ Sivas,Ahmet Özyürek
 Şanlıurfa,İbrahim Özyavuz
 Şırnak,Nevroz Uysal Aslan
 Şırnak,Mehmet Zeki İrmez
-Şırnak,Ayşegül Doğan
+Şırnak,Ayşegül Doğan Dağlı
 Şırnak,Arslan Tatar
 Tekirdağ,Faik Öztrak
 Tekirdağ,İlhami Özcan Aygun
@@ -563,7 +563,7 @@ Tekirdağ,Nurten Yontar
 Tekirdağ,Mestan Özcan
 Tekirdağ,Gökhan Diktaş
 Tekirdağ,Çiğdem Koncagül
-Tekirdağ,Selcan Taşcı
+Tekirdağ,Selcan Hamşıoğlu
 Tokat,Yusuf Beyazıt
 Tokat,Mustafa Arslan
 Tokat,Cüneyt Aldemir
@@ -583,7 +583,7 @@ Van,Pervin Buldan
 Van,Zülküf Uçar
 Van,Gülcan Kaçmaz Sayyiğit
 Van,Sinan Çiftyürek
-Van,Gülderen Varlı
+Van,Gülderen Varli
 Van,Mahmut Dindar
 Van,Burhan Kayatürk
 Van,Kayhan Türkmenoğlu

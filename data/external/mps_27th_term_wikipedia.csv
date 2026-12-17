@@ -1,0 +1,599 @@
+province,name
+Adana,Jülide Sarıeroğlu
+Adana,Tamer Dağlı
+Adana,Mehmet Şükrü Erdinç
+Adana,Ahmet Zenbilci
+Adana,Abdullah Doğru
+Adana,Ayhan Barut
+Adana,Orhan Sümer
+Adana,Müzeyyen Şevkin
+Adana,Burhanettin Bulut
+Adana,Tülay Hatimoğulları Oruç
+Adana,Kemal Peköz
+Adana,İsmail Koncuk
+Adana,Mehmet Metanet Çulhaoğlu
+Adana,Muharrem Varlı
+Adana,Ayşe Sibel Ersoy
+Adıyaman,Ahmet Aydın
+Adıyaman,İbrahim Halil Fırat
+Adıyaman,Muhammed Fatih Toprak
+Adıyaman,Yakup Taş
+Adıyaman,Abdurrahman Tutdere
+Afyonkarahisar,Veysel Eroğlu
+Afyonkarahisar,Ali Özkaya
+Afyonkarahisar,İbrahim Yurdunuseven
+Afyonkarahisar,Burcu Köksal
+Afyonkarahisar,Mehmet Taytak
+Afyonkarahisar,Gültekin Uysal
+Ağrı,Berdan Öztürk
+Ağrı,Dirayet Taşdemir
+Ağrı,Abdullah Koç
+Ağrı,Ekrem Çelebi
+Aksaray,İlknur İnceöz
+Aksaray,Cengiz Aydoğdu
+Aksaray,Ramazan Kaşlı
+Aksaray,Ayhan Erel
+Amasya,Mustafa Levent Karahocagil
+Amasya,Hasan Çilez
+Amasya,Mustafa Tuncer
+Ankara (I),Tekin Bingöl
+Ankara (I),Levent Gök
+Ankara (I),Ali Haydar Hakverdi
+Ankara (I),Bülent Kuşoğlu
+Ankara (I),Gamze Taşcıer
+Ankara (I),Tuğrul Türkeş
+Ankara (I),Fatih Şahin
+Ankara (I),Yalçın Akdoğan
+Ankara (I),Ali İhsan Arslan
+Ankara (I),Koray Aydın
+Ankara (I),İbrahim Halil Oral
+Ankara (I),Mevlüt Karakaya
+Ankara (I),Filiz Kerestecioğlu
+Ankara (II),Mustafa Destici
+Ankara (II),Lütfiye Selva Çam
+Ankara (II),Emrullah İşler
+Ankara (II),Orhan Yegin
+Ankara (II),Arife Polat Düzgün
+Ankara (II),Zeynep Yıldız
+Ankara (II),Murat Emir
+Ankara (II),Yıldırım Kaya
+Ankara (II),Sadir Durmaz
+Ankara (II),Nevin Taşlıçay
+Ankara (II),Şenol Sunat
+Ankara (III),Naci Bostancı
+Ankara (III),Asuman Erdoğan
+Ankara (III),Nevzat Ceylan
+Ankara (III),Barış Aydın
+Ankara (III),Hacı Turan
+Ankara (III),Haluk Koç
+Ankara (III),Nihat Yeşil
+Ankara (III),Servet Ünsal
+Ankara (III),Yaşar Yıldırım
+Ankara (III),Erkan Haberal
+Ankara (III),Durmuş Yılmaz
+Ankara (III),Ayhan Altıntaş
+Antalya,Mevlüt Çavuşoğlu
+Antalya,Mustafa Köse
+Antalya,Sena Nur Çelik
+Antalya,İbrahim Aydın
+Antalya,Atay Uslu
+Antalya,Kemal Çelik
+Antalya,Deniz Baykal
+Antalya,Çetin Osman Budak
+Antalya,Rafet Zeybek
+Antalya,Aydın Özer
+Antalya,Cavit Arı
+Antalya,Feridun Bahşi
+Antalya,Hasan Subaşı
+Antalya,Tuba Vural Çokal
+Antalya,Abdurrahman Başkan
+Antalya,Kemal Bülbül
+Ardahan,Orhan Atalay
+Ardahan,Öztürk Yılmaz
+Artvin,Ertunç Erkan Balta
+Artvin,Uğur Bayraktutan
+Aydın,Mustafa Savaş
+Aydın,Bekir Kuvvet Erim
+Aydın,Metin Yavuz
+Aydın,Rıza Posacı
+Aydın,Bülent Tezcan
+Aydın,Hüseyin Yıldız
+Aydın,Süleyman Bülbül
+Aydın,Aydın Adnan Sezgin
+Balıkesir,Adil Çelik
+Balıkesir,Belgin Uygur
+Balıkesir,Yavuz Subaşı
+Balıkesir,Mustafa Canbey
+Balıkesir,Pakize Mutlu Aydemir
+Balıkesir,Ahmet Akın
+Balıkesir,Fikret Şahin
+Balıkesir,Ensar Aytekin
+Balıkesir,İsmail Ok
+Bartın,Yılmaz Tunç
+Bartın,Aysu Bankoğlu
+Batman,Feleknas Uca
+Batman,Necdet İpekyüz
+Batman,Ayşe Acar Başaran
+Batman,Mehmet Ruştu Tiryaki
+Batman,Ziver Özdemir
+Bayburt,Fetani Battal
+Bilecik,Selim Yağcı
+Bilecik,Yaşar Tüzün
+Bingöl,Cevdet Yılmaz
+Bingöl,Feyzi Berdibek
+Bingöl,Erdal Aydemir
+Bitlis,Cemal Taşar
+Bitlis,Vahit Kiler
+Bitlis,Mahmut Celadet Gaydalı
+Bolu,Arzu Aydın
+Bolu,Fehmi Küpçü
+Bolu,Tanju Özcan
+Burdur,Bayram Özçelik
+Burdur,Yasin Uğur
+Burdur,Mehmet Göker
+Bursa (I),Hakan Çavuşoğlu
+Bursa (I),Mustafa Esgin
+Bursa (I),Refik Özen
+Bursa (I),Emine Yavuz Gözgeç
+Bursa (I),Ahmet Kılıç
+Bursa (I),Lale Karabıyık
+Bursa (I),Erkan Aydın
+Bursa (I),Nurhayat Altaca Kayışoğlu
+Bursa (I),İsmail Tatlıoğlu
+Bursa (I),İsmet Büyükataman
+Bursa (II),Efkan Âlâ
+Bursa (II),Osman Mesten
+Bursa (II),Vildan Yılmaz Gürel
+Bursa (II),Zafer Işık
+Bursa (II),Muhammet Müfit Aydın
+Bursa (II),Atilla Ödünç
+Bursa (II),Orhan Sarıbal
+Bursa (II),Yüksel Özkan
+Bursa (II),Hidayet Vahapoğlu
+Bursa (II),Ahmet Kamil Erozan
+Çanakkale,Bülent Turan
+Çanakkale,Jülide İskenderoğlu
+Çanakkale,Muharrem Erkek
+Çanakkale,Özgür Ceylan
+Çankırı,Muhammet Emin Akbaşoğlu
+Çankırı,Salim Çivitcioğlu
+Çorum,Ahmet Sami Ceylan
+Çorum,Oğuzhan Kaya
+Çorum,Erol Kavuncu
+Çorum,Tufan Köse
+Denizli,Cahit Özkan
+Denizli,Şahin Tin
+Denizli,Ahmet Yıldız
+Denizli,Nilgün Ök
+Denizli,Gülizar Biçer Karaca
+Denizli,Kazım Arslan
+Denizli,Teoman Sancar
+Denizli,Yasin Öztürk
+Diyarbakır,Adnan Selçuk Mızraklı
+Diyarbakır,Salihe Aydeniz
+Diyarbakır,İmam Taşçıer
+Diyarbakır,Remziye Tosun
+Diyarbakır,Hişyar Özsoy
+Diyarbakır,Semra Güzel
+Diyarbakır,Garo Paylan
+Diyarbakır,Dersim Dağ
+Diyarbakır,Musa Farisoğulları
+Diyarbakır,Mehdi Eker
+Diyarbakır,Ebubekir Bal
+Diyarbakır,Oya Eronat
+Düzce,Fahri Çakır
+Düzce,Ayşe Keşir
+Düzce,Ümit Yılmaz
+Edirne,Okan Gaytancıoğlu
+Edirne,Erdin Bircan
+Edirne,Fatma Aksal
+Edirne,Orhan Çakırlar
+Elazığ,Metin Bulut
+Elazığ,Sermin Balık
+Elazığ,Tolga Ağar
+Elazığ,Zülfü Demirbağ
+Elazığ,Gürsel Erol
+Erzincan,Süleyman Karaman
+Erzincan,Burhan Çakır
+Erzurum,Recep Akdağ
+Erzurum,Zehra Taşkesenlioğlu
+Erzurum,Selami Altınok
+Erzurum,İbrahim Aydemir
+Erzurum,Muhammet Naci Cinisli
+Eskişehir,Nabi Avcı
+Eskişehir,Harun Karacan
+Eskişehir,Emine Nur Günay
+Eskişehir,Utku Çakırözer
+Eskişehir,Jale Nur Süllü
+Eskişehir,Arslan Kabukcuoğlu
+Eskişehir,Metin Nurullah Sazak
+Gaziantep,Abdulhamit Gül
+Gaziantep,Ahmet Uzer
+Gaziantep,Mehmet Erdoğan
+Gaziantep,Abdullah Nejat Koçer
+Gaziantep,Derya Bakbak
+Gaziantep,Ali Şahin
+Gaziantep,Müslüm Yüksel
+Gaziantep,Mehmet Sait Kirazoğlu
+Gaziantep,Bayram Yılmazkaya
+Gaziantep,İrfan Kaplan
+Gaziantep,Ali Muhittin Taşdoğan
+Gaziantep,Sermet Atay
+Gaziantep,Mahmut Toğrul
+Gaziantep,İmam Hüseyin Filiz
+Giresun,Cemal Öztürk
+Giresun,Kadir Aydın
+Giresun,Sabri Öztürk
+Giresun,Necati Tığlı
+Gümüşhane,Hacı Osman Akgül
+Gümüşhane,Cihan Pektaş
+Hakkâri,Leyla Güven
+Hakkâri,Sait Dede
+Hakkâri,Husret Dinç
+Hatay,Hacı Bayram Türkoğlu
+Hatay,Hüseyin Yayman
+Hatay,Abdulkadir Özel
+Hatay,Hüseyin Şanverdi
+Hatay,Sabahat Özgürsoy Çelik
+Hatay,Mehmet Güzelmansur
+Hatay,Suzan Şahin
+Hatay,Serkan Topal
+Hatay,İsmet Tokdemir
+Hatay,Lütfi Kaşıkçı
+Hatay,Barış Atay
+Iğdır,Habip Eksik
+Iğdır,Yaşar Karadağ
+Isparta,Süreyya Sadi Bilgiç
+Isparta,Recep Özel
+Isparta,Mehmet Uğur Gökgöz
+Isparta,Aylin Cesur
+İstanbul (I),Berat Albayrak
+İstanbul (I),Nurettin Canikli
+İstanbul (I),Mustafa Ataş
+İstanbul (I),Erol Kaya
+İstanbul (I),Vedat Demiröz
+İstanbul (I),Ravza Kavakcı Kan
+İstanbul (I),Osman Boyraz
+İstanbul (I),İsmet Uçma
+İstanbul (I),Mihrimah Belma Satır
+İstanbul (I),Ahmet Berat Çonkar
+İstanbul (I),Hulusi Şentürk
+İstanbul (I),Müşerref Pervin Tuba Durgut
+İstanbul (I),Eyüp Özsoy
+İstanbul (I),Serkan Bayram
+İstanbul (I),Fatih Süleyman Denizolgun
+İstanbul (I),İbrahim Kaboğlu
+İstanbul (I),Akif Hamzaçebi
+İstanbul (I),Gamze Akkuş İlgezdi
+İstanbul (I),Onursal Adıgüzel
+İstanbul (I),Fethi Açıkel
+İstanbul (I),Gürsel Tekin
+İstanbul (I),İlhan Kesici
+İstanbul (I),Oğuz Kaan Salıcı
+İstanbul (I),Mahmut Tanal
+İstanbul (I),Saliha Sera Kadıgil Sütlü
+İstanbul (I),Pervin Buldan
+İstanbul (I),Musa Piroğlu
+İstanbul (I),Erol Katırcıoğlu
+İstanbul (I),Erkan Baş
+İstanbul (I),Hayrettin Nuhoğlu
+İstanbul (I),Ahmet Çelik
+İstanbul (I),Yavuz Ağıralioğlu
+İstanbul (I),Semih Yalçın
+İstanbul (I),İzzet Ulvi Yönter
+İstanbul (I),Bülent Karataş
+İstanbul (II),Süleyman Soylu
+İstanbul (II),Fatma Betül Sayan Kaya
+İstanbul (II),Volkan Bozkır
+İstanbul (II),Abdullah Güler
+İstanbul (II),Hasan Turan
+İstanbul (II),Serap Yaşar
+İstanbul (II),Aziz Babuşcu
+İstanbul (II),Şirin Ünal
+İstanbul (II),Canan Kalsın
+İstanbul (II),Ahmet Hamdi Çamlı
+İstanbul (II),Markar Esayan
+İstanbul (II),Mustafa Demir
+İstanbul (II),İffet Polat
+İstanbul (II),Enis Berberoğlu
+İstanbul (II),Aykut Erdoğdu
+İstanbul (II),Ünal Çeviköz
+İstanbul (II),Sezgin Tanrıkulu
+İstanbul (II),Yüksel Mansur Kılınç
+İstanbul (II),Yunus Emre
+İstanbul (II),Gökan Zeybek
+İstanbul (II),Ali Şeker
+İstanbul (II),Ahmet Şık
+İstanbul (II),Oya Ersoy
+İstanbul (II),Hüda Kaya
+İstanbul (II),Celal Adan
+İstanbul (II),Cemal Çetin
+İstanbul (II),Ümit Özdağ
+İstanbul (II),Fatih Mehmet Şeker
+İstanbul (III),Numan Kurtulmuş
+İstanbul (III),Mehmet Muş
+İstanbul (III),Akif Çağatay Kılıç
+İstanbul (III),Mehmet Doğan Kubat
+İstanbul (III),Tülay Kaynarca
+İstanbul (III),Halis Dalkılıç
+İstanbul (III),Emine Sare Aydın
+İstanbul (III),Nevzat Şatıroğlu
+İstanbul (III),Zafer Sırakaya
+İstanbul (III),Rümeysa Kadak
+İstanbul (III),Ahmet Mücahit Arınç
+İstanbul (III),Mustafa Yeneroğlu
+İstanbul (III),Erkan Kandemir
+İstanbul (III),Şamil Ayrım
+İstanbul (III),Alev Dedegil
+İstanbul (III),Engin Altay
+İstanbul (III),Erdoğan Toprak
+İstanbul (III),Mehmet Bekaroğlu
+İstanbul (III),Zeynel Emre
+İstanbul (III),Sibel Özdemir
+İstanbul (III),Özgür Karabat
+İstanbul (III),Turan Aydoğan
+İstanbul (III),Emine Gülizar Emecan
+İstanbul (III),Cihangir İslam
+İstanbul (III),Zeynel Özen
+İstanbul (III),Dilşat Canbaz Kaya
+İstanbul (III),Saruhan Oluç
+İstanbul (III),Ali Kenanoğlu
+İstanbul (III),Züleyha Gülüm
+İstanbul (III),Feti Yıldız
+İstanbul (III),İsmail Faruk Aksu
+İstanbul (III),Arzu Erdem
+İstanbul (III),Ahat Andican
+İstanbul (III),Ümit Beyaz
+İstanbul (III),Hayati Arkaz
+İzmir (I),Tuncay Özkan
+İzmir (I),Murat Bakan
+İzmir (I),Özcan Purçu
+İzmir (I),Kani Beko
+İzmir (I),Mehmet Ali Çelebi
+İzmir (I),Tacettin Bayır
+İzmir (I),Ednan Arslan
+İzmir (I),Binali Yıldırım
+İzmir (I),Mahmut Atilla Kaya
+İzmir (I),Ceyda Bölünmez Çankırı
+İzmir (I),Cemal Bekle
+İzmir (I),Serpil Kemalbay
+İzmir (I),Müsavat Dervişoğlu
+İzmir (I),Hasan Kalyoncu
+İzmir (II),Kemal Kılıçdaroğlu
+İzmir (II),Selin Sayek Böke
+İzmir (II),Kamil Okyay Sındır
+İzmir (II),Atila Sertel
+İzmir (II),Sevda Erdan Kılıç
+İzmir (II),Mahir Polat
+İzmir (II),Bedri Serter
+İzmir (II),Hamza Dağ
+İzmir (II),Alpay Özalan
+İzmir (II),Necip Nasır
+İzmir (II),Yaşar Kırkpınar
+İzmir (II),Aytun Çıray
+İzmir (II),Murat Çepni
+İzmir (II),Tamer Osmanağaoğlu
+Kahramanmaraş,Mahir Ünal
+Kahramanmaraş,Ahmet Özdemir
+Kahramanmaraş,Celalettin Güvenç
+Kahramanmaraş,İmran Kılıç
+Kahramanmaraş,Mehmet Cihat Sezal
+Kahramanmaraş,Habibe Öçal
+Kahramanmaraş,Sefer Aycan
+Kahramanmaraş,Ali Öztunç
+Karabük,Cumhur Ünal
+Karabük,Niyazi Güneş
+Karabük,Hüseyin Avni Aksoy
+Karaman,Recep Şeker
+Karaman,İsmail Atakan Ünver
+Kars,Ahmet Arslan
+Kars,Yunus Kılıç
+Kars,Ayhan Bilgen
+Kastamonu,Hakkı Köylü
+Kastamonu,Metin Çelik
+Kastamonu,Hasan Baltacı
+Kayseri,Mehmet Özhaseki
+Kayseri,Mustafa Elitaş
+Kayseri,Taner Yıldız
+Kayseri,İsmail Emrah Karayel
+Kayseri,İsmail Tamer
+Kayseri,Hülya Nergis
+Kayseri,İsmail Özdemir
+Kayseri,Mustafa Baki Ersoy
+Kayseri,Çetin Arık
+Kayseri,Dursun Ataş
+Kırıkkale,Ramazan Can
+Kırıkkale,Halil Öztürk
+Kırıkkale,Ahmet Önal
+Kırklareli,Türabi Kayan
+Kırklareli,Vecdi Gündoğdu
+Kırklareli,Selahattin Minsolmaz
+Kırşehir,Mustafa Kendirli
+Kırşehir,Metin İlhan
+Kilis,Mustafa Hilmi Dülger
+Kilis,Ahmet Salih Dal
+Kocaeli,Fikri Işık
+Kocaeli,İlyas Şeker
+Kocaeli,Radiye Sezer Katırcıoğlu
+Kocaeli,Mehmet Akif Yılmaz
+Kocaeli,Sami Çakır
+Kocaeli,Cemil Yaman
+Kocaeli,Emine Zeybek
+Kocaeli,Fatma Kaplan Hürriyet
+Kocaeli,Haydar Akar
+Kocaeli,Tahsin Tarhan
+Kocaeli,Saffet Sancaklı
+Kocaeli,Lütfü Türkkan
+Kocaeli,Ömer Faruk Gergerlioğlu
+Konya,Ahmet Sorgun
+Konya,Tahir Akyürek
+Konya,Orhan Erdem
+Konya,Leyla Şahin Usta
+Konya,Ziya Altunyaldız
+Konya,Hacı Ahmet Özdemir
+Konya,Gülay Samancı
+Konya,Abdullah Ağralı
+Konya,Selman Özboyacı
+Konya,Halil Etyemez
+Konya,Mustafa Kalaycı
+Konya,Esin Kara
+Konya,Abdüllatif Şener
+Konya,Abdulkadir Karaduman
+Konya,Fahrettin Yokuş
+Kütahya,Ahmet Tan
+Kütahya,İshak Gazel
+Kütahya,Ceyda Çetin Erenler
+Kütahya,Ahmet Erbaş
+Kütahya,Ali Fazıl Kasap
+Malatya,Bülent Tüfenkci
+Malatya,Öznur Çalık
+Malatya,Ahmet Çakır
+Malatya,Hakan Kahtalı
+Malatya,Veli Ağbaba
+Malatya,Mehmet Celal Fendoğlu
+Manisa,Murat Baybatur
+Manisa,Uğur Aydemir
+Manisa,İsmail Bilen
+Manisa,Semra Kaplan Kıvırcık
+Manisa,Mehmet Ali Özkan
+Manisa,Özgür Özel
+Manisa,Ahmet Vehbi Bakırlıoğlu
+Manisa,Bekir Başevirgen
+Manisa,Tamer Akkal
+Manisa,Erkan Akçay
+Mardin,Mithat Sancar
+Mardin,Pero Dundar
+Mardin,Ebru Günay
+Mardin,Tuma Çelik
+Mardin,Şeyhmus Dinçel
+Mardin,Cengiz Demirkaya
+Mersin,Lütfi Elvan
+Mersin,Ali Cumhur Taşkın
+Mersin,Zeynep Gül Yılmaz
+Mersin,Hacı Özkan
+Mersin,Cengiz Gökçel
+Mersin,Alpay Antmen
+Mersin,Ali Mahir Başarır
+Mersin,Fatma Kurtulan
+Mersin,Rıdvan Turan
+Mersin,Behiç Çelik
+Mersin,Zeki Hakan Sıdalı
+Mersin,Olcay Kılavuz
+Mersin,Baki Şimşek
+Muğla,Mürsel Alban
+Muğla,Suat Özcan
+Muğla,Burak Erbay
+Muğla,Süleyman Girgin
+Muğla,Mehmet Yavuz Demir
+Muğla,Yelda Erol Gökcan
+Muğla,Metin Ergun
+Muş,Gülüstan Kılıç Koçyiğit
+Muş,Mensur Işık
+Muş,Şevin Coşkun
+Muş,Mehmet Emin Şimşek
+Nevşehir,Mustafa Açıkgöz
+Nevşehir,Yücel Menekşe
+Nevşehir,Faruk Sarıaslan
+Niğde,Yavuz Ergun
+Niğde,Selim Gültekin
+Niğde,Ömer Fethi Gürer
+Ordu,Şenel Yediyıldız
+Ordu,Ergün Taşcı
+Ordu,Metin Gündoğdu
+Ordu,Seyit Torun
+Ordu,Mustafa Adıgüzel
+Ordu,Cemal Enginyurt
+Osmaniye,Mücahit Durmuşoğlu
+Osmaniye,İsmail Kaya
+Osmaniye,Devlet Bahçeli
+Osmaniye,Baha Ünlü
+Rize,Hayati Yazıcı
+Rize,Osman Aşkın Bak
+Rize,Muhammed Avcı
+Sakarya,Ali İhsan Yavuz
+Sakarya,Recep Uncuoğlu
+Sakarya,Kenan Sofuoğlu
+Sakarya,Çiğdem Erdoğan Atabek
+Sakarya,Engin Özkoç
+Sakarya,Muhammed Levent Bülbül
+Sakarya,Ümit Dikbayır
+Samsun,Ahmet Demircan
+Samsun,Yusuf Ziya Yılmaz
+Samsun,Çiğdem Karaaslan
+Samsun,Fuat Köktaş
+Samsun,Orhan Kırcalı
+Samsun,Kemal Zeybek
+Samsun,Neslihan Hancıoğlu
+Samsun,Erhan Usta
+Samsun,Bedri Yaşar
+Siirt,Meral Danış Beştaş
+Siirt,Sıdık Taş
+Siirt,Osman Ören
+Sinop,Nazım Maviş
+Sinop,Barış Karadeniz
+Sivas,İsmet Yılmaz
+Sivas,Mehmet Habib Soluk
+Sivas,Semiha Ekinci
+Sivas,Ahmet Özyürek
+Sivas,Ulaş Karasu
+Şanlıurfa,Ahmet Eşref Fakıbaba
+Şanlıurfa,Mehmet Kasım Gülpınar
+Şanlıurfa,Halil Özcan
+Şanlıurfa,Zemzem Gülender Açanal
+Şanlıurfa,Mehmet Ali Cevheri
+Şanlıurfa,İbrahim Halil Yıldız
+Şanlıurfa,Halil Özşavlı
+Şanlıurfa,Ahmet Akay
+Şanlıurfa,Nimetullah Erdoğmuş
+Şanlıurfa,Ayşe Sürücü
+Şanlıurfa,Nusrettin Maçin
+Şanlıurfa,Ömer Öcalan
+Şanlıurfa,İbrahim Özyavuz
+Şanlıurfa,Aziz Aydınlık
+Şırnak,Hasan Özgüneş
+Şırnak,Nuran İmir
+Şırnak,Hüseyin Kaçmaz
+Şırnak,Rizgin Birlik
+Tekirdağ,Faik Öztrak
+Tekirdağ,İlhami Özcan Aygun
+Tekirdağ,Candan Yüceer
+Tekirdağ,Mustafa Şentop
+Tekirdağ,Mustafa Yel
+Tekirdağ,Çiğdem Koncagül
+Tekirdağ,Enez Kaplan
+Tokat,Yusuf Beyazıt
+Tokat,Mustafa Arslan
+Tokat,Özlem Zengin
+Tokat,Yücel Bulut
+Tokat,Kadim Durmaz
+Trabzon,Muhammet Balta
+Trabzon,Adnan Günnar
+Trabzon,Bahar Ayvazoğlu
+Trabzon,Salih Cora
+Trabzon,Ahmet Kaya
+Trabzon,Hüseyin Örs
+Tunceli,Alican Önlü
+Tunceli,Polat Şaroğlu
+Uşak,Mehmet Altay
+Uşak,İsmail Güneş
+Uşak,Özkan Yalım
+Van,Sezai Temelli
+Van,Bedia Özgökçe Ertan
+Van,Murat Sarısaç
+Van,Muazzez Orhan
+Van,Tayip Temel
+Van,Osman Nuri Gülaçar
+Van,İrfan Kartal
+Van,Abdulahat Arvas
+Yalova,Ahmet Büyükgümüş
+Yalova,Meliha Akyol
+Yalova,Özcan Özel
+Yozgat,Bekir Bozdağ
+Yozgat,Yusuf Başer
+Yozgat,İbrahim Ethem Sedef
+Yozgat,Ali Keven
+Zonguldak,Polat Türkmen
+Zonguldak,Ahmet Çolakoğlu
+Zonguldak,Hamdi Uçar
+Zonguldak,Ünal Demirtaş
+Zonguldak,Deniz Yavuzyılmaz
