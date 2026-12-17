@@ -5,11 +5,14 @@ Inputs
   data/external/candidates_2023.csv            OCR'd from Resmî Gazete 19.04.2023, No. 32168 (Mükerrer)
                                                (see src/ocr/ for the OCR + parsing pipeline)
   data/external/mps_28th_term_wikipedia.csv    600 MPs elected on 14 May 2023
+  data/external/mps_27th_term_wikipedia.csv    598 MPs of the 2018–2023 parliament   (seniority)
+  data/external/cabinet_2018_2023.csv          cabinet members of the 66th government  (seniority)
   data/processed/accounts.csv                  from src/build_dataset.py
 
 Output
   data/processed/candidates_linked.csv   one row per candidate with list rank, seats won by the list,
-                                         margin to the cutoff, elected flag and matched Twitter account id
+                                         margin to the cutoff, elected flag, seniority (incumbent MP, minister)
+                                         and matched Twitter account id
 
 Key idea (closed-list PR): a candidate is elected iff  rank <= seats won by their list in the district.
     margin = rank - list_seats   ->   margin <= 0 : elected,   margin >= 1 : not elected
@@ -91,7 +94,17 @@ def main():
     consistent = ((cands.margin <= 0) == cands.elected).mean()
     print(f"rank-cutoff rule reproduces the elected flag for {consistent:.1%} of candidates")
 
-    # 3) Twitter accounts -> candidates
+    # 3) seniority: sitting MP of the 27th term (any district) and cabinet member in April 2023
+    mp27 = pd.read_csv(EXT / "mps_27th_term_wikipedia.csv")
+    mp27["cand_idx"] = match(mp27, "name", cands, district_col="province")
+    cands["incumbent_mp"] = cands.index.isin(mp27["cand_idx"].dropna().astype(int))
+    cab = pd.read_csv(EXT / "cabinet_2018_2023.csv")
+    cab = cab[cab.in_office_apr2023]
+    cab["cand_idx"] = match(cab, "name", cands)
+    cands["minister"] = cands.index.isin(cab["cand_idx"].dropna().astype(int))
+    print(f"27th-term MPs re-running in 2023: {cands.incumbent_mp.sum()} | ministers on the lists: {cands.minister.sum()}")
+
+    # 4) Twitter accounts -> candidates
     accounts["display"] = accounts["Full Name"].fillna(accounts["name"])
     accounts["cand_idx"] = match(accounts, "display", cands)
     linked = accounts.dropna(subset=["cand_idx"]).astype({"cand_idx": int})
