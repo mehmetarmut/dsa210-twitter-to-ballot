@@ -4,7 +4,7 @@
 **DSA 210 – Introduction to Data Science · Fall 2026-27 · Sabancı University**
 **Author:** Mehmet Armut · **Data:** [#Secim2023](https://doi.org/10.7910/DVN/QJA1ZW) (ViralLab, Sabancı University) + official 2023 candidate lists + elected MPs
 
-> **Status:** ✅ project idea · ✅ data collected · ✅ exploratory analysis ([01](notebooks/01_eda.ipynb), [02](notebooks/02_candidates_and_seats.ipynb)) · ⏳ formal hypothesis tests · ⏳ machine learning · ⏳ final report
+> **Status:** ✅ project idea · ✅ data collected · ✅ exploratory analysis ([01](notebooks/01_eda.ipynb), [02](notebooks/02_candidates_and_seats.ipynb)) · ✅ formal hypothesis tests ([03](notebooks/03_hypothesis_tests.ipynb)) · ⏳ machine learning · ⏳ final report
 
 ---
 
@@ -32,8 +32,9 @@ controls — a natural experiment (regression-discontinuity design) that is only
 | **#Secim2023 account list** — [ViralLab GitHub](https://github.com/ViralLab/Secim2023_Dataset) | party, role and province of each account | party labels |
 | **Official final candidate lists** — [Resmî Gazete, 19 Apr 2023, No. 32168 (Mükerrer)](https://www.resmigazete.gov.tr/eskiler/2023/04/20230419M1-1.pdf) | every candidate's **district, party, list rank**, education, occupation | **built for this project:** the 422 pages are scanned images, so they were OCR'd (tesseract, Turkish) and parsed → **12,992 candidates, 87 districts, 24 parties + independents** ([`src/ocr/`](src/ocr)) |
 | **28th-term MPs** — [Turkish Wikipedia](https://tr.wikipedia.org/wiki/TBMM_28._d%C3%B6nem_milletvekilleri_listesi) | the 600 MPs elected on 14 May 2023 | outcome |
+| **27th-term MPs & 66th cabinet** — Turkish Wikipedia ([MPs](https://tr.wikipedia.org/wiki/TBMM_27._d%C3%B6nem_milletvekilleri_listesi), [cabinet](https://tr.wikipedia.org/wiki/66._T%C3%BCrkiye_H%C3%BCk%C3%BBmeti)) | 598 MPs of 2018–23; cabinet members in office in April 2023 | seniority controls (incumbent MP, minister) |
 
-**Data quality checks.** 573 of 600 elected MPs are found on the OCR'd lists; the rule *rank ≤ list seats* reproduces the
+**Data quality checks.** 578 of 600 elected MPs are found on the OCR'd lists; the rule *rank ≤ list seats* reproduces the
 elected/not-elected label for **99.8%** of candidates; 638 #Secim2023 accounts are linked to a 2023 candidacy (565 on
 seat-winning lists form the analysis sample).
 
@@ -53,51 +54,68 @@ lists (Twitter size, growth, activity, account age, incumbency, party, district 
 gradient boosting; compare cross-validated ROC-AUC with and without the Twitter features to measure how much online
 attention adds to what the party structure already explains.
 
-## 4. First findings
+## 4. Results
+
+| Hypothesis | Test | Result | Decision (α = .05) |
+|---|---|---|---|
+| **H1** party differences | Kruskal–Wallis + Dunn (Holm) | H = 136, p < 10⁻²⁴; 19 of 36 party pairs differ | **reject H₀** |
+| **H2a** selection — *size* | logit with seniority, list FE, district size; SE by district | 10× more followers → odds of an electable slot ×4.3 (p < .001) | **reject H₀** |
+| **H2a** selection — *momentum* | same model | pre-list growth OR = 1.04 (p = .52) | fail to reject |
+| **H2b** anticipation | two-way FE difference-in-differences | −0.14 pp/week (p = .09); no break in the event study | fail to reject |
+| **H2c** seat effect | RD at the seat cutoff + within-list comparison | +1.6 to +2.5 pp in every design; significant in the rank RD but **covariate balance fails**; within-list +1.8 pp (p = .12) | suggestive, not conclusive |
 
 ### Online attention and votes can diverge
 ![Party trajectories](figures/03_party_trajectories.png)
 
 The median Memleket Partisi account grew ~50% between December and June — far ahead of every other party — yet the
-party won no seats. Campaign growth differs strongly across parties (Kruskal–Wallis H = 136, p < 10⁻²⁴; [notebook 01](notebooks/01_eda.ipynb)).
+party won no seats. Campaign growth differs strongly across parties ([notebook 01](notebooks/01_eda.ipynb)); the
+post-hoc tests put the governing AKP and MHP (with Gelecek) at the bottom, significantly below Memleket, Zafer, İYİ, HDP and CHP
+([notebook 03](notebooks/03_hypothesis_tests.ipynb)).
 
-### Placement follows size, not momentum — and seats bring followers
+### Parties placed big accounts, not rising ones
 ![Margin profiles](figures/07_margin_profiles.png)
 
-- **H2a (selection):** candidates in electable slots had about **twice as many followers** before the lists (median 41k vs 21k,
-  p < 10⁻⁶); within AKP (ρ = −0.35, p < 0.001) and YSGP (ρ = −0.52, p < 0.01), more followers ↔ better rank. But **recent growth
-  did not differ** overall (2.65% vs 2.83%, p = 0.70): parties mostly rewarded established accounts, not rising ones —
-  CHP is the one exception worth testing (faster growers ranked higher, ρ = −0.26, p = 0.01).
-- **H2b (anticipation):** no extra growth for safe-slot candidates between list publication and election day (p = 0.63).
+Candidates in electable slots had about **twice as many followers** before the lists (median 41k vs 21k). This survives
+controls for seniority (sitting MP, minister), list and district size: **10× more followers multiplies the odds of an
+electable slot by ~4.3**. But **recent growth did not matter** (2.65% vs 2.92%; odds ratio ≈ 1). All 15 cabinet
+ministers on the lists were placed first and elected.
 
-![Weekly growth](figures/08_weekly_growth_candidates.png)
+### Lists did not move followers; the gap opens only after election day
+![Event study](figures/11_h2b_event_study.png)
 
-The two groups move in parallel through the whole campaign and **separate only after election day**.
+Once the lists were public, safe-slot candidates did **not** start gaining followers faster (DiD p = .09, slightly
+negative). The two groups separate only after the result ([weekly paths](figures/08_weekly_growth_candidates.png)).
 
-![RD seat effect](figures/09_rd_seat_effect.png)
+### Seats and followers: suggestive, not conclusive
+![RD estimates](figures/12_h2c_rd_estimates.png)
 
-- **H2c (seat effect):** at the cutoff, winners' follower growth (13 May → 30 Jun) jumps by **+1.5 to +2.5 percentage points**
-  (95% bootstrap CIs exclude zero for bandwidths 2, 3 and 4). The same design on *pre-election* growth shows **no jump**
-  (placebo CIs include zero) — the gap appears only once the seat is won.
+At the seat cutoff winners gain about **+1.6 to +2.5 pp more followers after the election**, while placebo windows before
+the election show no gap. However, the **balance check fails**: winners just inside the cutoff already had bigger
+accounts, because the party sets the ranks. Comparing winners only with losers **from the same list** keeps a similar
+estimate (+1.8 pp) but with ~100 candidates in ~30 lists it is not significant (p = .12).
 
-**Preliminary answer: seats win followers, more than followers win seats.** ([notebook 02](notebooks/02_candidates_and_seats.ipynb))
+**Answer so far:** parties put established accounts in safe slots, online momentum did not buy a better slot, and winning
+a seat *probably* brings followers — attention follows power more than it creates it. A sharper seat-effect test would
+use the list vote counts per district (YSK results) as the running variable instead of the party-chosen rank.
 
 ## 5. Repository structure
 
 ```
 ├── data/
 │   ├── raw/          # #Secim2023 profile snapshots + account list (as downloaded)
-│   ├── external/     # candidates_2023.csv (OCR'd official lists), 28th-term MP list
+│   ├── external/     # candidates_2023.csv (OCR'd official lists), MP lists, cabinet, raw wikitext
 │   └── processed/    # daily panel (split by year), accounts, features, candidates_linked (built by src/)
 ├── figures/          # all charts in this README
 ├── notebooks/
 │   ├── 01_eda.ipynb                     # accounts, parties, events
 │   ├── 02_candidates_and_seats.ipynb    # list ranks, selection, anticipation, RD at the seat cutoff
+│   ├── 03_hypothesis_tests.ipynb        # formal tests: Dunn, logit, DiD, RD + balance & within-list checks
 │   └── make_*_notebook.py               # source of the notebook cells
 ├── src/
 │   ├── download_data.py      # fetch #Secim2023 files from Harvard Dataverse
 │   ├── build_dataset.py      # raw JSON -> daily panel, accounts, growth features
-│   ├── build_candidates.py   # candidates <-> elected MPs <-> Twitter accounts, margin to cutoff
+│   ├── parse_wikipedia_lists.py  # 27th/28th-term MPs and 2018–23 cabinet from Wikipedia wikitext
+│   ├── build_candidates.py   # candidates <-> elected MPs <-> Twitter accounts, margin, seniority
 │   └── ocr/                  # Resmî Gazete PDF -> candidates_2023.csv (tesseract + parsing)
 └── requirements.txt
 ```
@@ -107,9 +125,10 @@ The two groups move in parallel through the whole campaign and **separate only a
 ```bash
 pip install -r requirements.txt
 python src/download_data.py          # optional: raw files are already in data/raw
+python src/parse_wikipedia_lists.py
 python src/build_dataset.py
 python src/build_candidates.py
-jupyter nbconvert --to notebook --execute --inplace notebooks/01_eda.ipynb notebooks/02_candidates_and_seats.ipynb
+jupyter nbconvert --to notebook --execute --inplace notebooks/0*.ipynb
 # optional, rebuild the candidate table from the PDF (needs tesseract-ocr-tur): bash src/ocr/run_ocr.sh
 ```
 
