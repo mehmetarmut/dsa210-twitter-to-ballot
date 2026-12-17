@@ -187,7 +187,7 @@ cells.append(md("""## 6 · Take-aways for the final project
 |---|---|---|
 | H2a Selection | Larger accounts get better ranks (AKP ρ ≈ −0.35, YSGP ≈ −0.5); recent growth does **not**, except possibly in CHP | add seniority controls (incumbent, minister, party post) in a logistic model |
 | H2b Anticipation | No extra growth for electable slots between list publication and election | formal difference-in-differences with person fixed effects |
-| H2c Seat effect | Clear positive jump in post-election growth at the cutoff; placebo on pre-election growth is the key check | report robustness over bandwidths; cluster by district |
+| H2c Seat effect | Positive jump in post-election growth at the cutoff, none in placebos — **but** winners at the cutoff have bigger accounts, so this rank-based comparison is not like-for-like | formal tests with balance checks and a within-list design → [03_hypothesis_tests.ipynb](03_hypothesis_tests.ipynb) |
 
 **Limitations:** the #Secim2023 account list over-represents incumbents (few true newcomers); OCR + name matching may
 mislink a handful of common names; Twitter "followers" are attention, not approval."""))
