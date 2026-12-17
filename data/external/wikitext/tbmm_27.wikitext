@@ -1,0 +1,1606 @@
+'''TBMM 27. dönem milletvekilleri listesi''', [[Türkiye Büyük Millet Meclisi]]nin 27. döneminde (7 Temmuz 2018 - 14 Mayıs 2023) görev yapan, [[2018 Türkiye genel seçimleri|24 Haziran 2018]] tarihinde seçilen milletvekillerinin listesidir.
+
+Bu dönemde TBMM Başkanlığına verilen 5 bin 105 kanun teklifi ile TBMM tarihinin en fazla kanun teklifi verilen dönem olmuştur. 14 Aralık 2022 tarihinde gerçekleşen 38. birleşimde görüşülen 2023 yılı Merkezi Yönetim Bütçe Kanunu Teklifi'nin maddeleri, bir oturumda ara vermeden 9 saat 44 dakikalık zaman ile TBMM tarihindeki en uzun birleşim olmuştur. Birleşimi Meclis Başkanvekili [[Süreyya Sadi Bilgiç]] yönetti.<ref>{{Web kaynağı|url=https://www.ntv.com.tr/turkiye/tbmmnin-enleri-belirlendi,iiW3wvFin02CdKYLykyBsg|başlık=TBMM'nin "en"leri belirlendi|erişimtarihi=3 Ocak 2024|tarih=3 Ocak 2024|yayıncı=[[NTV]]|arşivurl=https://web.archive.org/web/20240103092155/https://www.ntv.com.tr/turkiye/tbmmnin-enleri-belirlendi,iiW3wvFin02CdKYLykyBsg|arşivtarihi=3 Ocak 2024|ölüurl=hayır}}</ref>
+
+== Sandalye dağılımı ==
+{| class="wikitable" style="border:1px solid #8888aa; background-color:#f7f8ff; padding:0px; font-size:90%;"
+|-
+! colspan="2" |Siyasi parti
+! Seçilen
+! Dönem sonu
+! Değişim
+! Seçilen milletvekili dağılımı
+! Dönem sonu milletvekili dağılımı
+|-
+| style="background:#ed8b00" | || [[Adalet ve Kalkınma Partisi]] || 295 || 285 || {{azalış}} 10 || rowspan="16" | [[Dosya:Parliament of Turkey 2018 Elected.svg|300px]] || rowspan="16" | [[Dosya:Political spectrum of the Grand National Assembly of Turkey (19.04.2023).svg|orta|çerçevesiz|300x300pik]]
+|-
+| style="background:#D70000" | || [[Cumhuriyet Halk Partisi]] || 146 || 133 || {{azalış}} 13
+|-
+| style="background:#922790" | || [[Halkların Demokratik Partisi]] || 67 || 56 || {{azalış}} 11
+|-
+| style="background:#870000" | || [[Milliyetçi Hareket Partisi]] || 49 || 48 || {{azalış}} 1
+|-
+| style="background:#38b4e7" | || [[İYİ Parti]] || 43 || 36 || {{azalış}} 7
+|-
+| style="background:#B61F23" | || [[Türkiye İşçi Partisi (2017)|Türkiye İşçi Partisi]] || 0 || 4 || {{artış}} 4
+|-
+| style="background:#EE151F" | || [[Demokrat Parti (2007)|Demokrat Parti]] || 0 || 2 || {{artış}} 2
+|-
+| style="background:#1D5FA4" | || [[Memleket Partisi]] || 0 || 2 || {{artış}} 2
+|-
+| style="background:#ED1C24" | || [[Büyük Birlik Partisi]] || 0 || 1 || {{artış}} 1
+|-
+| style="background:#006AA6" | || [[Demokrasi ve Atılım Partisi]] || 0 || 1 || {{artış}} 1
+|-
+| style="background:#30A13E" | || [[Demokratik Bölgeler Partisi]] || 0 || 1 || {{artış}} 1
+|-
+| style="background:#FF5F5F" | || [[Saadet Partisi]] || 0 || 1 || {{artış}} 1
+|-
+| style="background:#1974CE" | || [[Yenilik Partisi]] || 0 || 1 || {{artış}} 1
+|-
+| style="background:#404040" | || [[Zafer Partisi]] || 0 || 1 || {{artış}} 1
+|-
+| style="background:#CCCCCC" | || [[Bağımsız siyasetçi|Bağımsız]] || 0 || 5 || {{Artış}} 5
+|-
+| colspan="2" | '''Toplam''' || '''600''' || '''577'''<ref>{{Web kaynağı | url = https://www.tbmm.gov.tr/sandalyedagilimi | başlık = 27. DÖNEM MİLLETVEKİLLERİ SANDALYE DAĞILIM | arşivurl = https://web.archive.org/web/20210901102302/https://www.tbmm.gov.tr/sandalyedagilimi | arşivtarihi = 1 Eylül 2021}}</ref>|| {{azalış}} 23
+|}
+
+== Sandalyelerdeki değişiklikler ==
+=== Seçim ittifakı kapsamındaki değişiklikler ===
+{{div sütunu|small=yes|colwidth=20em|rules=yes}}
+* [[Abdulkadir Karaduman]] ([[Cumhuriyet Halk Partisi|CHP]] → [[Saadet Partisi|SAADET]])
+* [[Barış Atay]] ([[Halkların Demokratik Partisi|HDP]] → [[Türkiye İşçi Partisi (2017)|TİP]])
+* [[Erkan Baş]] ([[Halkların Demokratik Partisi|HDP]] → [[Türkiye İşçi Partisi (2017)|TİP]])
+* [[Gültekin Uysal]] ([[İYİ Parti]] → [[Demokrat Parti (2007)|DP]])
+* [[Mustafa Destici]] ([[Adalet ve Kalkınma Partisi|AK Parti]] → [[Büyük Birlik Partisi|BBP]])
+* [[Cihangir İslam]] ([[Cumhuriyet Halk Partisi|CHP]] → [[Saadet Partisi|SAADET]] → [[Cumhuriyet Halk Partisi|CHP]])
+{{div sütunu-son}}
+----
+
+Seçimlerde ittifak yapan partilerin bazı adayları ittifak yaptıkları diğer partilerin listesinden seçime girdiler. Seçim sonrasında;
+* [[Adalet ve Kalkınma Partisi|AK Parti]] listesinden Ankara II. bölgeden seçime katılan [[Büyük Birlik Partisi]] Genel Başkanı [[Mustafa Destici]],
+* [[İYİ Parti]] listesinden Afyonkarahisar'dan seçime katılan [[Demokrat Parti (2007)|Demokrat Parti]] Genel Başkanı [[Gültekin Uysal]],
+* [[Cumhuriyet Halk Partisi]] listesinden İstanbul III. bölge listesinden seçime katılan [[Saadet Partisi|Saadet Parti]]li [[Cihangir İslam]] ve Konya listesinden seçime katılan [[Abdulkadir Karaduman]] seçimler sonrasında seçildikleri partiden ayrılarak kendi partilerine geçtiler.
+* [[Halkların Demokratik Partisi|HDP]]'li [[Barış Atay]] ve [[Erkan Baş]] partilerinden istifa ederek, 11 Ekim 2018 tarihinde [[Türkiye İşçi Partisi (2017)|Türkiye İşçi Partisi]]'ne geçtiler.<ref>{{Web kaynağı | url = https://www.haberturk.com/meclis-teki-parti-sayisi-9-a-cikti-2175181 | başlık = Meclis'teki parti sayısı 9'a çıktı | tarih = 11 Ekim 2018 | yayıncı = [[Haberturk.com]] | erişimtarihi = 14 Ekim 2018 | arşivurl = https://web.archive.org/web/20181014130144/https://www.haberturk.com/meclis-teki-parti-sayisi-9-a-cikti-2175181 | arşivtarihi = 14 Ekim 2018 | ölüurl = hayır }}</ref>
+
+=== Görevlerine başlayamayanlar ===
+{{div sütunu|small=yes|colwidth=11em|rules=yes}}
+* [[Deniz Baykal]] ([[Cumhuriyet Halk Partisi|CHP]])
+* [[Enis Berberoğlu]] ([[Cumhuriyet Halk Partisi|CHP]])
+* [[Leyla Güven]] ([[Halkların Demokratik Partisi|HDP]])
+{{div sütunu-son}}
+----
+
+Yemin törenine sağlık sorunları nedeniyle katılamayan Cumhuriyet Halk Partisi Antalya bölgesi adayı [[Deniz Baykal]], tutuklu bulunan İstanbul II. bölge adayı [[Enis Berberoğlu]] ve yine tutuklu bulunan [[Halkların Demokratik Partisi]] Hakkâri adayı [[Leyla Güven]] yemin edemedikleri için milletvekili görevlerine başlayamadılar.<ref>{{Web kaynağı | url = https://tr.sputniknews.com/turkiye/201807071034182513-tbmm-yemin-toreni/ | başlık = Yeni sistem, yeni dönem: TBMM'de yemin töreni tamamlandı | tarih = 7 Temmuz 2018 | yayıncı = [[Sputnik (haber ajansı)|Sputnik]] | erişimtarihi = 11 Temmuz 2018 | arşivurl = https://web.archive.org/web/20180711093416/https://tr.sputniknews.com/turkiye/201807071034182513-tbmm-yemin-toreni/ | arşivtarihi = 11 Temmuz 2018 | ölüurl = evet }}</ref><ref>{{Web kaynağı | url = https://www.superhaber.tv/tbmmde-yeni-donem-597-vekil-yemin-etti-haber-121732 | başlık = TBMM'de yeni dönem! 597 vekil yemin etti... | tarih = 7 Temmuz 2018 | yayıncı = Superhaber.tv | erişimtarihi = 11 Temmuz 2018 | arşivurl = https://web.archive.org/web/20180711092543/https://www.superhaber.tv/tbmmde-yeni-donem-597-vekil-yemin-etti-haber-121732 | arşivtarihi = 11 Temmuz 2018 | ölüurl = evet }}</ref> Deniz Baykal 21 Şubat 2019 tarihinde TBMM'de yemin ederek görevine başladı. Leyla Güven serbest bırakılmasının ardından 10 Temmuz 2019'da yemin ederek görevine başladı.<ref>{{Web kaynağı|url=https://www.indyturk.com/node/50006/haber/leyla-g%C3%BCven-bir-y%C4%B1l-sonra-yemin-ederek-meclis-%C3%A7al%C4%B1%C5%9Fmalar%C4%B1na-ba%C5%9Flad%C4%B1|başlık=Leyla Güven bir yıl sonra yemin ederek Meclis çalışmalarına başladı|erişimtarihi=15 Ocak 2024|tarih=10 Temmuz 2019|dil=Türkçe|çalışma=Independent Türkçe|arşivurl=https://web.archive.org/web/20240115102359/https://www.indyturk.com/node/50006/haber/leyla-g%C3%BCven-bir-y%C4%B1l-sonra-yemin-ederek-meclis-%C3%A7al%C4%B1%C5%9Fmalar%C4%B1na-ba%C5%9Flad%C4%B1|arşivtarihi=15 Ocak 2024|ölüurl=hayır}}</ref>
+
+=== Milletvekilliği düşürülenler ===
+{{div sütunu|small=yes|colwidth=14em|rules=yes}}
+* [[Enis Berberoğlu]] ([[Cumhuriyet Halk Partisi|CHP]]) (iade edildi)
+* [[Leyla Güven]] ([[Halkların Demokratik Partisi|HDP]])
+* [[Musa Farisoğulları]] ([[Halkların Demokratik Partisi|HDP]])
+* [[Ömer Faruk Gergerlioğlu]] ([[Halkların Demokratik Partisi|HDP]]) (iade edildi)
+* [[Semra Güzel]] ([[Halkların Demokratik Partisi|HDP]])
+{{div sütunu-son}}
+----
+
+Berberoğlu ve Güven'in milletvekillikleri haklarında kesinleşmiş yargı kararları olduğu gerekçesiyle 4 Haziran 2020 tarihinde oylamasız düşürüldü.<ref>{{Haber kaynağı|url=https://halktv.com.tr/turkiye/chp-ve-hdplilerin-vekillikleri-oylamasiz-dusuruldu-426430h|başlık=CHP ve HDP'lilerin vekillikleri oylamasız düşürüldü|erişimtarihi=4 Haziran 2020|arşivtarihi=4 Haziran 2020|arşivurl=https://web.archive.org/web/20200604132941/https://halktv.com.tr/service/amp/gundem/chpli-berberoglunun-milletvekilliginin-dusurulmesine-yonelik-fezleke-tb-426430h|tarih=4 Haziran 2020|ölüurl=evet|çalışma=|yayıncı=Halk TV|ad=|soyadı=}}</ref>
+
+[[Halkların Demokratik Partisi|HDP]]'li [[Musa Farisoğulları]]'nın milletvekilliği, hakkında kesinleşmiş yargı kararı olduğu gerekçesiyle 4 Haziran 2020 tarihinde düşürüldü. 11 Şubat 2021 tarihinde Enis Berberoğlu'nun milletvekilliği mahkeme kararı sonucu iade edildi.<ref>{{Haber kaynağı|url=https://www.bbc.com/turkce/haberler-turkiye-56026990|başlık=Enis Berberoğlu yeniden milletvekili oldu|erişimtarihi=11 Şubat 2021|tarih=11 Şubat 2021|çalışma=|yayıncı=BBC News Türkçe|ad=|soyadı=|arşivurl=https://web.archive.org/web/20210211120414/https://www.bbc.com/turkce/haberler-turkiye-56026990|arşivtarihi=11 Şubat 2021|ölüurl=hayır}}</ref>
+
+''Terör propagandası yapmak'' suçuyla 2 yıl hapis cezası verilen [[Halkların Demokratik Partisi]] milletvekili [[Ömer Faruk Gergerlioğlu]]'nun 17 Mart 2021 tarihinde vekilliği düşürüldü.<ref>{{Web kaynağı | url = https://www.haberturk.com/son-dakika-haberi-hdp-li-gergerlioglu-nun-milletvekilligi-dusuruldu-3008721 | başlık = HDP'li Gergerlioğlu'nun milletvekilliği düşürüldü! | erişimtarihi = 17 Mart 2021 | dil = Türkçe | çalışma = [[Habertürk (gazete)|Habertürk]] | arşivurl = https://web.archive.org/web/20210317122146/https://www.haberturk.com/son-dakika-haberi-hdp-li-gergerlioglu-nun-milletvekilligi-dusuruldu-3008721 | arşivtarihi = 17 Mart 2021}}</ref> 16 Temmuz 2021 tarihinde milletvekilliği mahkeme kararı sonucu iade edildi.<ref>{{Web kaynağı | url = https://www.haberturk.com/son-dakika-haberi-omer-faruk-gergerlioglu-yeniden-milletvekili-3135960 | başlık = Gergerlioğlu yeniden milletvekili | erişimtarihi = 16 Temmuz 2021 | dil = Türkçe | çalışma = [[Habertürk (gazete)|Habertürk]] | arşivurl = https://web.archive.org/web/20210716124246/https://www.haberturk.com/son-dakika-haberi-omer-faruk-gergerlioglu-yeniden-milletvekili-3135960 | arşivtarihi = 16 Temmuz 2021}}</ref>
+
+22 Aralık 2022 tarihinde [[Halkların Demokratik Partisi|HDP]]'li [[Semra Güzel]]'in milletvekilliği devamsızlık gerekçesiyle düşürüldü.<ref>{{Web kaynağı | url = https://www.aa.com.tr/tr/gundem/hdp-diyarbakir-milletvekili-semra-guzelin-milletvekilligi-dusuruldu/2770447 | başlık = HDP Diyarbakır Milletvekili Semra Güzel'in milletvekilliği düşürüldü | erişimtarihi =22 Aralık 2022| çalışma = [[Anadolu Ajansı]] | arşivurl = https://web.archive.org/web/20221222135141/https://www.aa.com.tr/tr/gundem/hdp-diyarbakir-milletvekili-semra-guzelin-milletvekilligi-dusuruldu/2770447 | arşivtarihi = 22 Aralık 2022}}</ref>
+
+=== Milletvekilliğinden istifa edenler ===
+{{div sütunu|small=yes|colwidth=15em|rules=yes}}
+* [[Abdulhamit Gül]] ([[Adalet ve Kalkınma Partisi|AK Parti]])
+* [[Bekir Bozdağ]] ([[Adalet ve Kalkınma Partisi|AK Parti]])
+* [[Berat Albayrak]] ([[Adalet ve Kalkınma Partisi|AK Parti]])
+* [[Lütfi Elvan]] ([[Adalet ve Kalkınma Partisi|AK Parti]])
+* [[Mehmet Muş]] ([[Adalet ve Kalkınma Partisi|AK Parti]])
+* [[Mevlüt Çavuşoğlu]] ([[Adalet ve Kalkınma Partisi|AK Parti]])
+* [[Süleyman Soylu]] ([[Adalet ve Kalkınma Partisi|AK Parti]])
+* [[Ahmet Eşref Fakıbaba]] ([[Adalet ve Kalkınma Partisi|AK Parti]])
+* [[Fatma Kaplan Hürriyet]] ([[Cumhuriyet Halk Partisi|CHP]])
+* [[Tanju Özcan]] ([[Cumhuriyet Halk Partisi|CHP]])
+* [[Adnan Selçuk Mızraklı]] ([[Halkların Demokratik Partisi|HDP]])
+* [[Ayhan Bilgen]] ([[Halkların Demokratik Partisi|HDP]])
+* [[Bedia Özgökçe Ertan]] ([[Halkların Demokratik Partisi|HDP]]){{div sütunu-son}}
+
+----
+
+Bu seçimlerden itibaren uygulamaya başlanan, bakan olanların milletvekili olamamaları kuralı çerçevesinde, bakanlık görevine getirilen [[Süleyman Soylu]], [[Mevlüt Çavuşoğlu]], [[Berat Albayrak]] ve [[Abdulhamit Gül]] milletvekilliği görevlerinden 10 Temmuz 2018 tarihinde istifa ederek bakan oldular.
+
+* [[2019 Türkiye yerel seçimleri]] sonucunda belediye başkanı olan [[Tanju Özcan]], [[Fatma Kaplan Hürriyet]], [[Adnan Selçuk Mızraklı]], [[Ayhan Bilgen]] ve [[Bedia Özgökçe Ertan]] milletvekilliğinden istifa ettiler.
+* 10 Kasım 2020'de [[Lütfi Elvan]], [[Hazine ve Maliye Bakanlığı (Türkiye)|Hazine ve Maliye Bakanlığı]] görevine getirildi.<ref>{{Haber kaynağı|url=https://www.haber7.com/siyaset/haber/3032366-meclisten-cumhurbaskanligi-kabinesine-5inci-milletvekili|başlık=Meclis'ten Cumhurbaşkanlığı kabinesine 5'inci milletvekili|erişimtarihi=10 Kasım 2020|tarih=10 Kasım 2020|çalışma=|yayıncı=|ad=|soyadı=|arşivurl=https://web.archive.org/web/20201110095033/https://www.haber7.com/siyaset/haber/3032366-meclisten-cumhurbaskanligi-kabinesine-5inci-milletvekili|arşivtarihi=10 Kasım 2020|ölüurl=hayır}}</ref> 
+* 21 Nisan 2021'de [[Mehmet Muş]], [[Ticaret Bakanlığı (Türkiye)|Ticaret Bakanlığı]] görevine getirildi.<ref>{{Web kaynağı | url = https://www.ntv.com.tr/turkiye/mehmet-mus-ticaret-bakanligi-gorevine-atandi-mehmet-mus-kimdir,UD2jSBTuO02kPtpkfMlz1w | başlık = Mehmet Muş Ticaret Bakanlığı görevine atandı (Mehmet Muş kimdir?) | erişimtarihi = 21 Nisan 2021 | dil = Türkçe | çalışma = [[NTV]] | arşivurl = https://web.archive.org/web/20210421081456/https://www.ntv.com.tr/turkiye/mehmet-mus-ticaret-bakanligi-gorevine-atandi-mehmet-mus-kimdir,UD2jSBTuO02kPtpkfMlz1w | arşivtarihi = 21 Nisan 2021}}</ref> 
+* 29 Ocak 2022'de [[Bekir Bozdağ]], [[Adalet Bakanlığı (Türkiye)|Adalet Bakanlığı]] görevine getirildi.<ref>{{Haber kaynağı|url=https://www.bbc.com/turkce/haberler-turkiye-60172270|başlık=Bekir Bozdağ: Üçüncü kez Adalet Bakanlığı görevine getirilen AKP'li siyasetçi|erişimtarihi=29 Ocak 2022|dil=Türkçe|çalışma=BBC News Türkçe|arşivurl=https://web.archive.org/web/20220129011223/https://www.bbc.com/turkce/haberler-turkiye-60172270|arşivtarihi=29 Ocak 2022|ölüurl=hayır}}</ref>
+* 20 Ekim 2022'de [[Adalet ve Kalkınma Partisi|AK Parti]] milletvekili [[Ahmet Eşref Fakıbaba]], AK Parti'den ve milletvekilliğinden istifa ettiğini duyurdu.<ref>{{Web kaynağı | url = https://www.sozcu.com.tr/2022/gundem/son-dakika-akpden-istifa-eden-ahmet-esref-fakibaba-sozcuye-konustu-7430096/ | başlık = AKP’den istifa eden Ahmet Eşref Fakıbaba: Sıfırdan başlıyorum, İYİ Partiliyim! | erişimtarihi = 20 Ekim 2022 | dil = Türkçe | çalışma = [[Sözcü (gazete)|Sözcü]] | arşivurl = https://web.archive.org/web/20221020090420/https://www.sozcu.com.tr/2022/gundem/son-dakika-akpden-istifa-eden-ahmet-esref-fakibaba-sozcuye-konustu-7430096/ | arşivtarihi = 20 Ekim 2022}}</ref>
+
+=== Partilerinden istifa eden ve bağımsız olanlar ===
+{{div sütunu|small=yes|colwidth=15em|rules=yes}}
+* [[Fatih Mehmet Şeker]] ([[İYİ Parti]])
+* [[Yavuz Ağıralioğlu]] ([[İYİ Parti]])
+* [[Özcan Purçu]] ([[Cumhuriyet Halk Partisi|CHP]])
+* [[Teoman Sancar]] ([[Cumhuriyet Halk Partisi|CHP]]){{div sütunu-son}}
+
+----
+* 2 Eylül 2018 tarihinde [[İYİ Parti]]li [[Fatih Mehmet Şeker]] partisinden istifa etti.<ref>{{Haber kaynağı|url=https://www.sozcu.com.tr/2018/gundem/iyi-parti-istanbul-milletvekili-fatih-mehmet-seker-istifa-etti-2604531/|başlık=İYİ Parti İstanbul Milletvekili Fatih Mehmet Şeker istifa etti|erişimtarihi=18 Temmuz 2020|tarih=2 Eylül 2018|çalışma=|yayıncı=Sözcü Gazetesi|ad=|soyadı=|arşivurl=https://web.archive.org/web/20200718115058/https://www.sozcu.com.tr/2018/gundem/iyi-parti-istanbul-milletvekili-fatih-mehmet-seker-istifa-etti-2604531/|arşivtarihi=18 Temmuz 2020|ölüurl=evet}}</ref>
+* 28 Şubat 2021 tarihinde [[Cumhuriyet Halk Partisi|CHP]]'li [[Teoman Sancar]] partisinden istifa etti.<ref>{{Web kaynağı | url = https://www.ntv.com.tr/turkiye/chp-denizli-milletvekili-teoman-sancar-partisinden-istifa-etti,NJsP-nziNk6mjYguj9LCfg | başlık = CHP Denizli Milletvekili Teoman Sancar partisinden istifa etti | erişimtarihi =20 Nisan 2022| dil =Türkçe| çalışma = [[NTV]] | arşivurl = https://web.archive.org/web/20210228144010/https://www.ntv.com.tr/turkiye/chp-denizli-milletvekili-teoman-sancar-partisinden-istifa-etti,NJsP-nziNk6mjYguj9LCfg | arşivtarihi = 28 Şubat 2021}}</ref>
+* 28 Mart 2023 tarihinde İYİ Partili [[Yavuz Ağıralioğlu]] partisinden istifa etti.<ref>{{Web kaynağı | url = https://www.sozcu.com.tr/2023/gundem/iyi-partili-agiralioglu-istifa-edecegim-7635967/ | başlık = Yavuz Ağıralioğlu, İYİ Parti’den istifa etti | erişimtarihi = 28 Mart 2023 | dil = Türkçe | çalışma = [[Sözcü (gazete)|Sözcü]] | arşivurl = https://web.archive.org/web/20230328154727/https://www.sozcu.com.tr/2023/gundem/iyi-partili-agiralioglu-istifa-edecegim-7635967/ | arşivtarihi = 28 Mart 2023}}</ref>
+* 19 Nisan 2023 tarihinde CHP'li [[Özcan Purçu]] partisinden istifa etti.<ref>{{Web kaynağı|url=https://www.cumhuriyet.com.tr/siyaset/ozcan-purcu-chpden-istifa-etti-bir-romana-mi-yer-bulamadiniz-2073268|başlık=Özcan Purçu CHP'den istifa etti: 'Bir Romana mı yer bulamadınız?'|erişimtarihi=19 Nisan 2023|arşivtarihi=19 Nisan 2023|arşivurl=https://web.archive.org/web/20230419163215/https://www.cumhuriyet.com.tr/siyaset/ozcan-purcu-chpden-istifa-etti-bir-romana-mi-yer-bulamadiniz-2073268|dil=Türkçe|çalışma = [[Cumhuriyet (gazete)|Cumhuriyet]]}}</ref>
+
+=== Partilerinden istifa eden ve geri dönenler ===
+{{div sütunu|small=yes|colwidth=12em|rules=yes}}
+* [[Ayhan Altıntaş]] ([[İYİ Parti]])
+* [[Aykut Erdoğdu]] ([[Cumhuriyet Halk Partisi|CHP]])
+* [[Mustafa Baki Ersoy]] ([[Milliyetçi Hareket Partisi|MHP]])
+{{div sütunu-son}}
+----
+* Zamları ve [[Türkiye İstatistik Kurumu|TÜİK]]'in açıkladığı enflasyon rakamlarını eleştirdiği için disipline sevk edilen [[Milliyetçi Hareket Partisi|MHP]]'li [[Mustafa Baki Ersoy]] 16 Nisan 2022 tarihinde partisinden istifa etti.<ref>{{Web kaynağı | url = https://www.sozcu.com.tr/2022/gundem/son-dakika-baki-ersoy-mhpden-istifa-etti-7078763/ | başlık = Baki Ersoy MHP’den istifa etti | erişimtarihi = 16 Nisan 2022 | dil = Türkçe | çalışma = [[Sözcü (gazete)|Sözcü]] | arşivurl = https://web.archive.org/web/20220416120549/https://www.sozcu.com.tr/2022/gundem/son-dakika-baki-ersoy-mhpden-istifa-etti-7078763/ | arşivtarihi = 16 Nisan 2022}}</ref> Üç ay sonra, 16 Temmuz 2022 tarihinde MHP Genel Başkanı [[Devlet Bahçeli]]'nin daveti üzerine yeniden MHP'ye üye oldu.<ref>{{Web kaynağı|url=https://www.cumhuriyet.com.tr/siyaset/mhpden-istifa-eden-baki-ersoy-partisine-yeniden-uye-oldu-1958730|başlık=MHP'den istifa eden Baki Ersoy partisine yeniden üye oldu|erişimtarihi=16 Temmuz 2022|dil=Türkçe|çalışma = [[Cumhuriyet (gazete)|Cumhuriyet]]|arşivurl=https://web.archive.org/web/20220716115556/https://www.cumhuriyet.com.tr/siyaset/mhpden-istifa-eden-baki-ersoy-partisine-yeniden-uye-oldu-1958730|arşivtarihi=16 Temmuz 2022|ölüurl=hayır}}</ref>
+* 29 Haziran 2022 tarihinde [[Cumhuriyet Halk Partisi|CHP]]'li [[Aykut Erdoğdu]] partisinden istifa etti.<ref>{{Web kaynağı|url=https://www.gazeteduvar.com.tr/aykut-erdogdu-ve-tuba-torun-chpden-istifa-etti-haber-1571430|başlık=Aykut Erdoğdu ve Tuba Torun CHP'den istifa etti|erişimtarihi=29 Haziran 2022|tarih=29 Haziran 2022|dil=tr-TR|çalışma=|ad=Gazete|soyadı=Duvar|arşivurl=https://web.archive.org/web/20220629113956/https://www.gazeteduvar.com.tr/aykut-erdogdu-ve-tuba-torun-chpden-istifa-etti-haber-1571430|arşivtarihi=29 Haziran 2022|ölüurl=hayır}}</ref> Yedi ay sonra, 1 Şubat 2023 tarihinde yeniden CHP'ye üye oldu.<ref>{{Web kaynağı|url=https://www.cumhuriyet.com.tr/siyaset/aykut-erdogdu-yeniden-chpde-2027388|başlık=Aykut Erdoğdu yeniden CHP'de|erişimtarihi=1 Şubat 2023|dil=Türkçe|çalışma = [[Cumhuriyet (gazete)|Cumhuriyet]]|arşivurl=https://web.archive.org/web/20230201174632/https://www.cumhuriyet.com.tr/siyaset/aykut-erdogdu-yeniden-chpde-2027388|arşivtarihi=1 Şubat 2023|ölüurl=hayır}}</ref>
+* 4 Mart 2023 tarihinde [[İYİ Parti]]li [[Ayhan Altıntaş]] partisinden istifa etti.<ref>{{Web kaynağı|url=https://www.birgun.net/haber/iyi-partili-vekil-istifa-etti-423592|başlık=İYİ Partili vekil istifa etti!|erişimtarihi=5 Mart 2023|arşivtarihi=5 Mart 2023|arşivurl=https://web.archive.org/web/20230304210146/https://www.birgun.net/haber/iyi-partili-vekil-istifa-etti-423592|ölüurl=hayır}}</ref> Üç saat sonra İYİ Partiye geri döndü.<ref>{{Web kaynağı | url = https://twitter.com/ay_altintas/status/1632164409396150272 | başlık = Twitter açıklaması | erişimtarihi = 4 Mart 2023 | tarih = 4 Mart 2023 | yayıncı = Twitter | arşivengelli = evet}}</ref>
+
+=== Partilerinden istifa eden ve başka partilere katılanlar ===
+{{div sütunu|small=yes|colwidth=20em|rules=yes}}
+* [[Ahmet Şık]] ([[Halkların Demokratik Partisi|HDP]] → [[Türkiye İşçi Partisi (2017)|TİP]])
+* [[Cihangir İslam]] ([[Saadet Partisi|SP]] → [[Cumhuriyet Halk Partisi|CHP]])
+* [[Hayati Arkaz]] ([[İYİ Parti]] →  [[Milliyetçi Hareket Partisi|MHP]])
+* [[Hüseyin Avni Aksoy (1956 doğumlu siyasetçi)|Hüseyin Avni Aksoy]] ([[Cumhuriyet Halk Partisi|CHP]] → [[Memleket Partisi|MP]])
+* [[İsmail Koncuk]] ([[İYİ Parti]] → [[Zafer Partisi|ZP]] → [[İYİ Parti]])
+* [[İsmail Ok]] ([[İYİ Parti]] → [[Adalet ve Kalkınma Partisi|AK Parti]])
+* [[Mehmet Ali Çelebi]] ([[Cumhuriyet Halk Partisi|CHP]] → [[Memleket Partisi|MP]] → [[Adalet ve Kalkınma Partisi|AK Parti]])
+* [[Mustafa Yeneroğlu]] ([[Adalet ve Kalkınma Partisi|AK Parti]] → [[Demokrasi ve Atılım Partisi|DEVA]])
+* [[Özcan Özel]] ([[Cumhuriyet Halk Partisi|CHP]] → [[Memleket Partisi|MP]])
+* [[Sera Kadıgil]] ([[Cumhuriyet Halk Partisi|CHP]] → [[Türkiye İşçi Partisi (2017)|TİP]])
+* [[Salihe Aydeniz]] ([[Halkların Demokratik Partisi|HDP]] → [[Demokratik Bölgeler Partisi|DBP]])
+* [[Tamer Akkal]] ([[İYİ Parti]] → [[Adalet ve Kalkınma Partisi|AK Parti]])
+* [[Tuba Vural Çokal]] ([[İYİ Parti]] → [[Adalet ve Kalkınma Partisi|AK Parti]])
+{{div sütunu-son}}
+----
+* 13 Ağustos 2018 tarihinde [[İYİ Parti]]'li [[Hayati Arkaz]] partisinden istifa etti.<ref>{{Haber kaynağı|url=https://www.sozcu.com.tr/2018/gundem/hayati-arkaz-iyi-partiden-istifa-etti-2572599/|başlık=Hayati Arkaz İYİ Parti’den istifa etti|erişimtarihi=18 Temmuz 2020|tarih=13 Ağustos 2018|çalışma=|yayıncı=Sözcü Gazetesi|ad=|soyadı=|arşivurl=https://web.archive.org/web/20200718114245/https://www.sozcu.com.tr/2018/gundem/hayati-arkaz-iyi-partiden-istifa-etti-2572599/|arşivtarihi=18 Temmuz 2020|ölüurl=evet}}</ref> Arkaz, 14 Ağustos 2018 tarihinde [[Milliyetçi Hareket Partisi]]'ne katıldı.<ref>{{Haber kaynağı|url=https://www.ntv.com.tr/turkiye/iyi-partiden-istifa-eden-hayati-arkaz-mhpye-katildi,WISAYTpLPkGpn4u5qEE8hA|başlık=İYİ Parti'den istifa eden Hayati Arkaz, MHP'ye katıldı|erişimtarihi=18 Temmuz 2020|tarih=14 Ağustos 2018|çalışma=|yayıncı=NTV|ad=|soyadı=|arşivurl=https://web.archive.org/web/20180815115700/https://www.ntv.com.tr/turkiye/iyi-partiden-istifa-eden-hayati-arkaz-mhpye-katildi,WISAYTpLPkGpn4u5qEE8hA|arşivtarihi=15 Ağustos 2018|ölüurl=hayır}}</ref>
+* 28 Ocak 2019 tarihinde [[İYİ Parti]] milletvekili [[Tamer Akkal]] partisinden istifa etti.<ref>{{Web kaynağı|url=https://www.haberturk.com/iyi-parti-manisa-milletvekili-tamer-akkal-partisinden-istifa-etti-2304640|başlık=İYİ Parti Manisa Milletvekili Tamer Akkal partisinden istifa etti|erişimtarihi=29 Ocak 2019|arşivtarihi=3 Şubat 2019|arşivurl=https://web.archive.org/web/20190203132954/https://www.haberturk.com/iyi-parti-manisa-milletvekili-tamer-akkal-partisinden-istifa-etti-2304640|tarih=28 Ocak 2019|ölüurl=evet|yayıncı=Habertürk.com}}</ref> 5 Şubat 2019 tarihinde [[Adalet ve Kalkınma Partisi|AK Parti]]'ye katıldı.<ref>{{Web kaynağı|url=https://www.aa.com.tr/tr/gunun-basliklari/iyi-partiden-istifa-eden-tamer-akkal-ak-partiye-gecti/1383818|başlık=İYİ Parti'den istifa eden Tamer Akkal AK Parti'ye geçti|erişimtarihi=27 Nisan 2020|arşivtarihi=7 Şubat 2019|arşivurl=https://web.archive.org/web/20190207182248/https://www.aa.com.tr/tr/gunun-basliklari/iyi-partiden-istifa-eden-tamer-akkal-ak-partiye-gecti/1383818|tarih=5 Şubat 2019|yayıncı=[[Anadolu Ajansı]]|ölüurl=hayır}}</ref>
+* 30 Ekim 2019 tarihinde [[Mustafa Yeneroğlu]] [[Adalet ve Kalkınma Partisi|AK Parti]]'den istifa etti.<ref>{{Haber kaynağı|url=https://tr.euronews.com/2019/10/30/akparti-milletvekili-yeneroglu-istifa-etti-partide-bircok-arkadas-benden-farkli-dusunmuyor|başlık=AK Parti milletvekili Yeneroğlu istifa etti: Parti içinde birçok arkadaşım benden farklı düşünmüyor|erişimtarihi=1 Ağustos 2026|arşivtarihi=14 Nisan 2024|arşivurl=https://web.archive.org/web/20240417133141/https://tr.euronews.com/2019/10/30/akparti-milletvekili-yeneroglu-istifa-etti-partide-bircok-arkadas-benden-farkli-dusunmuyor|tarih=30 Ekim 2019|yayıncı=Euronews}}</ref> 9 Mart 2020 tarihinde [[Demokrasi ve Atılım Partisi|DEVA Partisi]]'ne katıldı.<ref>{{Haber kaynağı|url=https://bianet.org/haber/babacan-in-partisi-deva-nin-basvurusu-yapildi-221126|başlık=Babacan'ın Partisi DEVA'nın Başvurusu Yapıldı|erişimtarihi=1 Ağustos 2026|arşivtarihi=19 Mart 2025|arşivurl=https://web.archive.org/web/20250419072208/https://bianet.org/haber/babacan-in-partisi-deva-nin-basvurusu-yapildi-221126|tarih=9 Mart 2020|yayıncı=Bianet}}</ref>
+* 1 Aralık 2019 tarihinde [[Demokratik Bölgeler Partisi]] eş genel başkanı seçilen [[Halkların Demokratik Partisi|HDP]]'li [[Salihe Aydeniz]] partisinden istifa ederek [[Demokratik Bölgeler Partisi|DBP]]'ye katıldı.<ref>{{Haber kaynağı|url=https://www.gazeteduvar.com.tr/politika/2019/11/30/saliha-aydeniz-ve-keskin-bayindir-dbp-es-genel-baskani-secildi/|başlık=Saliha Aydeniz ve Keskin Bayındır DBP Eş Genel Başkanı seçildi|erişimtarihi=18 Temmuz 2020|tarih=30 Kasım 2019|çalışma=|yayıncı=Gazete Duvar|ad=|soyadı=|arşivurl=https://web.archive.org/web/20200718114242/https://www.gazeteduvar.com.tr/politika/2019/11/30/saliha-aydeniz-ve-keskin-bayindir-dbp-es-genel-baskani-secildi/|arşivtarihi=18 Temmuz 2020|ölüurl=evet}}</ref>
+* 13 Şubat 2020 tarihinde [[İYİ Parti]] yönetimi ile fikirlerinin ters düşmesi sonucu partisinden istifa eden<ref>{{Haber kaynağı|url=https://www.sozcu.com.tr/2020/gundem/meral-aksenerden-istifa-aciklamasi-5625869/|başlık=Meral Akşener’den istifa açıklaması|erişimtarihi=18 Temmuz 2020|tarih=14 Şubat 2020|çalışma=|yayıncı=Sözcü Gazetesi|ad=|soyadı=|arşivurl=https://web.archive.org/web/20200218093220/https://www.sozcu.com.tr/2020/gundem/meral-aksenerden-istifa-aciklamasi-5625869/|arşivtarihi=18 Şubat 2020|ölüurl=evet}}</ref> [[Tuba Vural Çokal]], 11 Mart 2020 tarihinde [[Adalet ve Kalkınma Partisi|AK Parti]]'ye katıldı.<ref>{{Haber kaynağı|url=https://www.internethaber.com/iyi-partiden-istifa-eden-tuba-vural-cokal-ak-partiye-geciyor-2087758h.htm/|başlık=İYİ Parti'den istifa eden Tuba Vural Çokal, AK Parti'ye geçiyor|erişimtarihi=18 Temmuz 2020|tarih=10 Mart 2020|çalışma=|yayıncı=İnternet Haber|ad=|soyadı=|arşivurl=https://web.archive.org/web/20200718122154/https://www.internethaber.com/iyi-partiden-istifa-eden-tuba-vural-cokal-ak-partiye-geciyor-2087758h.htm/|arşivtarihi=18 Temmuz 2020|ölüurl=evet}}</ref>
+* 17 Şubat 2020 tarihinde [[İYİ Parti]]li [[İsmail Ok]] partisinden istifa etti.<ref>{{Haber kaynağı|url=https://www.hurriyet.com.tr/gundem/son-dakika-haberler-iyi-parti-balikesir-milletvekili-ismail-ok-partideki-gorevlerinden-istifa-etti-41448956|başlık=Son dakika haberler... İYİ Parti Balıkesir Milletvekili İsmail Ok, partisinden istifa etti|erişimtarihi=18 Temmuz 2020|arşivtarihi=19 Temmuz 2020|arşivurl=https://web.archive.org/web/20200719091131/https://www.hurriyet.com.tr/gundem/son-dakika-haberler-iyi-parti-balikesir-milletvekili-ismail-ok-partideki-gorevlerinden-istifa-etti-41448956|tarih=17 Şubat 2020|ölüurl=hayır|çalışma=|yayıncı=Hürriyet Gazetesi|ad=|soyadı=}}</ref> 20 Nisan 2022 tarihinde [[Adalet ve Kalkınma Partisi|AK Partiye]] katıldı.<ref>{{Web kaynağı | url = https://www.haber7.com/siyaset/haber/3215130-balikesir-milletvekili-ismail-ok-ak-partiye-katildi | başlık = Balıkesir Milletvekili İsmail Ok, AK Parti'ye katıldı | erişimtarihi = 20 Nisan 2022 | dil = Türkçe | çalışma = Haber7 | soyadı = Haber7 | arşivengelli = evet | arşivurl = https://web.archive.org/web/20220420100251/https://www.haber7.com/siyaset/haber/3215130-balikesir-milletvekili-ismail-ok-ak-partiye-katildi | arşivtarihi = 20 Nisan 2022 | ölüurl = hayır }}</ref>
+* 4 Mart 2020 tarihinde [[Saadet Partisi]]'nden istifa eden [[Cihangir İslam]],<ref>{{Web kaynağı|url=https://www.sozcu.com.tr/2020/gundem/milletvekili-cihangir-islam-saadet-partisinden-istifa-etti-5661080/|başlık=Milletvekili Cihangir İslam, Saadet Partisi’nden istifa etti|erişimtarihi=13 Mayıs 2020|arşivtarihi=5 Mart 2020|arşivurl=https://web.archive.org/web/20200305163520/https://www.sozcu.com.tr/2020/gundem/milletvekili-cihangir-islam-saadet-partisinden-istifa-etti-5661080/|tarih=4 Mart 2020|ölüurl=evet|çalışma=|yayıncı=Sözcü Gazetesi}}</ref> 9 Mart 2021 tarihinde [[Cumhuriyet Halk Partisi]]'ne katıldı.<ref>{{Web kaynağı | url = https://www.sozcu.com.tr/2021/gundem/cihangir-islam-chpye-katildi-6304472/ | başlık = Cihangir İslam CHP’ye katıldı | erişimtarihi = 9 Mart 2021 | dil = Türkçe | çalışma = [[Sözcü (gazete)|Sözcü]] | arşivurl = https://web.archive.org/web/20210309182204/https://www.sozcu.com.tr/2021/gundem/cihangir-islam-chpye-katildi-6304472/ | arşivtarihi = 9 Mart 2021}}</ref>
+* 4 Mayıs 2020 tarihinde [[Halkların Demokratik Partisi]]'nden istifa eden [[Ahmet Şık]], 19 Nisan 2021 tarihinde [[Türkiye İşçi Partisi (2017)|Türkiye İşçi Partisi]]'ne katıldı.<ref>{{Haber kaynağı|url=https://www.sozcu.com.tr/2021/gundem/ahmet-sik-turkiye-isci-partisine-katildi-6382941/|başlık=Ahmet Şık, Türkiye İşçi Partisi’ne katıldı|erişimtarihi=19 Nisan 2021|çalışma=19 Nisan 2021|yayıncı=[[Sözcü (gazete)|Sözcü.com]]|arşivurl=https://web.archive.org/web/20210419100013/https://www.sozcu.com.tr/2021/gundem/ahmet-sik-turkiye-isci-partisine-katildi-6382941/|arşivtarihi=19 Nisan 2021|ölüurl=hayır}}</ref>
+* 16 Kasım 2020 tarihinde [[İYİ Parti]] milletvekili [[İsmail Koncuk]] partisinden istifa etti.<ref>{{Haber kaynağı|url=https://t24.com.tr/haber/iyi-parti-adana-milletvekili-ismail-koncuk-partisinden-istifa-etti,915110|başlık=İyi Parti Adana Milletvekili İsmail Koncuk, partisinden istifa etti|erişimtarihi=16 Kasım 2020|arşivtarihi=16 Kasım 2020|arşivurl=https://web.archive.org/web/20201116120958/https://t24.com.tr/haber/iyi-parti-adana-milletvekili-ismail-koncuk-partisinden-istifa-etti,915110|tarih=16 Kasım 2020|ölüurl=hayır|çalışma=|yayıncı=T24|ad=|soyadı=}}</ref> 26 Ağustos 2021 tarihinde [[İsmail Koncuk]] kurucular kurulunda bulunduğu [[Zafer Partisi]]ne katıldı.<ref>{{Web kaynağı|url=https://www.haberturk.com/zafer-partisi-kuruculari-kimler-iste-zfer-partisi-kurucular-kurulu-uyeleri-tam-liste-3172362|başlık=Zafer Partisi kurucuları kimler?|erişimtarihi=28 Ağustos 2021|arşivtarihi=26 Ağustos 2021|arşivurl=https://web.archive.org/web/20210826104823/https://www.haberturk.com/zafer-partisi-kuruculari-kimler-iste-zfer-partisi-kurucular-kurulu-uyeleri-tam-liste-3172362|dil=Türkçe|çalışma = [[Habertürk (gazete)|Habertürk]]}}</ref> 7 Nisan 2022'de Zafer Partisinden istifa etti.<ref>{{Web kaynağı|url=https://www.cumhuriyet.com.tr/siyaset/adana-milletvekili-ismail-koncuk-zafer-partisinden-istifa-etti-bu-yonetim-anlayisi-ile-maalesef-1923521|başlık=Adana Milletvekili İsmail Koncuk, Zafer Partisi'nden istifa etti: 'Bu yönetim anlayışı ile maalesef...'|erişimtarihi=7 Nisan 2022|arşivtarihi=7 Nisan 2022|arşivurl=https://web.archive.org/web/20220407121806/https://www.cumhuriyet.com.tr/siyaset/adana-milletvekili-ismail-koncuk-zafer-partisinden-istifa-etti-bu-yonetim-anlayisi-ile-maalesef-1923521|dil=Türkçe|çalışma = [[Cumhuriyet (gazete)|Cumhuriyet]]}}</ref> 25 Mayıs 2022'de tekrar İYİ Partiye katıldı.<ref>{{Web kaynağı|url=https://www.cumhuriyet.com.tr/turkiye/ismail-koncuk-yeniden-iyi-parti-saflarina-katiliyor-1939553|başlık=İsmail Koncuk, yeniden İYİ Parti saflarına katılıyor|erişimtarihi=29 Haziran 2022|dil=Türkçe|çalışma = [[Cumhuriyet (gazete)|Cumhuriyet]]|arşivurl=https://web.archive.org/web/20220629114358/https://www.cumhuriyet.com.tr/turkiye/ismail-koncuk-yeniden-iyi-parti-saflarina-katiliyor-1939553|arşivtarihi=29 Haziran 2022|ölüurl=hayır}}</ref>
+*28 Ocak 2021 tarihinde [[Cumhuriyet Halk Partisi|CHP]]'den istifa eden<ref name=":1">{{Haber kaynağı|url=https://www.sozcu.com.tr/2021/gundem/son-dakika-uc-milletvekili-chpden-istifa-etti-6234599/|başlık=Son dakika… Üç milletvekili CHP’den istifa etti|erişimtarihi=29 Ocak 2021|tarih=29 Ocak 2021|çalışma=|yayıncı=Sözcü Gazetesi|ad=|soyadı=|arşivurl=https://web.archive.org/web/20210129142507/https://www.sozcu.com.tr/2021/gundem/son-dakika-uc-milletvekili-chpden-istifa-etti-6234599/|arşivtarihi=29 Ocak 2021|ölüurl=hayır}}</ref> ve kısa bir süre bağımsız milletvekilliği yapan [[Hüseyin Avni Aksoy (1956 doğumlu siyasetçi)|Hüseyin Avni Aksoy]] ve [[Özcan Özel]] 17 Mayıs 2021 tarihinde kurucular kurulunda bulundukları [[Memleket Partisi]]'ne katıldılar.<ref name=":2">{{Haber kaynağı|url=https://www.bbc.com/turkce/haberler-turkiye-57143930|başlık=Muharrem İnce Memleket Partisi'ni kurdu: Partinin kaç milletvekili var, MYK üyeleri kimler?|erişimtarihi=17 Mayıs 2021|dil=Türkçe|çalışma=BBC News Türkçe|arşivurl=https://web.archive.org/web/20210517151535/https://www.bbc.com/turkce/haberler-turkiye-57143930|arşivtarihi=17 Mayıs 2021|ölüurl=hayır}}</ref>
+*28 Ocak 2021 tarihinde [[Cumhuriyet Halk Partisi|CHP]]'den istifa eden<ref name=":1" /> ve kısa bir süre bağımsız milletvekilliği yapan [[Mehmet Ali Çelebi]] 17 Mayıs 2021 tarihinde kurucular kurulunda bulunduğu [[Memleket Partisi]]ne katıldı.<ref name=":2" /> Çelebi, 25 Şubat 2022 tarihinde Memleket Partisinden istifa etti.<ref>{{Web kaynağı|url=https://www.birgun.net/haber/mehmet-ali-celebi-partisini-elestirerek-istifa-etti-378457|başlık=Mehmet Ali Çelebi, partisini eleştirerek istifa etti|erişimtarihi=25 Şubat 2022|arşivtarihi=25 Şubat 2022|arşivurl=https://web.archive.org/web/20220225064907/https://www.birgun.net/haber/mehmet-ali-celebi-partisini-elestirerek-istifa-etti-378457|dil=Türkçe|çalışma=birgun.net}}</ref> Çelebi, 11 Ekim 2022 tarihinde [[Adalet ve Kalkınma Partisi|AK Partiye]] katıldı.<ref>{{Web kaynağı | url = https://www.haberturk.com/mehmet-ali-celebi-ak-parti-ye-gecti-3528227 | başlık = Mehmet Ali Çelebi AK Parti'ye geçti | erişimtarihi = 11 Ekim 2022 | tarih = 11 Ekim 2022 | dil = Türkçe | çalışma = [[Habertürk (gazete)|Habertürk]] | arşivurl = https://web.archive.org/web/20221011084302/https://www.haberturk.com/mehmet-ali-celebi-ak-parti-ye-gecti-3528227 | arşivtarihi = 11 Ekim 2022}}</ref>
+*25 Haziran 2021 tarihinde [[Cumhuriyet Halk Partisi|CHP]] milletvekili [[Sera Kadıgil]], [[Türkiye İşçi Partisi (2017)|Türkiye İşçi Partisi]]'ne katılmak amacıyla partisinden istifa etti.<ref>{{Web kaynağı | url = https://www.cumhuriyet.com.tr/haber/sera-kadigil-chpden-istifa-ettigini-acikladi-iste-yeni-partisi-1847281 | başlık = Sera Kadıgil CHP'den istifa ettiğini açıkladı! İşte yeni partisi | erişimtarihi = 25 Haziran 2021 | dil = Türkçe | çalışma = [[Cumhuriyet (gazete)|Cumhuriyet]] | arşivurl = https://web.archive.org/web/20210625091652/https://www.cumhuriyet.com.tr/haber/sera-kadigil-chpden-istifa-ettigini-acikladi-iste-yeni-partisi-1847281 | arşivtarihi = 25 Haziran 2021}}</ref>
+
+=== Partilerinden ihraç edilen ve bağımsız olanlar ===
+{{div sütunu|small=yes|colwidth=10em|rules=yes}}
+* [[Mensur Işık]] ([[Halkların Demokratik Partisi|HDP]])
+* [[Tuma Çelik]] ([[Halkların Demokratik Partisi|HDP]])
+{{div sütunu-son}}
+----
+* 20 Temmuz 2020 tarihinde hakkındaki cinsel saldırı iddiaları sebebiyle [[Halkların Demokratik Partisi|HDP]]'li [[Tuma Çelik]], partisinden ihraç edildi.<ref>{{Haber kaynağı|url=https://www.gazeteduvar.com.tr/politika/2020/07/20/tuma-celik-hdpden-ihrac-edildi/|başlık=Tuma Çelik HDP'den ihraç edildi|erişimtarihi=22 Temmuz 2020|tarih=20 Temmuz 2020|çalışma=|yayıncı=Gazete Duvar|ad=|soyadı=|arşivurl=https://web.archive.org/web/20200721050420/https://www.gazeteduvar.com.tr/politika/2020/07/20/tuma-celik-hdpden-ihrac-edildi/|arşivtarihi=21 Temmuz 2020|ölüurl=evet}}</ref>
+* 28 Temmuz 2020 tarihinde eşine şiddet uyguladığı gerekçesiyle [[Halkların Demokratik Partisi|HDP]]'li [[Mensur Işık]], partisinden iki yıllığına uzaklaştırma cezası aldı.<ref>{{Haber kaynağı|url=https://www.aa.com.tr/tr/politika/hdpden-mus-milletvekili-mensur-isika-ceza/1925139|başlık=HDP'den Muş Milletvekili Mensur Işık'a ceza|erişimtarihi=14 Ağustos 2020|tarih=28 Temmuz 2020|çalışma=|yayıncı=Anadolu Ajansı|ad=|soyadı=|arşivurl=https://web.archive.org/web/20200809073657/https://www.aa.com.tr/tr/politika/hdpden-mus-milletvekili-mensur-isika-ceza/1925139|arşivtarihi=9 Ağustos 2020|ölüurl=hayır}}</ref> İki yıl sonra Aralık 2022'de tekrar HDP'ye katıldı.
+
+=== Partilerinden ihraç edilen ve başka partilere katılanlar ===
+{{div sütunu|small=yes|colwidth=15em|rules=yes}}
+* [[Öztürk Yılmaz]] ([[Cumhuriyet Halk Partisi|CHP]] → [[Yenilik Partisi|YP]])
+* [[Erhan Usta]] ([[Milliyetçi Hareket Partisi|MHP]] → [[İYİ Parti]])
+* [[Ümit Özdağ]] ([[İYİ Parti]] → [[Zafer Partisi|ZP]])
+* [[Cemal Enginyurt]] ([[Milliyetçi Hareket Partisi|MHP]] → [[Demokrat Parti (2007)|DP]])
+{{div sütunu-son}}
+
+----
+* [[Türkçe ezan]] ve [[Cumhuriyet Halk Partisi|CHP]] Genel Başkanı [[Kemal Kılıçdaroğlu]]'nu hedef alan açıklamaları nedeniyle kesin ihraç talebiyle iki kez disiplin kuruluna sevk edilen [[Öztürk Yılmaz]], 20 Kasım 2018 tarihinde CHP'den ihraç edildi.<ref>{{Haber kaynağı|url=https://tr.sputniknews.com/politika/201811201036241666-chp-ozturk-yilmaz-ihrac/|başlık=Öztürk Yılmaz CHP'den ihraç edildi|erişimtarihi=18 Temmuz 2020|arşivtarihi=30 Temmuz 2019|arşivurl=https://web.archive.org/web/20190730133910/https://tr.sputniknews.com/politika/201811201036241666-chp-ozturk-yilmaz-ihrac/|tarih=20 Kasım 2018|ölüurl=evet|çalışma=|yayıncı=Sputnik Türkiye|ad=|soyadı=}}</ref> 20 Temmuz 2020 tarihinde kurucusu olduğu [[Yenilik Partisi]]'ne katıldı.<ref>{{Haber kaynağı|url=https://www.sozcu.com.tr/2020/gundem/ozturk-yilmazin-partisinin-ismi-belli-oldu-5941192/|başlık=Öztürk Yılmaz’ın Yenilik Partisi’nin kuruluş dilekçesi İçişleri Bakanlığı’na sunuldu|erişimtarihi=12 Ağustos 2020|arşivtarihi=20 Temmuz 2020|arşivurl=https://web.archive.org/web/20200720171603/https://www.sozcu.com.tr/2020/gundem/ozturk-yilmazin-partisinin-ismi-belli-oldu-5941192/|tarih=20 Temmuz 2020|ölüurl=evet|çalışma=|yayıncı=Sözcü Gazetesi|ad=|soyadı=}}</ref>
+* 16 Ocak 2019 tarihinde [[Milliyetçi Hareket Partisi|MHP]]'li [[Erhan Usta]] partisinden ihraç edildi.<ref>{{Haber kaynağı|url=https://www.sozcu.com.tr/2019/gundem/son-dakika-mhp-samsun-milletvekili-erhan-usta-ihrac-edildi-3152349/|başlık=MHP Samsun milletvekili Erhan Usta ihraç edildi|erişimtarihi=18 Temmuz 2020|arşivtarihi=18 Temmuz 2020|arşivurl=https://web.archive.org/web/20200718120821/https://www.sozcu.com.tr/2019/gundem/son-dakika-mhp-samsun-milletvekili-erhan-usta-ihrac-edildi-3152349/|tarih=16 Ocak 2019|ölüurl=evet|çalışma=|yayıncı=Sözcü Gazetesi|ad=|soyadı=}}</ref> 9 Eylül 2020 tarihinde [[İYİ Parti]]'ye katıldı.<ref>{{Web kaynağı|url=https://www.sozcu.com.tr/2020/gundem/mhpden-ihrac-edilen-erhan-usta-duzenlenen-torenle-iyi-partiye-gecti-6030182/|başlık=MHP'den ihraç edilen Erhan Usta, İYİ Parti'ye geçti |tarih=9 Eylül 2020|erişimtarihi=10 Eylül 2020|arşivtarihi=23 Ocak 2021|arşivurl=https://web.archive.org/web/20210123011925/https://www.sozcu.com.tr/2020/gundem/mhpden-ihrac-edilen-erhan-usta-duzenlenen-torenle-iyi-partiye-gecti-6030182/amp/|ölüurl=evet}}</ref>
+* 16 Kasım 2020 tarihinde İYİ Parti milletvekili [[Ümit Özdağ]] partisinden ihraç edildi.<ref>{{Haber kaynağı|url=https://t24.com.tr/haber/iyi-parti-kararini-verdi-umit-ozdag-partiden-ihrac-edildi,915114|başlık=İyi Parti kararını verdi; Ümit Özdağ partiden ihraç edildi|erişimtarihi=16 Kasım 2020|arşivtarihi=16 Kasım 2020|arşivurl=https://web.archive.org/web/20201116122351/https://t24.com.tr/haber/iyi-parti-kararini-verdi-umit-ozdag-partiden-ihrac-edildi,915114|tarih=16 Kasım 2020|ölüurl=hayır|çalışma=|yayıncı=T24|ad=|soyadı=}}</ref> 13 Ocak 2021 tarihinde Ankara 1. Asliye Hukuk Mahkemesi Ümit Özdağ'ın ihraç kararını iptal etti.<ref>{{Haber kaynağı|url=https://www.cumhuriyet.com.tr/haber/mahkeme-umit-ozdagin-iyi-partiden-ihrac-kararini-iptal-etti-1805702|başlık=Mahkeme Ümit Özdağ’ın İYİ Parti’den ihraç kararını iptal etti|erişimtarihi=29 Ocak 2021|arşivtarihi=13 Ocak 2021|arşivurl=https://web.archive.org/web/20210113111211/http://www.cumhuriyet.com.tr/haber/mahkeme-umit-ozdagin-iyi-partiden-ihrac-kararini-iptal-etti-1805702|tarih=13 Ocak 2021|ölüurl=hayır|çalışma=|yayıncı=Cumhuriyet Gazetesi|ad=|soyadı=}}</ref> 4 Mart 2021 tarihinde kendi isteği üzerine partisinden istifa etti.<ref name=":0">{{Web kaynağı|url=https://www.hurriyet.com.tr/gundem/son-dakika-iyi-partili-umit-ozdag-aciklamalarda-bulunuyor-41754704|başlık=Son dakika... Ümit Özdağ, İYİ Parti'den istifa ettiğini açıkladı|erişimtarihi=4 Mart 2021|arşivtarihi=4 Mart 2021|arşivurl=https://web.archive.org/web/20210304083701/https://www.hurriyet.com.tr/gundem/son-dakika-iyi-partili-umit-ozdag-aciklamalarda-bulunuyor-41754704|dil=Türkçe|çalışma=[[Hürriyet (gazete)|Hürriyet]]}}</ref> 26 Ağustos 2021 tarihinde [[Ümit Özdağ]] kurucusu olduğu [[Zafer Partisi]]ne katıldı.<ref>{{Web kaynağı|url=https://www.sozcu.com.tr/2021/gundem/umit-ozdag-zafer-partisinin-kurulus-belgesini-teslim-aldi-6615195/|başlık=Ümit Özdağ, Zafer Partisi’nin kuruluş belgesini teslim aldı|erişimtarihi=28 Ağustos 2021|arşivtarihi=26 Ağustos 2021|arşivurl=https://web.archive.org/web/20210826165334/https://www.sozcu.com.tr/2021/gundem/umit-ozdag-zafer-partisinin-kurulus-belgesini-teslim-aldi-6615195/|dil=Türkçe|çalışma = [[Sözcü (gazete)|Sözcü]]}}</ref>
+* 30 Temmuz 2020 tarihinde [[Adalet ve Kalkınma Partisi|AK Parti]]'ye yönelik eleştirileri sebebiyle [[Milliyetçi Hareket Partisi|MHP]]'li [[Cemal Enginyurt]] partisinden ihraç edildi.<ref>{{Haber kaynağı|url=https://www.sozcu.com.tr/2020/gundem/son-dakika-mhpli-cemal-enginyurt-partisinden-ihrac-edildi-5961169/|başlık=Son dakika… MHP’li Cemal Enginyurt partisinden ihraç edildi!|erişimtarihi=20 Temmuz 2020|arşivtarihi=30 Temmuz 2020|arşivurl=https://web.archive.org/web/20200730082613/https://www.sozcu.com.tr/2020/gundem/son-dakika-mhpli-cemal-enginyurt-partisinden-ihrac-edildi-5961169/|tarih=20 Temmuz 2020|ölüurl=evet|çalışma=|yayıncı=Sözcü Gazetesi|ad=|soyadı=}}</ref> 18 Aralık 2020 tarihinde [[Demokrat Parti (2007)|Demokrat Partiye]] katıldı.<ref>{{Haber kaynağı|url=https://www.birgun.net/haber/mhp-den-ihrac-edilen-enginyurt-dp-de-bahceli-ye-hakkimi-helal-ettim-327146|başlık=MHP'den ihraç edilen Enginyurt, DP'de: Bahçeli'ye hakkımı helal ettim|erişimtarihi=20 Aralık 2020|arşivtarihi=29 Aralık 2020|arşivurl=https://web.archive.org/web/20201229115523/https://www.birgun.net/haber/mhp-den-ihrac-edilen-enginyurt-dp-de-bahceli-ye-hakkimi-helal-ettim-327146|tarih=18 Aralık 2020|ölüurl=hayır|çalışma=|yayıncı=BirGün|ad=|soyadı=}}</ref>
+
+=== Görevdeyken ölenler ===
+{{div sütunu|small=yes|colwidth=10em|rules=yes}}
+* [[Erdin Bircan]] ([[Cumhuriyet Halk Partisi|CHP]])
+* [[Kazım Arslan (1954 doğumlu siyasetçi)|Kazım Arslan]] ([[Cumhuriyet Halk Partisi|CHP]])
+* [[Markar Esayan]] ([[Adalet ve Kalkınma Partisi|AK Parti]])
+* [[İsmet Uçma]] ([[Adalet ve Kalkınma Partisi|AK Parti]])
+* [[İmran Kılıç]] ([[Adalet ve Kalkınma Partisi|AK Parti]])
+* [[Yakup Taş]] ([[Adalet ve Kalkınma Partisi|AK Parti]])
+* [[Deniz Baykal]] ([[Cumhuriyet Halk Partisi|CHP]])
+{{div sütunu-son}}
+
+----
+* 18 Kasım 2018 tarihinde [[Cumhuriyet Halk Partisi|CHP]] [[Edirne]] milletvekili [[Erdin Bircan]] 30 Temmuz'da geçirdiği beyin kanaması sonrasında alındığı yoğun bakımda hayatını kaybetti<ref name='hurriyet'>{{Web kaynağı | url = http://www.hurriyet.com.tr/gundem/son-dakika-chpli-milletvekili-erdin-bircan-hayatini-kaybetti-40966801 | başlık = Son dakika… CHP'li Milletvekili Erdin Bircan hayatını kaybetti | erişimtarihi = 25 Eylül 2018 | yayımcı = [[Hürriyet (gazete)|Hürriyet Gazetesi]] | tarih =  | yazar =  | arşivengelli = evet}}</ref>
+* 7 Haziran 2019 tarihinde [[Cumhuriyet Halk Partisi|CHP]] [[Denizli]] milletvekili [[Kazım Arslan (1954 doğumlu siyasetçi)|Kazım Arslan]] beyin kanaması sebebiyle hayatını kaybetti.<ref>{{Haber kaynağı|url=https://www.sozcu.com.tr/2019/gundem/son-dakika-chp-denizli-milletvekili-kazim-arslan-hayatini-kaybetti-5063320/|başlık=CHP Denizli Milletvekili Kazım Arslan hayatını kaybetti|erişimtarihi=18 Temmuz 2020|tarih=7 Haziran 2019|çalışma=|yayıncı=Sözcü Gazetesi|ad=|soyadı=|arşivurl=https://web.archive.org/web/20200718114409/https://www.sozcu.com.tr/2019/gundem/son-dakika-chp-denizli-milletvekili-kazim-arslan-hayatini-kaybetti-5063320/|arşivtarihi=18 Temmuz 2020|ölüurl=evet}}</ref>
+* 16 Ekim 2020 tarihinde [[Adalet ve Kalkınma Partisi|AK Parti]] [[İstanbul]] milletvekili [[Markar Esayan]] mide kanseri sebebiyle hayatını kaybetti.<ref>{{Haber kaynağı|url=https://www.haberturk.com/son-dakika-ak-partili-milletvekili-markar-esayan-hayatini-kaybetti-2838151|başlık=Son dakika! AK Parti Milletvekili Markar Esayan hayatını kaybetti|erişimtarihi=16 Ekim 2020|tarih=16 Ekim 2020|çalışma=|yayıncı=|ad=|soyadı=|arşivurl=https://web.archive.org/web/20201017022818/https://www.haberturk.com/son-dakika-ak-partili-milletvekili-markar-esayan-hayatini-kaybetti-2838151|arşivtarihi=17 Ekim 2020|ölüurl=hayır}}</ref>
+* 11 Ekim 2021 tarihinde [[Adalet ve Kalkınma Partisi|AK Parti]] [[İstanbul]] milletvekili [[İsmet Uçma]] akciğer kanseri sebebiyle hayatını kaybetti.<ref>{{Web kaynağı | url = https://www.cnnturk.com/turkiye/son-dakika-ak-parti-milletvekili-ismet-ucma-hayatini-kaybetti | başlık = SON DAKİKA: AK Parti milletvekili İsmet Uçma hayatını kaybetti | erişimtarihi = 27 Ekim 2021 | dil = Türkçe | çalışma = [[CNN Türk]] | arşivurl = https://web.archive.org/web/20211011140434/https://www.cnnturk.com/turkiye/son-dakika-ak-parti-milletvekili-ismet-ucma-hayatini-kaybetti | arşivtarihi = 11 Ekim 2021}}</ref>
+*18 Kasım 2021 tarihinde [[Adalet ve Kalkınma Partisi|AK Parti]] [[Kahramanmaraş]] milletvekili [[İmran Kılıç]] COVID-19 sebebiyle hayatını kaybetti.<ref>{{Web kaynağı | url = https://www.sozcu.com.tr/2021/gundem/akp-milletvekili-imran-kilic-hayatini-kaybetti-6777028/ | başlık = AKP Milletvekili İmran Kılıç hayatını kaybetti | erişimtarihi = 18 Kasım 2021 | dil = Türkçe | çalışma = [[Sözcü (gazete)|Sözcü]] | arşivurl = https://web.archive.org/web/20211118183909/https://www.sozcu.com.tr/2021/gundem/akp-milletvekili-imran-kilic-hayatini-kaybetti-6777028/ | arşivtarihi = 18 Kasım 2021}}</ref>
+*7 Şubat 2023 tarihinde [[Adalet ve Kalkınma Partisi|AK Parti]] [[Adıyaman (il)|Adıyaman]] milletvekili [[Yakup Taş]], [[2023 Kahramanmaraş depremleri|2023 depreminde]] hayatını kaybetti.<ref>{{Web kaynağı|url=https://www.cumhuriyet.com.tr/siyaset/son-dakika-akp-milletvekili-yakup-tas-yasamini-yitirdi-2049186|başlık=Son Dakika: AKP Milletvekili Yakup Taş yaşamını yitirdi|erişimtarihi=7 Şubat 2023|dil=Türkçe|çalışma = [[Cumhuriyet (gazete)|Cumhuriyet]]|arşivurl=https://web.archive.org/web/20230207125556/https://www.cumhuriyet.com.tr/siyaset/son-dakika-akp-milletvekili-yakup-tas-yasamini-yitirdi-2049186|arşivtarihi=7 Şubat 2023|ölüurl=hayır}}</ref>
+*11 Şubat 2023 tarihinde [[Cumhuriyet Halk Partisi|CHP]] eski genel başkanı ve [[Antalya (il)|Antalya]] milletvekili [[Deniz Baykal]] uykusunda kalp krizi geçirerek hayatını kaybetti.<ref>{{Web kaynağı|url=https://www.sozcu.com.tr/2023/gundem/son-dakika-deniz-baykal-hayatini-kaybetti-7588040/|başlık=Deniz Baykal hayatını kaybetti|erişimtarihi=11 Şubat 2023|dil=Türkçe|çalışma = [[Sözcü (gazete)|Sözcü]]|arşivurl=https://web.archive.org/web/20230211053223/https://www.sozcu.com.tr/2023/gundem/son-dakika-deniz-baykal-hayatini-kaybetti-7588040/|arşivtarihi=11 Şubat 2023|ölüurl=hayır}}</ref>
+
+== Milletvekilleri ==
+{| class="wikitable sortable" style="font-size:90%;"
+|-
+! Seçim Bölgesi !! Milletvekili !! colspan="2"| Siyasi Parti !! colspan="2"| Değişiklik
+|-
+| rowspan=15| '''[[Adana milletvekilleri listesi|Adana]]''' || [[Jülide Sarıeroğlu]] || rowspan=5 style="background: #ed8b00"| || rowspan=5| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Tamer Dağlı]]
+|-
+| [[Mehmet Şükrü Erdinç]]
+|-
+| [[Ahmet Zenbilci]]
+|-
+| [[Abdullah Doğru]]
+|-
+| [[Ayhan Barut]] || rowspan=4 style="background: #D70000"|  || rowspan=4| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Orhan Sümer]]
+|-
+| [[Müzeyyen Şevkin]]
+|-
+| [[Burhanettin Bulut]]
+|-
+| [[Tülay Hatimoğulları|Tülay Hatimoğulları Oruç]] || rowspan=2 style="background: #922790"| || rowspan=2| [[Halkların Demokratik Partisi]]
+|-
+| [[Kemal Peköz]]
+|-
+| [[İsmail Koncuk]] || rowspan=2 style="background: #38b4e7"| || rowspan=2| [[İYİ Parti]]
+|-
+| [[Mehmet Metanet Çulhaoğlu]]
+|-
+| [[Muharrem Varlı]] || rowspan=2 style="background: #870000"| || rowspan=2| [[Milliyetçi Hareket Partisi]]
+|-
+| [[Ayşe Sibel Ersoy]]
+|-
+! colspan=6|
+|-
+| rowspan=5| '''[[Adıyaman milletvekilleri listesi|Adıyaman]]''' || [[Ahmet Aydın (1971 doğumlu siyasetçi)|Ahmet Aydın]] || rowspan=4 style="background: #ed8b00"| || rowspan=4| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[İbrahim Halil Fırat]]
+|-
+| [[Muhammed Fatih Toprak]]
+|-
+| [[Yakup Taş]] || style="background:#000000"| || Ölüm
+|-
+| [[Abdurrahman Tutdere]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=6| '''[[Afyonkarahisar milletvekilleri listesi|Afyonkarahisar]]''' || [[Veysel Eroğlu]] || rowspan=3 style="background: #ed8b00"| || rowspan=3| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Ali Özkaya]]
+|-
+| [[İbrahim Yurdunuseven]]
+|-
+| [[Burcu Köksal]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+| [[Mehmet Taytak]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+| [[Gültekin Uysal]] || style="background: #38b4e7"| || [[İYİ Parti]] || style="background:#EE151F" | || [[Demokrat Parti (2007)|Demokrat Parti]]
+|-
+! colspan=6|
+|-
+| rowspan=4| '''[[Ağrı milletvekilleri listesi|Ağrı]]''' || [[Berdan Öztürk]] || rowspan=3 style="background: #922790"| || rowspan=3| [[Halkların Demokratik Partisi]]
+|-
+| [[Dirayet Taşdemir]]
+|-
+| [[Abdullah Koç]]
+|-
+| [[Ekrem Çelebi]] || style="background: #ed8b00"| || [[Adalet ve Kalkınma Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=4| '''[[Aksaray milletvekilleri listesi|Aksaray]]''' || [[İlknur İnceöz]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Cengiz Aydoğdu]]
+|-
+| [[Ramazan Kaşlı]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+| [[Ayhan Erel]] || style="background: #38b4e7"| || [[İYİ Parti]]
+|-
+! colspan=6|
+|-
+| rowspan=3| '''[[Amasya milletvekilleri listesi|Amasya]]''' || [[Mustafa Levent Karahocagil]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Hasan Çilez]]
+|-
+| [[Mustafa Tuncer]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=13| '''[[Ankara milletvekilleri listesi|Ankara (I)]]''' || [[Tekin Bingöl]] || rowspan=5 style="background: #D70000"| || rowspan=5| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Levent Gök]]
+|-
+| [[Ali Haydar Hakverdi]]
+|-
+| [[Bülent Kuşoğlu]]
+|-
+| [[Gamze Taşcıer]]
+|-
+| [[Tuğrul Türkeş]] || rowspan=4 style="background: #ed8b00"| || rowspan=4| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Fatih Şahin (siyasetçi)|Fatih Şahin]]
+|-
+| [[Yalçın Akdoğan]]
+|-
+| [[Ali İhsan Arslan]]
+|-
+| [[Koray Aydın]] || rowspan=2 style="background: #38b4e7"| || rowspan=2| [[İYİ Parti]]
+|-
+| [[İbrahim Halil Oral]]
+|-
+| [[Mevlüt Karakaya]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+| [[Filiz Kerestecioğlu]] || style="background: #922790"| || [[Halkların Demokratik Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=11| '''[[Ankara milletvekilleri listesi|Ankara (II)]]''' || [[Mustafa Destici]] || rowspan=6 style="background: #ed8b00"| || rowspan=6| [[Adalet ve Kalkınma Partisi]] || style="background:#ED1C24" | || [[Büyük Birlik Partisi]]
+|-
+| [[Lütfiye Selva Çam]]
+|-
+| [[Emrullah İşler]]
+|-
+| [[Orhan Yegin]]
+|-
+| [[Arife Polat Düzgün]]
+|-
+| [[Zeynep Yıldız]]
+|-
+| [[Murat Emir]] || rowspan=2 style="background: #D70000"| || rowspan=2| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Yıldırım Kaya]]
+|-
+| [[Sadir Durmaz]] || rowspan=2 style="background: #870000"| || rowspan=2| [[Milliyetçi Hareket Partisi]]
+|-
+| [[Nevin Taşlıçay]]
+|-
+| [[Şenol Sunat]] || style="background: #38b4e7"| || [[İYİ Parti]]
+|-
+! colspan=6|
+|-
+| rowspan=12| '''[[Ankara milletvekilleri listesi|Ankara (III)]]''' || [[Naci Bostancı]] || rowspan=5 style="background: #ed8b00"| || rowspan=5| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Asuman Erdoğan]]
+|-
+| [[Nevzat Ceylan]]
+|-
+| [[Barış Aydın]]
+|-
+| [[Hacı Turan]]
+|-
+| [[Haluk Koç]] || rowspan=3 style="background: #D70000"| || rowspan=3| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Nihat Yeşil]]
+|-
+| [[Servet Ünsal]]
+|-
+| [[Yaşar Yıldırım]] || rowspan=2 style="background: #870000"| || rowspan=2| [[Milliyetçi Hareket Partisi]]
+|-
+| [[Erkan Haberal]]
+|-
+| [[Durmuş Yılmaz]] || rowspan=2 style="background: #38b4e7"| || rowspan=2| [[İYİ Parti]]
+|-
+| [[Ayhan Altıntaş]]
+|-
+! colspan=6|
+|-
+| rowspan=16| '''[[Antalya milletvekilleri listesi|Antalya]]''' || [[Mevlüt Çavuşoğlu]] || rowspan=6 style="background: #ed8b00"| || rowspan=6| [[Adalet ve Kalkınma Partisi]] || style="background:#000000"| || Milletvekilliğinden istifa ([[Dışişleri Bakanlığı (Türkiye)|Dışişleri Bakanlığı]]'na atandı)
+|-
+| [[Mustafa Köse]]
+|-
+| [[Sena Nur Çelik]]
+|-
+| [[İbrahim Aydın (1962 doğumlu siyasetçi)|İbrahim Aydın]]
+|-
+| [[Atay Uslu]]
+|-
+| [[Kemal Çelik (1956 doğumlu siyasetçi)|Kemal Çelik]]
+|-
+| [[Deniz Baykal]] || rowspan=5 style="background: #D70000"| || rowspan=5| [[Cumhuriyet Halk Partisi]] || style="background:#000000"| || Ölüm
+|-
+| [[Çetin Osman Budak]]
+|-
+| [[Rafet Zeybek]]
+|-
+| [[Aydın Özer]]
+|-
+| [[Cavit Arı]]
+|-
+| [[Feridun Bahşi]] || rowspan=3 style="background: #38b4e7"| || rowspan=3| [[İYİ Parti]]
+|-
+| [[Hasan Subaşı]]
+|-
+| [[Tuba Vural Çokal]] || style="background: #ed8b00"| || [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Abdurrahman Başkan]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+| [[Kemal Bülbül]] || style="background: #922790"| || [[Halkların Demokratik Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=2| '''[[Ardahan milletvekilleri listesi|Ardahan]]''' || [[Orhan Atalay]] || style="background: #ed8b00"| || [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Öztürk Yılmaz]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]] || style="background:#1974CE"| || [[Yenilik Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=2| '''[[Artvin milletvekilleri listesi|Artvin]]''' || [[Ertunç Erkan Balta]] || style="background: #ed8b00"| || [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Uğur Bayraktutan]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=8| '''[[Aydın milletvekilleri listesi|Aydın]]''' || [[Mustafa Savaş]] || rowspan=4 style="background: #ed8b00"| || rowspan=4| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Bekir Kuvvet Erim]]
+|-
+| [[Metin Yavuz]]
+|-
+| [[Rıza Posacı]]
+|-
+| [[Bülent Tezcan]] || rowspan=3 style="background: #D70000"| || rowspan=3| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Hüseyin Yıldız (1967 doğumlu siyasetçi)|Hüseyin Yıldız]]
+|-
+| [[Süleyman Bülbül]]
+|-
+| [[Aydın Adnan Sezgin]] || style="background: #38b4e7"| || [[İYİ Parti]]
+|-
+! colspan=6|
+|-
+| rowspan=9| '''[[Balıkesir milletvekilleri listesi|Balıkesir]]''' || [[Adil Çelik]] || rowspan=5 style="background: #ed8b00"| || rowspan=5| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Belgin Uygur]]
+|-
+| [[Yavuz Subaşı]]
+|-
+| [[Mustafa Canbey]]
+|-
+| [[Pakize Mutlu Aydemir]]
+|-
+| [[Ahmet Akın]] || rowspan=3 style="background: #D70000"| || rowspan=3| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Fikret Şahin]]
+|-
+| [[Ensar Aytekin]]
+|-
+| [[İsmail Ok]] || style="background: #38b4e7"| || [[İYİ Parti]] || style="background:#ed8b00"| || [[Adalet ve Kalkınma Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=2| '''[[Bartın milletvekilleri listesi|Bartın]]''' || [[Yılmaz Tunç]] || style="background: #ed8b00"| || [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Aysu Bankoğlu]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=5| '''[[Batman milletvekilleri listesi|Batman]]''' || [[Feleknas Uca]] || rowspan=4 style="background: #922790"| || rowspan=4| [[Halkların Demokratik Partisi]]
+|-
+| [[Necdet İpekyüz]]
+|-
+| [[Ayşe Acar Başaran]]
+|-
+| [[Mehmet Rüştü Tiryaki|Mehmet Ruştu Tiryaki]]
+|-
+| [[Ziver Özdemir]] || style="background: #ed8b00"| || [[Adalet ve Kalkınma Partisi]]
+|-
+! colspan=6|
+|-
+| '''[[Bayburt milletvekilleri listesi|Bayburt]]''' || [[Fetani Battal]] || style="background: #ed8b00"| || [[Adalet ve Kalkınma Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=2| '''[[Bilecik milletvekilleri listesi|Bilecik]]''' || [[Selim Yağcı]] || style="background: #ed8b00"| || [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Yaşar Tüzün]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=3| '''[[Bingöl milletvekilleri listesi|Bingöl]]''' || [[Cevdet Yılmaz]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Feyzi Berdibek]]
+|-
+| [[Erdal Aydemir]] || style="background: #922790"| || [[Halkların Demokratik Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=3| '''[[Bitlis milletvekilleri listesi|Bitlis]]''' || [[Cemal Taşar]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Vahit Kiler]]
+|-
+| [[Mahmut Celadet Gaydalı]] || style="background: #922790"| || [[Halkların Demokratik Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=3| '''[[Bolu milletvekilleri listesi|Bolu]]''' || [[Arzu Aydın]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Fehmi Küpçü]]
+|-
+| [[Tanju Özcan]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]] || style="background:#000000"| || Milletvekilliğinden istifa
+|-
+! colspan=6|
+|-
+| rowspan=3| '''[[Burdur milletvekilleri listesi|Burdur]]''' || [[Bayram Özçelik]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Yasin Uğur]]
+|-
+| [[Mehmet Göker (1967 doğumlu siyasetçi)|Mehmet Göker]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=10| '''[[Bursa milletvekilleri listesi|Bursa (I)]]''' || [[Hakan Çavuşoğlu]] || rowspan=5 style="background: #ed8b00"| || rowspan=5| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Mustafa Esgin]]
+|-
+| [[Refik Özen]]
+|-
+| [[Emine Yavuz Gözgeç]]
+|-
+| [[Ahmet Kılıç (1986 doğumlu siyasetçi)|Ahmet Kılıç]]
+|-
+| [[Lale Karabıyık]] || rowspan=3 style="background: #D70000"| || rowspan=3| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Erkan Aydın (siyasetçi)|Erkan Aydın]]
+|-
+| [[Nurhayat Altaca Kayışoğlu]]
+|-
+| [[İsmail Tatlıoğlu]] || style="background: #38b4e7"| || [[İYİ Parti]]
+|-
+| [[İsmet Büyükataman]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=10| '''[[Bursa milletvekilleri listesi|Bursa (II)]]''' || [[Efkan Âlâ]] || rowspan=6 style="background: #ed8b00"| || rowspan=6| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Osman Mesten]]
+|-
+| [[Vildan Yılmaz Gürel]]
+|-
+| [[Zafer Işık]]
+|-
+| [[Muhammet Müfit Aydın]]
+|-
+| [[Atilla Ödünç]]
+|-
+| [[Orhan Sarıbal]] || rowspan=2 style="background: #D70000"| || rowspan=2| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Yüksel Özkan]]
+|-
+| [[Hidayet Vahapoğlu]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+| [[Ahmet Kamil Erozan]] || style="background: #38b4e7"| || [[İYİ Parti]]
+|-
+! colspan=6|
+|-
+| rowspan=4| '''[[Çanakkale milletvekilleri listesi|Çanakkale]]''' || [[Bülent Turan]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Jülide İskenderoğlu]]
+|-
+| [[Muharrem Erkek]] || rowspan=2 style="background: #D70000"| || rowspan=2| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Özgür Ceylan]]
+|-
+! colspan=6|
+|-
+| rowspan=2| '''[[Çankırı milletvekilleri listesi|Çankırı]]''' || [[Muhammet Emin Akbaşoğlu]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Salim Çivitcioğlu]]
+|-
+! colspan=6|
+|-
+| rowspan=4| '''[[Çorum milletvekilleri listesi|Çorum]]''' || [[Ahmet Sami Ceylan]] || rowspan=3 style="background: #ed8b00"| || rowspan=3| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Oğuzhan Kaya]]
+|-
+| [[Erol Kavuncu]]
+|-
+| [[Tufan Köse]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=8| '''[[Denizli milletvekilleri listesi|Denizli]]''' || [[Cahit Özkan]] || rowspan=4 style="background: #ed8b00"| || rowspan=4| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Şahin Tin]]
+|-
+| [[Ahmet Yıldız (1964 doğumlu siyasetçi)|Ahmet Yıldız]]
+|-
+| [[Nilgün Ök]]
+|-
+| [[Gülizar Biçer Karaca]] || rowspan=3 style="background: #D70000"| || rowspan=3| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Kazım Arslan (1954 doğumlu siyasetçi)|Kazım Arslan]] || style="background:#000000"| || Ölüm
+|-
+| [[Teoman Sancar]] || style="background:#CCCCCC"| || [[Bağımsız siyasetçi|Bağımsız]]
+|-
+| [[Yasin Öztürk]] || style="background: #38b4e7"| || [[İYİ Parti]]
+|-
+! colspan=6|
+|-
+| rowspan=12| '''[[Diyarbakır milletvekilleri listesi|Diyarbakır]]''' || [[Adnan Selçuk Mızraklı]] || rowspan=9 style="background: #922790"| || rowspan=9| [[Halkların Demokratik Partisi]] || style="background:#000000"| || Milletvekilliğinden istifa
+|-
+| [[Salihe Aydeniz]] || style="background: #30A13E"| || [[Demokratik Bölgeler Partisi]]
+|-
+| [[İmam Taşçıer]]
+|-
+| [[Remziye Tosun]]
+|-
+| [[Hişyar Özsoy]]
+|-
+| [[Semra Güzel]] || style="background:#000000"| || Milletvekilliğinin düşmesi
+|-
+| [[Garo Paylan]]
+|-
+| [[Dersim Dağ]]
+|-
+| [[Musa Farisoğulları]] || style="background:#000000"| || Milletvekilliğinin düşmesi
+|-
+| [[Mehdi Eker]] || rowspan=3 style="background: #ed8b00"| || rowspan=3| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Ebubekir Bal]]
+|-
+| [[Oya Eronat]]
+|-
+! colspan=6|
+|-
+| rowspan=3| '''[[Düzce milletvekilleri listesi|Düzce]]''' || [[Fahri Çakır]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Ayşe Keşir]]
+|-
+| [[Ümit Yılmaz]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=4| '''[[Edirne milletvekilleri listesi|Edirne]]''' || [[Okan Gaytancıoğlu]] || rowspan=2 style="background: #D70000"| || rowspan=2| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Erdin Bircan]] || style="background:#000000"| || Ölüm
+|-
+| [[Fatma Aksal]] || style="background: #ed8b00"| || [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Orhan Çakırlar]] || style="background: #38b4e7"| || [[İYİ Parti]]
+|-
+! colspan=6|
+|-
+| rowspan=5| '''[[Elazığ milletvekilleri listesi|Elazığ]]''' || [[Metin Bulut]] || rowspan=4 style="background: #ed8b00"| || rowspan=4| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Sermin Balık]]
+|-
+| [[Tolga Ağar]]
+|-
+| [[Zülfü Demirbağ]]
+|-
+| [[Gürsel Erol]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=2| '''[[Erzincan milletvekilleri listesi|Erzincan]]''' || [[Süleyman Karaman]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Burhan Çakır]]
+|-
+! colspan=6|
+|-
+| rowspan=6| '''[[Erzurum milletvekilleri listesi|Erzurum]]''' || [[Recep Akdağ]] || rowspan=4 style="background: #ed8b00"| || rowspan=4| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Zehra Taşkesenlioğlu]]
+|-
+| [[Selami Altınok]]
+|-
+| [[İbrahim Aydemir]]
+|- 
+| [[Kamil Aydın]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+| [[Muhammet Naci Cinisli]] || style="background: #38b4e7"| || [[İYİ Parti]]
+|-
+! colspan=6|
+|-
+| rowspan=7| '''[[Eskişehir milletvekilleri listesi|Eskişehir]]''' || [[Nabi Avcı]] || rowspan=3 style="background: #ed8b00"| || rowspan=3| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Harun Karacan]]
+|-
+| [[Emine Nur Günay]]
+|-
+| [[Utku Çakırözer]] || rowspan=2 style="background: #D70000"| || rowspan=2| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Jale Nur Süllü]]
+|-
+| [[Arslan Kabukcuoğlu]] || style="background: #38b4e7"| || [[İYİ Parti]]
+|-
+| [[Metin Nurullah Sazak]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]] 
+|-
+! colspan=6|
+|-
+| rowspan=14| '''[[Gaziantep milletvekilleri listesi|Gaziantep]]''' || [[Abdulhamit Gül]] || rowspan=8 style="background: #ed8b00"| || rowspan=8| [[Adalet ve Kalkınma Partisi]] || style="background:#000000"| || Milletvekilliğinden istifa ([[Adalet Bakanlığı (Türkiye)|Adalet Bakanlığı]]'na atandı)
+|-
+| [[Ahmet Uzer]]
+|-
+| [[Mehmet Erdoğan (1956 doğumlu siyasetçi)|Mehmet Erdoğan]]
+|-
+| [[Abdullah Nejat Koçer]]
+|-
+| [[Derya Bakbak]]
+|-
+| [[Ali Şahin (1970 doğumlu siyasetçi)|Ali Şahin]]
+|-
+| [[Müslüm Yüksel]]
+|-
+| [[Mehmet Sait Kirazoğlu]]
+|-
+| [[Bayram Yılmazkaya]] || rowspan=2 style="background: #D70000"| || rowspan=2| [[Cumhuriyet Halk Partisi]]
+|-
+| [[İrfan Kaplan]]
+|-
+| [[Ali Muhittin Taşdoğan]] || rowspan=2 style="background: #870000"| || rowspan=2| [[Milliyetçi Hareket Partisi]]
+|-
+| [[Sermet Atay]]
+|-
+| [[Mahmut Toğrul]] || style="background: #922790"| || [[Halkların Demokratik Partisi]]
+|-
+| [[İmam Hüseyin Filiz]] || style="background: #38b4e7"| || [[İYİ Parti]]
+|-
+! colspan=6|
+|-
+| rowspan=4| '''[[Giresun milletvekilleri listesi|Giresun]]''' || [[Cemal Öztürk]] || rowspan=3 style="background: #ed8b00"| || rowspan=3| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Kadir Aydın]]
+|-
+| [[Sabri Öztürk (1973 doğumlu siyasetçi)|Sabri Öztürk]]
+|-
+| [[Necati Tığlı]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=2| '''[[Gümüşhane milletvekilleri listesi|Gümüşhane]]''' || [[Hacı Osman Akgül]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Cihan Pektaş]]
+|-
+! colspan=6|
+|-
+| rowspan=3| '''[[Hakkâri milletvekilleri listesi|Hakkâri]]''' || [[Leyla Güven]] || rowspan=2 style="background: #922790"| || rowspan=2| [[Halkların Demokratik Partisi]] || style="background:#000000"| || Milletvekilliğinin düşmesi
+|-
+| [[Sait Dede]]
+|-
+| [[Husret Dinç]] || style="background: #ed8b00"| || [[Adalet ve Kalkınma Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=11| '''[[Hatay milletvekilleri listesi|Hatay]]''' || [[Hacı Bayram Türkoğlu]] || rowspan=5 style="background: #ed8b00"| || rowspan=5| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Hüseyin Yayman]]
+|-
+| [[Abdulkadir Özel]]
+|-
+| [[Hüseyin Şanverdi]]
+|-
+| [[Sabahat Özgürsoy Çelik]]
+|-
+| [[Mehmet Güzelmansur]] || rowspan=4 style="background: #D70000"| || rowspan=4| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Suzan Şahin]]
+|-
+| [[Serkan Topal]]
+|-
+| [[İsmet Tokdemir]]
+|-
+| [[Lütfi Kaşıkçı]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+| [[Barış Atay]] || style="background: #922790"| || [[Halkların Demokratik Partisi]] || style="background:#B61F23"| || [[Türkiye İşçi Partisi (2017)|Türkiye İşçi Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=2| '''[[Iğdır milletvekilleri listesi|Iğdır]]''' || [[Habip Eksik]] || style="background: #922790"| || [[Halkların Demokratik Partisi]]
+|-
+| [[Yaşar Karadağ]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=4| '''[[Isparta milletvekilleri listesi|Isparta]]''' || [[Süreyya Sadi Bilgiç]] || rowspan=3 style="background: #ed8b00"| || rowspan=3| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Recep Özel (1969 doğumlu siyasetçi)|Recep Özel]]
+|-
+| [[Mehmet Uğur Gökgöz]]
+|-
+| [[Aylin Cesur]] || style="background: #38b4e7"| || [[İYİ Parti]]
+|-
+! colspan=6|
+|-
+| rowspan=35| '''[[İstanbul milletvekilleri listesi|İstanbul (I)]]''' || [[Berat Albayrak]] || rowspan=15 style="background: #ed8b00"| || rowspan=15| [[Adalet ve Kalkınma Partisi]] || style="background:#000000"| || Milletvekilliğinden istifa ([[Hazine ve Maliye Bakanlığı (Türkiye)|Hazine ve Maliye Bakanlığı]]'na atandı)
+|-
+| [[Nurettin Canikli]]
+|-
+| [[Mustafa Ataş]]
+|-
+| [[Erol Kaya]]
+|-
+| [[Vedat Demiröz]]
+|-
+| [[Ravza Kavakcı Kan]]
+|-
+| [[Osman Boyraz]]
+|-
+| [[İsmet Uçma]] || style="background:#000000"| || Ölüm
+|-
+| [[Mihrimah Belma Sekmen|Mihrimah Belma Satır]]
+|-
+| [[Ahmet Berat Çonkar]]
+|-
+| [[Hulusi Şentürk]]
+|-
+| [[Müşerref Pervin Tuba Durgut]]
+|-
+| [[Eyüp Özsoy]]
+|-
+| [[Serkan Bayram]]
+|-
+| [[Fatih Süleyman Denizolgun]]
+|-
+| [[İbrahim Özden Kaboğlu|İbrahim Kaboğlu]] || rowspan=10 style="background: #D70000"| || rowspan=10| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Akif Hamzaçebi]]
+|-
+| [[Gamze Akkuş İlgezdi]]
+|-
+| [[Onursal Adıgüzel]]
+|-
+| [[Fethi Açıkel]]
+|-
+| [[Gürsel Tekin]]
+|-
+| [[İlhan Kesici]]
+|-
+| [[Oğuz Kaan Salıcı]]
+|-
+| [[Mahmut Tanal]]
+|-
+| [[Sera Kadıgil|Saliha Sera Kadıgil Sütlü]] || style="background:#B61F23"| || [[Türkiye İşçi Partisi (2017)|Türkiye İşçi Partisi]]
+|-
+| [[Pervin Buldan]] || rowspan=4 style="background: #922790"| || rowspan=4| [[Halkların Demokratik Partisi]]
+|-
+| [[Musa Piroğlu]]
+|-
+| [[Erol Katırcıoğlu]]
+|-
+| [[Erkan Baş]] || style="background:#B61F23"| || [[Türkiye İşçi Partisi (2017)|Türkiye İşçi Partisi]]
+|-
+| [[Hayrettin Nuhoğlu]] || rowspan=3 style="background: #38b4e7"| || rowspan=3| [[İYİ Parti]]
+|-
+| [[Ahmet Çelik (1957 doğumlu siyasetçi)|Ahmet Çelik]]
+|-
+| [[Yavuz Ağıralioğlu]] || style="background:#CCCCCC"| || [[Bağımsız siyasetçi|Bağımsız]]
+|-
+| [[Semih Yalçın]] || rowspan=3 style="background: #870000"| || rowspan=3| [[Milliyetçi Hareket Partisi]]
+|-
+| [[İzzet Ulvi Yönter]]
+|-
+| [[Bülent Karataş]]
+|-
+! colspan=6|
+|-
+| rowspan=28| '''[[İstanbul milletvekilleri listesi|İstanbul (II)]]''' || [[Süleyman Soylu]] || rowspan=13 style="background: #ed8b00"| || rowspan=13| [[Adalet ve Kalkınma Partisi]] || style="background:#000000"| || Milletvekilliğinden istifa ([[İçişleri Bakanlığı (Türkiye)|İçişleri Bakanlığı]]'na atandı)
+|-
+| [[Fatma Betül Sayan Kaya]]
+|-
+| [[Volkan Bozkır]]
+|-
+| [[Abdullah Güler (1969 doğumlu siyasetçi)|Abdullah Güler]]
+|-
+| [[Hasan Turan (siyasetçi, 1967)|Hasan Turan]]
+|-
+| [[Serap Yaşar]]
+|-
+| [[Aziz Babuşcu]]
+|-
+| [[Şirin Ünal]]
+|-
+| [[Canan Kalsın]]
+|-
+| [[Ahmet Hamdi Çamlı]]
+|-
+| [[Markar Esayan]] || style="background:#000000"| || Ölüm
+|-
+| [[Mustafa Demir (1959 doğumlu siyasetçi)|Mustafa Demir]]
+|-
+| [[İffet Polat]]
+|-
+| [[Enis Berberoğlu]] || rowspan=8 style="background: #D70000"| || rowspan=8| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Aykut Erdoğdu]]
+|-
+| [[Ünal Çeviköz]]
+|-
+| [[Sezgin Tanrıkulu]]
+|-
+| [[Yüksel Mansur Kılınç]]
+|-
+| [[Yunus Emre (siyasetçi)|Yunus Emre]]
+|-
+| [[Gökan Zeybek]]
+|-
+| [[Ali Şeker]]
+|-
+| [[Ahmet Şık]] || rowspan=3 style="background: #922790"| || rowspan=3| [[Halkların Demokratik Partisi]] || style="background:#B61F23"| || [[Türkiye İşçi Partisi (2017)|Türkiye İşçi Partisi]]
+|-
+| [[Oya Ersoy]]
+|-
+| [[Hüda Kaya]]
+|-
+| [[Celal Adan]] || rowspan=2 style="background: #870000"| || rowspan=2| [[Milliyetçi Hareket Partisi]] 
+|-
+| [[Cemal Çetin]]
+|-
+| [[Ümit Özdağ]] || rowspan=2 style="background: #38b4e7"| || rowspan=2| [[İYİ Parti]] || style="background:#404040"| || [[Zafer Partisi]]
+|-
+| [[Fatih Mehmet Şeker]] || style="background:#CCCCCC"| || [[Bağımsız siyasetçi|Bağımsız]]
+|-
+! colspan=6|
+|-
+| rowspan=35| '''[[İstanbul milletvekilleri listesi|İstanbul (III)]]''' || [[Numan Kurtulmuş]] || rowspan=15 style="background: #ed8b00"| || rowspan=15| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Mehmet Muş]] || style="background:#000000"| || Milletvekilliğinden istifa  ([[Ticaret Bakanlığı (Türkiye)|Ticaret Bakanlığı]]'na atandı)
+|-
+| [[Akif Çağatay Kılıç]]
+|-
+| [[Mehmet Doğan Kubat]]
+|-
+| [[Tülay Kaynarca]]
+|-
+| [[Halis Dalkılıç]]
+|-
+| [[Emine Sare Aydın]]
+|-
+| [[Nevzat Şatıroğlu]]
+|-
+| [[Zafer Sırakaya]]
+|-
+| [[Rümeysa Kadak]]
+|-
+| [[Ahmet Mücahit Arınç]]
+|-
+| [[Mustafa Yeneroğlu]]  || style="background:#006AA6"| || [[Demokrasi ve Atılım Partisi]]
+|-
+| [[Erkan Kandemir]]
+|-
+| [[Şamil Ayrım]]
+|-
+| [[Alev Dedegil]]
+|-
+| [[Engin Altay]] || rowspan=9 style="background: #D70000"| || rowspan=9| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Erdoğan Toprak]]
+|-
+| [[Mehmet Bekaroğlu]]
+|-
+| [[Zeynel Emre]]
+|-
+| [[Sibel Özdemir]]
+|-
+| [[Özgür Karabat]]
+|-
+| [[Turan Aydoğan]]
+|-
+| [[Emine Gülizar Emecan]]
+|-
+| [[Cihangir İslam]]
+|-
+| [[Zeynel Özen]] || rowspan=5 style="background: #922790"| || rowspan=5| [[Halkların Demokratik Partisi]]
+|-
+| [[Dilşat Canbaz Kaya]]
+|-
+| [[Saruhan Oluç]]
+|-
+| [[Ali Kenanoğlu]]
+|-
+| [[Züleyha Gülüm]]
+|-
+| [[Feti Yıldız]] || rowspan=3 style="background: #870000"| || rowspan=3| [[Milliyetçi Hareket Partisi]]
+|-
+| [[İsmail Faruk Aksu]]
+|-
+| [[Arzu Erdem]]
+|-
+| [[Ahat Andican]] || rowspan=3 style="background: #38b4e7"| || rowspan=3| [[İYİ Parti]]
+|-
+| [[Ümit Beyaz]]
+|-
+| [[Hayati Arkaz]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=14| '''[[İzmir milletvekilleri listesi|İzmir (I)]]''' || [[Tuncay Özkan]] || rowspan=7 style="background: #D70000"| || rowspan=7| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Murat Bakan]]
+|-
+| [[Özcan Purçu]] || style="background:#CCCCCC"| || [[Bağımsız siyasetçi|Bağımsız]]
+|-
+| [[Kani Beko]]
+|-
+| [[Mehmet Ali Çelebi]] || style="background:#ed8b00"| || [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Tacettin Bayır]]
+|-
+| [[Ednan Arslan]]
+|-
+| [[Binali Yıldırım]] || rowspan=4 style="background: #ed8b00"| || rowspan=4| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Mahmut Atilla Kaya]]
+|-
+| [[Ceyda Bölünmez Çankırı]]
+|-
+| [[Cemal Bekle]]
+|-
+| [[Serpil Kemalbay]] || style="background: #922790"| || [[Halkların Demokratik Partisi]]
+|-
+| [[Müsavat Dervişoğlu]] || style="background: #38b4e7"| || [[İYİ Parti]]
+|-
+| [[Hasan Kalyoncu (siyasetçi)|Hasan Kalyoncu]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=14| '''[[İzmir milletvekilleri listesi|İzmir (II)]]''' || [[Kemal Kılıçdaroğlu]] || rowspan=7 style="background: #D70000"| || rowspan=7| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Selin Sayek Böke]]
+|-
+| [[Kamil Okyay Sındır]]
+|-
+| [[Atila Sertel]]
+|-
+| [[Sevda Erdan Kılıç]]
+|-
+| [[Mahir Polat (siyasetçi)|Mahir Polat]]
+|-
+| [[Bedri Serter]]
+|-
+| [[Hamza Dağ]] || rowspan=4 style="background: #ed8b00"| || rowspan=4| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Alpay Özalan]]
+|-
+| [[Necip Nasır]]
+|-
+| [[Yaşar Kırkpınar]]
+|-
+| [[Aytun Çıray]] || style="background: #38b4e7"| || [[İYİ Parti]]
+|-
+| [[Murat Çepni]] || style="background: #922790"| || [[Halkların Demokratik Partisi]]
+|-
+| [[Tamer Osmanağaoğlu]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=8| '''[[Kahramanmaraş milletvekilleri listesi|Kahramanmaraş]]''' || [[Mahir Ünal]] || rowspan=6 style="background: #ed8b00"| || rowspan=6| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Ahmet Özdemir (1977 doğumlu siyasetçi)|Ahmet Özdemir]]
+|-
+| [[Celalettin Güvenç]]
+|-
+| [[İmran Kılıç]] || style="background:#000000"| || Ölüm
+|-
+| [[Mehmet Cihat Sezal]]
+|-
+| [[Habibe Öçal]]
+|-
+| [[Sefer Aycan]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+| [[Ali Öztunç]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=3| '''[[Karabük milletvekilleri listesi|Karabük]]''' || [[Cumhur Ünal]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Niyazi Güneş]]
+|-
+| [[Hüseyin Avni Aksoy (1956 doğumlu siyasetçi)|Hüseyin Avni Aksoy]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]] || style="background:#1D5FA4"| || [[Memleket Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=3| '''[[Karaman milletvekilleri listesi|Karaman]]''' || [[Recep Şeker]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|- 
+| [[Selman Oğuzhan Eser]]
+|-
+| [[İsmail Atakan Ünver]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=3| '''[[Kars milletvekilleri listesi|Kars]]''' || [[Ahmet Arslan (siyasetçi)|Ahmet Arslan]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Yunus Kılıç]]
+|-
+| [[Ayhan Bilgen]] || style="background: #922790"| || [[Halkların Demokratik Partisi]] || style="background:#000000"| || Milletvekilliğinden istifa
+|-
+! colspan=6|
+|-
+| rowspan=3| '''[[Kastamonu milletvekilleri listesi|Kastamonu]]''' || [[Hakkı Köylü]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Metin Çelik]]
+|-
+| [[Hasan Baltacı]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=10| '''[[Kayseri milletvekilleri listesi|Kayseri]]''' || [[Mehmet Özhaseki]] || rowspan=6 style="background: #ed8b00"| || rowspan=6| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Mustafa Elitaş]]
+|-
+| [[Taner Yıldız]]
+|-
+| [[İsmail Emrah Karayel]]
+|-
+| [[İsmail Tamer]]
+|-
+| [[Hülya Nergis]]
+|-
+| [[İsmail Özdemir]] || rowspan=2 style="background: #870000"| || rowspan=2| [[Milliyetçi Hareket Partisi]]
+|-
+| [[Mustafa Baki Ersoy]]
+|-
+| [[Çetin Arık]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+| [[Dursun Ataş]] || style="background: #38b4e7"| || [[İYİ Parti]]
+|-
+! colspan=6|
+|-
+| rowspan=3| '''[[Kırıkkale milletvekilleri listesi|Kırıkkale]]''' || [[Ramazan Can]] || style="background: #ed8b00"| || [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Halil Öztürk (siyasetçi)|Halil Öztürk]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+| [[Ahmet Önal]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=3| '''[[Kırklareli milletvekilleri listesi|Kırklareli]]''' || [[Türabi Kayan]] || rowspan=2 style="background: #D70000"| || rowspan=2| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Vecdi Gündoğdu]]
+|-
+| [[Selahattin Minsolmaz]] || style="background: #ed8b00"| || [[Adalet ve Kalkınma Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=2| '''[[Kırşehir milletvekilleri listesi|Kırşehir]]''' || [[Mustafa Kendirli]] || style="background: #ed8b00"| || [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Metin İlhan (siyasetçi)|Metin İlhan]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=2| '''[[Kilis milletvekilleri listesi|Kilis]]''' || [[Mustafa Hilmi Dülger]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Ahmet Salih Dal]]
+|-
+! colspan=6|
+|-
+| rowspan=13| '''[[Kocaeli milletvekilleri listesi|Kocaeli]]''' || [[Fikri Işık]] || rowspan=7 style="background: #ed8b00"| || rowspan=7| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[İlyas Şeker]]
+|-
+| [[Radiye Sezer Katırcıoğlu]]
+|-
+| [[Mehmet Akif Yılmaz]]
+|-
+| [[Sami Çakır]]
+|-
+| [[Cemil Yaman]]
+|-
+| [[Emine Zeybek]]
+|-
+| [[Fatma Kaplan Hürriyet]] || rowspan=3 style="background: #D70000"| || rowspan=3| [[Cumhuriyet Halk Partisi]] || style="background:#000000"| || Milletvekilliğinden istifa
+|-
+| [[Haydar Akar]]
+|-
+| [[Tahsin Tarhan]]
+|-
+| [[Saffet Sancaklı]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+| [[Lütfü Türkkan]] || style="background: #38b4e7"| || [[İYİ Parti]]
+|-
+| [[Ömer Faruk Gergerlioğlu]] || style="background: #922790"| || [[Halkların Demokratik Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=15| '''[[Konya milletvekilleri listesi|Konya]]''' || [[Ahmet Sorgun]] || rowspan=10 style="background: #ed8b00"| || rowspan=10| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Tahir Akyürek]]
+|-
+| [[Orhan Erdem]]
+|-
+| [[Leyla Şahin Usta]]
+|-
+| [[Ziya Altunyaldız]]
+|-
+| [[Hacı Ahmet Özdemir]]
+|-
+| [[Gülay Samancı]]
+|-
+| [[Abdullah Ağralı]]
+|-
+| [[Selman Özboyacı]]
+|-
+| [[Halil Etyemez]]
+|-
+| [[Mustafa Kalaycı]] || rowspan=2 style="background: #870000"| || rowspan=2| [[Milliyetçi Hareket Partisi]]
+|-
+| [[Esin Kara]]
+|-
+| [[Abdüllatif Şener]] || rowspan=2 style="background: #D70000"| || rowspan=2| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Abdulkadir Karaduman]] || style="background:#FF5F5F" | || [[Saadet Partisi]]
+|-
+| [[Fahrettin Yokuş]] || style="background: #38b4e7"| || [[İYİ Parti]]
+|-
+! colspan=6|
+|-
+| rowspan=5| '''[[Kütahya milletvekilleri listesi|Kütahya]]''' || [[Ahmet Tan (1965 doğumlu siyasetçi)|Ahmet Tan]] || rowspan=3 style="background: #ed8b00"| || rowspan=3| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[İshak Gazel]]
+|-
+| [[Ceyda Çetin Erenler]]
+|-
+| [[Ahmet Erbaş]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+| [[Ali Fazıl Kasap]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=6| '''[[Malatya milletvekilleri listesi|Malatya]]''' || [[Bülent Tüfenkci]] || rowspan=4 style="background: #ed8b00"| || rowspan=4| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Öznur Çalık]]
+|-
+| [[Ahmet Çakır (siyasetçi)|Ahmet Çakır]]
+|-
+| [[Hakan Kahtalı]]
+|-
+| [[Veli Ağbaba]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+| [[Mehmet Celal Fendoğlu]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=10| '''[[Manisa milletvekilleri listesi|Manisa]]''' || [[Murat Baybatur]] || rowspan=5 style="background: #ed8b00"| || rowspan=5| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Uğur Aydemir]]
+|-
+| [[İsmail Bilen (1961 doğumlu siyasetçi)|İsmail Bilen]]
+|-
+| [[Semra Kaplan Kıvırcık]]
+|-
+| [[Mehmet Ali Özkan]]
+|-
+| [[Özgür Özel]] || rowspan=3 style="background: #D70000"| || rowspan=3| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Ahmet Vehbi Bakırlıoğlu]]
+|-
+| [[Bekir Başevirgen]]
+|-
+| [[Tamer Akkal]] || style="background: #38b4e7"| || [[İYİ Parti]] || style="background:#ed8b00"| ||[[Adalet ve Kalkınma Partisi]]
+|-
+| [[Erkan Akçay]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan="6" | '''[[Mardin milletvekilleri listesi|Mardin]]''' || [[Mithat Sancar]] || rowspan="4" style="background: #922790" |  || rowspan="4" | [[Halkların Demokratik Partisi]]
+|-
+| [[Pero Dundar]]
+|-
+| [[Ebru Günay]]
+|-
+| [[Tuma Çelik]] || style="background:#CCCCCC"| || [[Bağımsız siyasetçi|Bağımsız]]
+|-
+| [[Şeyhmus Dinçel]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Cengiz Demirkaya]]
+|-
+! colspan=6|
+|-
+| rowspan=13| '''[[Mersin milletvekilleri listesi|Mersin]]''' || [[Lütfi Elvan]] || rowspan=4 style="background: #ed8b00"| || rowspan=4| [[Adalet ve Kalkınma Partisi]] || style="background:#000000"| || Milletvekilliğinden istifa ([[Hazine ve Maliye Bakanlığı (Türkiye)|Hazine ve Maliye Bakanlığı]]'na atandı)
+|-
+| [[Ali Cumhur Taşkın]]
+|-
+| [[Zeynep Gül Yılmaz]]
+|-
+| [[Hacı Özkan]]
+|-
+| [[Cengiz Gökçel]] || rowspan=3 style="background: #D70000"| || rowspan=3| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Alpay Antmen]]
+|-
+| [[Ali Mahir Başarır]]
+|-
+| [[Fatma Kurtulan]] || rowspan=2 style="background: #922790"| || rowspan=2| [[Halkların Demokratik Partisi]]
+|-
+| [[Rıdvan Turan]]
+|-
+| [[Behiç Çelik]] || rowspan=2 style="background: #38b4e7"| || rowspan=2| [[İYİ Parti]]
+|-
+| [[Zeki Hakan Sıdalı]]
+|-
+| [[Olcay Kılavuz]] || rowspan=2 style="background: #870000"| || rowspan=2| [[Milliyetçi Hareket Partisi]]
+|-
+| [[Baki Şimşek]]
+|-
+! colspan=6|
+|-
+| rowspan=7| '''[[Muğla milletvekilleri listesi|Muğla]]''' || [[Mürsel Alban]] || rowspan=4 style="background: #D70000"| || rowspan=4| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Suat Özcan]]
+|-
+| [[Burak Erbay]]
+|-
+| [[Süleyman Girgin]]
+|-
+| [[Mehmet Yavuz Demir]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Yelda Erol Gökcan]]
+|-
+| [[Metin Ergun]] || style="background: #38b4e7"| || [[İYİ Parti]]
+|-
+! colspan=6|
+|-
+| rowspan=4| '''[[Muş milletvekilleri listesi|Muş]]''' || [[Gülistan Kılıç Koçyiğit|Gülüstan Kılıç Koçyiğit]] || rowspan=3 style="background: #922790"| || rowspan=3| [[Halkların Demokratik Partisi]]
+|-
+| [[Mensur Işık]]
+|-
+| [[Şevin Coşkun]]
+|-
+| [[Mehmet Emin Şimşek]] || style="background: #ed8b00"| || [[Adalet ve Kalkınma Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=3| '''[[Nevşehir milletvekilleri listesi|Nevşehir]]''' || [[Mustafa Açıkgöz]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Yücel Menekşe]]
+|-
+| [[Faruk Sarıaslan]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=3| '''[[Niğde milletvekilleri listesi|Niğde]]''' || [[Yavuz Ergun]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Selim Gültekin]]
+|-
+| [[Ömer Fethi Gürer]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=6| '''[[Ordu milletvekilleri listesi|Ordu]]''' || [[Şenel Yediyıldız]] || rowspan=3 style="background: #ed8b00"| || rowspan=3| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Ergün Taşcı]]
+|-
+| [[Metin Gündoğdu]]
+|-
+| [[Seyit Torun]] || rowspan=2 style="background: #D70000"| || rowspan=2| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Mustafa Adıgüzel]]
+|-
+| [[Cemal Enginyurt]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]] || style="background:#EE151F"| || [[Demokrat Parti (2007)|Demokrat Parti]]
+|-
+! colspan=6|
+|-
+| rowspan=4| '''[[Osmaniye milletvekilleri listesi|Osmaniye]]''' || [[Mücahit Durmuşoğlu]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[İsmail Kaya]]
+|-
+| [[Devlet Bahçeli]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+| [[Baha Ünlü]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=3| '''[[Rize milletvekilleri listesi|Rize]]''' || [[Hayati Yazıcı]] || rowspan=3 style="background: #ed8b00"| || rowspan=3| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Osman Aşkın Bak]]
+|-
+| [[Muhammed Avcı]]
+|-
+! colspan=6|
+|-
+| rowspan=7| '''[[Sakarya milletvekilleri listesi|Sakarya]]''' || [[Ali İhsan Yavuz]] || rowspan=4 style="background: #ed8b00"| || rowspan=4| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Recep Uncuoğlu]]
+|-
+| [[Kenan Sofuoğlu]]
+|-
+| [[Çiğdem Erdoğan|Çiğdem Erdoğan Atabek]]
+|-
+| [[Engin Özkoç]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+| [[Muhammed Levent Bülbül]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+| [[Ümit Dikbayır]] || style="background: #38b4e7"| || [[İYİ Parti]]
+|-
+! colspan=6|
+|-
+| rowspan=9| '''[[Samsun milletvekilleri listesi|Samsun]]''' || [[Ahmet Demircan]] || rowspan=5 style="background: #ed8b00"| || rowspan=5| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Yusuf Ziya Yılmaz (1951 doğumlu siyasetçi)|Yusuf Ziya Yılmaz]]
+|-
+| [[Çiğdem Karaaslan]]
+|-
+| [[Fuat Köktaş]]
+|-
+| [[Orhan Kırcalı]]
+|-
+| [[Kemal Zeybek]] || rowspan=2 style="background: #D70000"| || rowspan=2| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Neslihan Hancıoğlu]]
+|-
+| [[Erhan Usta]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]] || style="background:#38b4e7"| || [[İYİ Parti]]
+|-
+| [[Bedri Yaşar]] || style="background: #38b4e7"| || [[İYİ Parti]]
+|-
+! colspan=6|
+|-
+| rowspan=3| '''[[Siirt milletvekilleri listesi|Siirt]]''' || [[Meral Danış Beştaş]] || rowspan=2 style="background: #922790"| || rowspan=2| [[Halkların Demokratik Partisi]]
+|-
+| [[Sıdık Taş]]
+|-
+| [[Osman Ören]] || style="background: #ed8b00"| || [[Adalet ve Kalkınma Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=2| '''[[Sinop milletvekilleri listesi|Sinop]]''' || [[Nazım Maviş]] || style="background: #ed8b00"| || [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Barış Karadeniz]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=5| '''[[Sivas milletvekilleri listesi|Sivas]]''' || [[İsmet Yılmaz]] || rowspan=3 style="background: #ed8b00"| || rowspan=3| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Mehmet Habib Soluk]]
+|-
+| [[Semiha Ekinci]]
+|-
+| [[Ahmet Özyürek]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+| [[Ulaş Karasu]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=14| '''[[Şanlıurfa milletvekilleri listesi|Şanlıurfa]]''' || [[Ahmet Eşref Fakıbaba]] || rowspan=8 style="background: #ed8b00"| || rowspan=8| [[Adalet ve Kalkınma Partisi]] || style="background:#000000"| || Milletvekilliğinden istifa
+|-
+| [[Mehmet Kasım Gülpınar]]
+|-
+| [[Halil Özcan]]
+|-
+| [[Zemzem Gülender Açanal]]
+|-
+| [[Mehmet Ali Cevheri]]
+|-
+| [[İbrahim Halil Yıldız]] 
+|-
+| [[Halil Özşavlı]]
+|-
+| [[Ahmet Akay (siyasetçi)|Ahmet Akay]]
+|-
+| [[Nimetullah Erdoğmuş]] || rowspan=4 style="background: #922790"| || rowspan=4| [[Halkların Demokratik Partisi]]
+|-
+| [[Ayşe Sürücü]]
+|-
+| [[Nusrettin Maçin]]
+|-
+| [[Ömer Öcalan]]
+|-
+| [[İbrahim Özyavuz]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+| [[Aziz Aydınlık]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=4| '''[[Şırnak milletvekilleri listesi|Şırnak]]''' || [[Hasan Özgüneş]] || rowspan=3 style="background: #922790"| || rowspan=3| [[Halkların Demokratik Partisi]]
+|-
+| [[Nuran İmir]]
+|-
+| [[Hüseyin Kaçmaz]]
+|-
+| [[Rizgin Birlik]] || style="background: #ed8b00"| || [[Adalet ve Kalkınma Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=7| '''[[Tekirdağ milletvekilleri listesi|Tekirdağ]]''' || [[Faik Öztrak (1954 doğumlu siyasetçi)|Faik Öztrak]] || rowspan=3 style="background: #D70000"| || rowspan=3| [[Cumhuriyet Halk Partisi]]
+|-
+| [[İlhami Özcan Aygun]]
+|-
+| [[Candan Yüceer]]
+|-
+| [[Mustafa Şentop]] || rowspan=3 style="background: #ed8b00"| || rowspan=3| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Mustafa Yel]]
+|-
+| [[Çiğdem Koncagül]]
+|-
+| [[Enez Kaplan]] || style="background: #38b4e7"| || [[İYİ Parti]]
+|-
+! colspan=6|
+|-
+| rowspan=5| '''[[Tokat milletvekilleri listesi|Tokat]]''' || [[Yusuf Beyazıt]] || rowspan=3 style="background: #ed8b00"| || rowspan=3| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Mustafa Arslan (siyasetçi)|Mustafa Arslan]] 
+|-
+| [[Özlem Zengin]]
+|-
+| [[Yücel Bulut]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+| [[Kadim Durmaz]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=6| '''[[Trabzon milletvekilleri listesi|Trabzon]]''' || [[Muhammet Balta]] || rowspan=4 style="background: #ed8b00"| || rowspan=4| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Adnan Günnar]]
+|-
+| [[Bahar Ayvazoğlu]]
+|-
+| [[Salih Cora]]
+|-
+| [[Ahmet Kaya (siyasetçi)|Ahmet Kaya]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+| [[Hüseyin Örs]] || style="background: #38b4e7"| || [[İYİ Parti]]
+|-
+! colspan=6|
+|-
+| rowspan=2| '''[[Tunceli milletvekilleri listesi|Tunceli]]''' || [[Alican Önlü]] || style="background: #922790"| || [[Halkların Demokratik Partisi]]
+|-
+| [[Polat Şaroğlu]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=3| '''[[Uşak milletvekilleri listesi|Uşak]]''' || [[Mehmet Altay]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[İsmail Güneş (siyasetçi)|İsmail Güneş]]
+|-
+| [[Özkan Yalım]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=8| '''[[Van milletvekilleri listesi|Van]]''' || [[Sezai Temelli]] || rowspan=5 style="background: #922790"| || rowspan=5| [[Halkların Demokratik Partisi]]
+|-
+| [[Bedia Özgökçe Ertan]] || style="background:#000000"| || Milletvekilliğinden istifa
+|-
+| [[Murat Sarısaç]]
+|-
+| [[Muazzez Orhan]]
+|-
+| [[Tayip Temel]]
+|-
+| [[Osman Nuri Gülaçar]] || rowspan=3 style="background: #ed8b00"| || rowspan=3| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[İrfan Kartal]]
+|-
+| [[Abdulahat Arvas]]
+|-
+! colspan=6|
+|-
+| rowspan=3| '''[[Yalova milletvekilleri listesi|Yalova]]''' || [[Ahmet Büyükgümüş]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Meliha Akyol]]
+|-
+| [[Özcan Özel]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]] || style="background:#1D5FA4"| || [[Memleket Partisi]]
+|-
+! colspan=6|
+|-
+| rowspan=4| '''[[Yozgat milletvekilleri listesi|Yozgat]]''' || [[Bekir Bozdağ]] || rowspan=2 style="background: #ed8b00"| || rowspan=2| [[Adalet ve Kalkınma Partisi]]  || style="background:#000000"| || Milletvekilliğinden istifa  ([[Adalet Bakanlığı (Türkiye)|Adalet Bakanlığı]]'na atandı)
+|-
+| [[Yusuf Başer (siyasetçi)|Yusuf Başer]]
+|-
+| [[İbrahim Ethem Sedef]] || style="background: #870000"| || [[Milliyetçi Hareket Partisi]]
+|-
+| [[Ali Keven]] || style="background: #D70000"| || [[Cumhuriyet Halk Partisi]]
+|-
+! colspan=6|
+|-
+|rowspan=5| '''[[Zonguldak milletvekilleri listesi|Zonguldak]]''' || [[Polat Türkmen]] || rowspan=3 style="background: #ed8b00"| || rowspan=3| [[Adalet ve Kalkınma Partisi]]
+|-
+| [[Ahmet Çolakoğlu]]
+|-
+| [[Hamdi Uçar]]
+|-
+| [[Ünal Demirtaş]] || rowspan=2 style="background: #D70000"| || rowspan=2| [[Cumhuriyet Halk Partisi]]
+|-
+| [[Deniz Yavuzyılmaz]]
+|-
+|}
+
+== Kaynakça ==
+{{kaynakça}}
+
+== Dış bağlantılar ==
+* [https://www.tbmm.gov.tr/develop/owa/milletvekillerimiz_sd.liste TBMM.gov.tr milletvekili listesi]{{Webarşiv|url=https://web.archive.org/web/20151023074915/https://www.tbmm.gov.tr/develop/owa/milletvekillerimiz_sd.liste |tarih=23 Ekim 2015 }}
+
+{{TBMM milletvekilleri}}
+
+[[Kategori:TBMM milletvekili listeleri|27]]
+[[Kategori:TBMM 27. dönem milletvekilleri|*]]
+[[Kategori:2018 Türkiye genel seçimleri]]

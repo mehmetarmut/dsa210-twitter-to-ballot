@@ -1,0 +1,302 @@
+{{Kabine bilgi kutusu
+| kabine_adı=   IV. Erdoğan Hükûmeti
+| kuruluş_tarih     = 10 Temmuz 2018 
+| sona_erme_tarih   = 4 Haziran 2023
+| resim             = Recep Tayyip Erdoğan 2021 (cropped).jpg
+|resim_boyutu       = 150px
+| devlet_başkanı    = [[Recep Tayyip Erdoğan]] 
+| hükûmet_başkanı   = [[Recep Tayyip Erdoğan]] 
+| bakan_sayısı      = 18 
+| üye_partiler      = [[Adalet ve Kalkınma Partisi]]
+| meclis_durumu = [[Azınlık hükûmeti]]<br/>{{Composition bar|285|600|hex={{Siyasi parti renk|Adalet ve Kalkınma Partisi}}}}{{adn|'''Hükûmete destek:''' [[Cumhur İttifakı]]<br>([[Güvenoyu]], 2017 yılında kaldırıldı)}}
+| muhalefet_partisi = [[Cumhuriyet Halk Partisi]] 
+| muhalefet_lideri  = [[Kemal Kılıçdaroğlu]] 
+| dönem             = [[TBMM 27. dönem milletvekilleri listesi|27. dönem]]
+| seçimler          = [[2018 Türkiye cumhurbaşkanlığı seçimi]] <br>[[2018 Türkiye genel seçimleri]]
+| önceki            = [[65. Türkiye Hükûmeti]] 
+|sonraki=[[67. Türkiye Hükûmeti]]
+| jurisdiction=Türkiye
+}}
+'''66. Türkiye Hükûmeti''' veya '''IV. Erdoğan Hükûmeti''', [[cumhurbaşkanlığı hükûmet sistemi]]nin ilk hükûmetidir. [[2018 Türkiye cumhurbaşkanlığı seçimi]] sonrası [[Türkiye cumhurbaşkanı|cumhurbaşkanı]] seçilen [[Recep Tayyip Erdoğan]] tarafından kurulan hükûmettir. Kabine 10 Temmuz 2018 tarihinde [[Türkiye Büyük Millet Meclisi|TBMM]]'de yemin ederek görevine başlamıştır. Ayrıca Türkiye'nin en uzun süre görev yapan hükûmetidir.
+
+66. Türkiye Hükûmeti kabinesi son toplantısını cumhurbaşkanı başkanlığında 6 Mart 2023 tarihinde gerçekleştirdi.<ref>{{Web kaynağı|url=https://www.aa.com.tr/tr/politika/cumhurbaskani-erdogan-2023-yilinda-17-kabine-toplantisina-baskanlik-etti/3096127|başlık=Cumhurbaşkanı Erdoğan 2023 yılında 17 Kabine Toplantısına başkanlık etti|erişimtarihi=30 Aralık 2023|tarih=30 Aralık 2023|yayıncı=[[Anadolu Ajansı]]|arşivurl=https://web.archive.org/web/20231230103648/https://www.aa.com.tr/tr/politika/cumhurbaskani-erdogan-2023-yilinda-17-kabine-toplantisina-baskanlik-etti/3096127|arşivtarihi=30 Aralık 2023|ölüurl=hayır}}</ref>
+
+== Bakanlıklardaki değişiklikler ==
+Yeni sistemde 26 olan bakanlık sayısı 16'ya indirildi. Bazı bakanlıklar birleştirildi ve yayımlanan yeni uyum kararnamesiyle bakanlıkların teşkilat yasaları lağvedildi. 1 Numaralı cumhurbaşkanlığı kararnamesi ile 6 yeni Bakanlık kuruldu.<ref>{{Web kaynağı|url = https://www.mevzuat.gov.tr/mevzuatmetin/19.5.1.pdf|başlık = 1 numaralı Cumhurbaşkanlığı Kararnamesi|erişimtarihi = 4 Nisan 2023|arşivurl = https://web.archive.org/web/20180826215051/https://www.mevzuat.gov.tr/mevzuatmetin/19.5.1.pdf|arşivtarihi = 26 Ağustos 2018}}</ref>
+
+{| class="wikitable"
+|-
+! Bakanlığın Eski İsmi
+! Yeni İsmi
+|-
+| Gıda, Tarım ve Hayvancılık Bakanlığı
+| rowspan=2 valign=center|[[Tarım ve Orman Bakanlığı]]
+|-
+| Orman ve Su İşleri Bakanlığı
+|-
+| Çalışma ve Sosyal Güvenlik Bakanlığı
+| rowspan=2 valign=center|[[Aile ve Sosyal Hizmetler Bakanlığı|Aile, Çalışma ve Sosyal Hizmetler Bakanlığı]]
+|-
+| Aile ve Sosyal Politikalar Bakanlığı
+|-
+| Bilim, Sanayi ve Teknoloji Bakanlığı
+| rowspan=2 valign=center|[[Sanayi ve Teknoloji Bakanlığı]]
+|-
+| [[Kalkınma Bakanlığı (Türkiye)|Kalkınma Bakanlığı]]
+|-
+| Gümrük ve Ticaret Bakanlığı
+| rowspan=2 valign=center|[[Ticaret Bakanlığı (Türkiye)|Ticaret Bakanlığı]]
+|-
+| [[Ekonomi Bakanlığı (Türkiye)|Ekonomi Bakanlığı]]
+|-
+|[[Hazine Müsteşarlığı]]
+| rowspan="2" |[[Hazine ve Maliye Bakanlığı (Türkiye)|Hazine ve Maliye Bakanlığı]]
+|-
+| Maliye Bakanlığı
+|-
+| Ulaştırma, Denizcilik ve Haberleşme Bakanlığı
+|[[Ulaştırma ve Altyapı Bakanlığı]]
+|-
+| [[Avrupa Birliği Bakanlığı]]
+|''[[Dışişleri Bakanlığı (Türkiye)|Dışişleri Bakanlığı]]'na aktarıldı''
+|}
+
+=== 2021'deki değişiklikler ===
+21 Nisan 2021'de Resmi Gazete'de yayımlanan cumhurbaşkanlığı kararnamesi ile kabinedeki Aile, Çalışma ve Sosyal Hizmetler Bakanlığı ikiye ayrıldı.<ref>{{Haber kaynağı|url=https://www.resmigazete.gov.tr/eskiler/2021/04/20210421-5.pdf|başlık=Aile ve Sosyal Hizmetler Bakanlığı ile Çalışma ve Sosyal Güvenlik Bakanlığının Kurulması ile Kamu Personel İşlemlerinin Yürütülmesine İlişkin Bazı Cumhurbaşkanlığı Kararnamelerinde Değişiklik Yapılmasına Dair Cumhurbaşkanlığı Kararnamesi|erişimtarihi=21 Nisan 2021|tarih=21 Nisan 2021|yayıncı=[[T.C. Resmî Gazete]]|arşivurl=https://web.archive.org/web/20210421070141/https://www.resmigazete.gov.tr/eskiler/2021/04/20210421-5.pdf|arşivtarihi=21 Nisan 2021|ölüurl=hayır}}</ref>
+
+{| class="wikitable"
+|-
+! Bakanlığın Eski İsmi
+! Yeni İsmi
+|-
+| rowspan=2 |[[Aile ve Sosyal Hizmetler Bakanlığı|Aile, Çalışma ve Sosyal Hizmetler Bakanlığı]]
+| [[Aile ve Sosyal Hizmetler Bakanlığı]]
+|-
+| [[Çalışma ve Sosyal Güvenlik Bakanlığı]]
+|-
+| Çevre ve Şehircilik Bakanlığı
+| [[Çevre, Şehircilik ve İklim Değişikliği Bakanlığı]]
+|}
+
+== Bakan olan milletvekilleri ==
+Anayasanın 106. maddesi uyarınca cumhurbaşkanı yardımcısı veya bakan olarak atananların milletvekillikleri sona erer. Bu sebeple [[Adalet ve Kalkınma Partisi|AK Parti]]'den seçilen milletvekilleri [[Abdulhamit Gül]], [[Berat Albayrak]], [[Mevlüt Çavuşoğlu]] ve [[Süleyman Soylu]]'nun milletvekillikleri sona erdi.<ref>[https://www.tbmm.gov.tr/develop/owa/milletvekillerimiz_sd.ayrilanlar Milletvekilliği Sona Erenler] {{Webarşiv|url=https://web.archive.org/web/20180710133712/https://www.tbmm.gov.tr/develop/owa/milletvekillerimiz_sd.ayrilanlar |tarih=10 Temmuz 2018 }}, TBMM-10.7.2018</ref>
+
+[[Berat Albayrak]]'ın istifası ile boşalan hazine ve maliye bakanlığına 10 Kasım 2020 tarihinde [[Adalet ve Kalkınma Partisi|AK Parti]] milletvekili [[Lütfi Elvan]] atandı. Bu sebeple Elvan'ın milletvekilliği sona erdi.<ref>{{Haber kaynağı|url=https://www.resmigazete.gov.tr/eskiler/2020/11/20201110-7.pdf|başlık=Görevden Affını İsteyen ve Görevden Af Talebi Kabul Edilen Berat Albayrak'tan Boşalan Hazine ve Maliye Bakanlığına Lütfi Elvan'ın Atanması Hakkında Karar (Karar: 2020/507)|erişimtarihi=10 Kasım 2020|tarih=10 Kasım 2020|yayıncı=[[T.C. Resmî Gazete]]|arşivurl=https://web.archive.org/web/20211020065937/https://www.resmigazete.gov.tr/eskiler/2020/11/20201110-7.pdf|arşivtarihi=20 Ekim 2021|ölüurl=hayır}}</ref>
+
+Ticaret bakanlığına atanan [[Mehmet Muş]]'un milletvekilliği sona erdi.
+
+Adalet bakanlığına atanan [[Bekir Bozdağ]]'ın milletvekilliği sona erdi.
+
+== Kabine üyeleri ==
+{| class="wikitable"
+! Görev
+! Fotoğraf
+! İsim
+! colspan="2" |Partisi
+! Başlangıç
+! Son
+|-
+| style="text-align:center;" |[[Dosya:Emblem_of_the_Presidency_of_Turkey.svg|70x70pik]]<br/>[[Türkiye cumhurbaşkanı|Cumhurbaşkanı]]
+|[[Dosya:Recep Tayyip Erdogan 2017.jpg|orta|100px]]
+|[[Recep Tayyip Erdoğan]]
+! style="background-color:{{Siyasi parti renk|Adalet ve Kalkınma Partisi}}" |
+| rowspan="4" |[[Adalet ve Kalkınma Partisi]]
+|9 Temmuz 2018
+| 3 Haziran 2023
+|-
+| style="text-align:center;" |[[Dosya:Emblem_of_the_Presidency_of_Turkey.svg|70x70pik]]<br/>[[Türkiye cumhurbaşkanı yardımcısı|Cumhurbaşkanı Yardımcısı]]
+|[[Dosya:Fuat_Oktay_(cropped).jpg|orta|100px]]
+|[[Fuat Oktay]]
+! style="background-color:{{Siyasi parti renk|Adalet ve Kalkınma Partisi}}" |
+|10 Temmuz 2018
+| 4 Haziran 2023
+|-
+| rowspan=2 style="text-align:center;" |[[Dosya:Logo of Ministry of Justice (Turkey).svg|70x70pik]]<br/>[[Adalet Bakanlığı (Türkiye)|Adalet Bakanı]]
+|[[Dosya:Abdulhamit Gül.png|orta|100px]]
+|[[Abdulhamit Gül]]
+! style="background-color:{{Siyasi parti renk|Adalet ve Kalkınma Partisi}}" |
+|10 Temmuz 2018
+|29 Ocak 2022
+|-
+|[[Dosya:Bekir Bozdağ in Ankara, Turkey (cropped).jpg|orta|100px]]
+|[[Bekir Bozdağ]]
+! style="background-color:{{Siyasi parti renk|Adalet ve Kalkınma Partisi}}" |
+|29 Ocak 2022
+| 4 Haziran 2023
+|-
+| style="text-align:center;" |[[Dosya:T.C. Aile ve Sosyal Hizmetler Bakanlığı logo.svg|70x70pik]]<br/>[[Aile ve Sosyal Hizmetler Bakanlığı|Aile, Çalışma ve Sosyal Hizmetler Bakanlığı]]
+|[[Dosya:Zehra-Zumrut-Selcuk.jpg|orta|100px]]
+|[[Zehra Zümrüt Selçuk]]
+! style="background-color:{{Siyasi parti renk|Bağımsız}}" |
+|[[Bağımsız siyasetçi|Bağımsız]]
+|10 Temmuz 2018
+|21 Nisan 2021
+|-
+| style="text-align:center;" |[[Dosya:T.C. Aile ve Sosyal Hizmetler Bakanlığı logo.svg|70x70pik]]<br/>[[Aile ve Sosyal Hizmetler Bakanlığı|Aile ve Sosyal Hizmetler Bakanı]]
+|[[Dosya:Derya_Yanik_(cropped).jpg|orta|100px]]
+|[[Derya Yanık]]
+! style="background-color:{{Siyasi parti renk|Adalet ve Kalkınma Partisi}}" |
+| rowspan="10" |[[Adalet ve Kalkınma Partisi]]
+|21 Nisan 2021
+| 4 Haziran 2023
+|-
+| style="text-align:center;" |[[Dosya:T.C._Çalışma_ve_Sosyal_Güvenlik_Bakanlığı_logo.svg|70x70pik]]<br/>[[Çalışma ve Sosyal Güvenlik Bakanlığı|Çalışma ve Sosyal Güvenlik Bakanı]]
+| [[Dosya:Vedat Bilgin in 2023 (cropped).png|orta|100px]]
+|[[Vedat Bilgin]]
+! style="background-color:{{Siyasi parti renk|Adalet ve Kalkınma Partisi}}" |
+|21 Nisan 2021
+| 4 Haziran 2023
+|-
+| style="text-align:center;" |[[Dosya:Çevre, Şehircilik ve İklim Değişikliği Bakanlığı logo.png|70x70pik]]<br/>[[Çevre, Şehircilik ve İklim Değişikliği Bakanlığı|Çevre, Şehircilik ve İklim Değişikliği Bakanı]]
+|[[Dosya:Visit_of_Murat_Kurum_to_the_European_Commission_(cropped).jpg|orta|100px]]
+|[[Murat Kurum]]
+! style="background-color:{{Siyasi parti renk|Adalet ve Kalkınma Partisi}}" |
+|10 Temmuz 2018
+| 4 Haziran 2023
+|-
+| style="text-align:center;" |[[Dosya:Republic of Türkiye Ministry of Foreign Affairs logo.svg|69x69pik]]<br/>[[Dışişleri Bakanlığı (Türkiye)|Dışişleri Bakanı]]
+|[[Dosya:Mevlut Cavusoglu 2022 (cropped).jpg|orta|100px]]
+|[[Mevlüt Çavuşoğlu]]
+! style="background-color:{{Siyasi parti renk|Adalet ve Kalkınma Partisi}}" |
+|24 Kasım 2015
+| 4 Haziran 2023
+|-
+| style="text-align:center;" |[[Dosya:Enerji_tabii_kaynaklar_bakanligi_logo.png|70x70pik]]<br/>[[Enerji ve Tabii Kaynaklar Bakanlığı|Enerji ve Tabii Kaynaklar Bakanı]]
+|[[Dosya:Fatih Donmez, Ministry of Energy and Natural Resources of Turkey.jpg|orta|100px]]
+|[[Fatih Dönmez]]
+! style="background-color:{{Siyasi parti renk|Adalet ve Kalkınma Partisi}}" |
+|10 Temmuz 2018
+| 4 Haziran 2023
+|-
+| style="text-align:center;" |[[Dosya:Gençlik_ve_Spor_Bakanlığı.svg|70x70pik]]<br/>[[Gençlik ve Spor Bakanlığı (Türkiye)|Gençlik ve Spor Bakanı]]
+|[[Dosya:Mehmet_Kasapoglu_Minister_of_Youth_and_Sports_(2022).jpg|orta|100px]]
+|[[Mehmet Kasapoğlu]]
+! style="background-color:{{Siyasi parti renk|Adalet ve Kalkınma Partisi}}" |
+|10 Temmuz 2018
+| 4 Haziran 2023
+|-
+| rowspan=3 style="text-align:center;" |[[Dosya:Hmb_logo.png|70x70pik]]<br/>[[Hazine ve Maliye Bakanlığı (Türkiye)|Hazine ve Maliye Bakanı]]
+|[[Dosya:Berat Albayrak.jpg|orta|100px]]
+|[[Berat Albayrak]]
+! style="background-color:{{Siyasi parti renk|Adalet ve Kalkınma Partisi}}" |
+|10 Temmuz 2018
+|9 Kasım 2020
+|-
+|[[Dosya:Lütfi Elvan (cropped).png|orta|100px]]
+|[[Lütfi Elvan]]
+! style="background-color:{{Siyasi parti renk|Adalet ve Kalkınma Partisi}}" |
+|10 Kasım 2020
+|2 Aralık 2021
+|-
+|[[Dosya:Nureddin Nebati in European Commission (cropped).jpg|orta|100px]]
+|[[Nureddin Nebati]]
+! style="background-color:{{Siyasi parti renk|Adalet ve Kalkınma Partisi}}" |
+|2 Aralık 2021
+| 4 Haziran 2023
+|-
+| style="text-align:center;" |[[Dosya:InteriorMinistryTR.png|70x70pik]]<br/>[[İçişleri Bakanlığı (Türkiye)|İçişleri Bakanı]]
+|[[Dosya:Süleyman_Soylu_in_Tehran_01.jpg|orta|100px]]
+|[[Süleyman Soylu]]
+! style="background-color:{{Siyasi parti renk|Adalet ve Kalkınma Partisi}}" |
+|31 Ağustos 2016
+| 4 Haziran 2023
+|-
+| style="text-align:center;" |[[Dosya:Ministry of Culture and Tourism (Turkey) logo.svg|70x70pik]]<br/>[[Kültür ve Turizm Bakanlığı (Türkiye)|Kültür ve Turizm Bakanı]]
+|[[Dosya:Mehmetersoy.jpg|orta|100px]]
+|[[Mehmet Nuri Ersoy]]
+! style="background-color:{{Siyasi parti renk|Bağımsız}}" |
+| rowspan="2" |[[Bağımsız siyasetçi|Bağımsız]]
+|10 Temmuz 2018
+| 4 Haziran 2023
+|-
+| rowspan=2 style="text-align:center;" |[[Dosya:Milli_Eğitim_Bakanlığı_Logo.svg|70x70pik]]<br/>[[Millî Eğitim Bakanlığı (Türkiye)|Millî Eğitim Bakanı]]
+|[[Dosya:Ziya Selçuk (cropped).png|orta|100px]]
+|[[Ziya Selçuk]]
+! style="background-color:{{Siyasi parti renk|Bağımsız}}" |
+|10 Temmuz 2018
+|6 Ağustos 2021
+|-
+|[[Dosya:Mahmut_Özer_(cropped).png|orta|100px]]
+|[[Mahmut Özer]]
+! style="background-color:{{Siyasi parti renk|Adalet ve Kalkınma Partisi}}" |
+| rowspan="2" |[[Adalet ve Kalkınma Partisi]]
+|6 Ağustos 2021
+| 4 Haziran 2023
+|-
+| style="text-align:center;" |[[Dosya:MSB-Logo.png|70x70pik]]<br/>[[Millî Savunma Bakanlığı (Türkiye)|Millî Savunma Bakanı]]
+|[[Dosya:Hulusi_Akar_(cropped,_2019).jpg|orta|100px]]
+|[[Hulusi Akar]]
+! style="background-color:{{Siyasi parti renk|Adalet ve Kalkınma Partisi}}" |
+|10 Temmuz 2018
+| 4 Haziran 2023
+|-
+| style="text-align:center;" |[[Dosya:Logo of Ministry of Health (Turkey).png|70x70pik]]<br/>[[Sağlık Bakanlığı (Türkiye)|Sağlık Bakanı]]
+|[[Dosya:Fahrettin_Koca_20200311_2.jpg|orta|100px]]
+|[[Fahrettin Koca]]
+! style="background-color:{{Siyasi parti renk|Bağımsız}}" |
+|[[Bağımsız siyasetçi|Bağımsız]]
+|10 Temmuz 2018
+| 4 Haziran 2023
+|-
+| style="text-align:center;" |[[Dosya:Industry and Technology logo TR.svg|70x70pik]]<br/>[[Sanayi ve Teknoloji Bakanlığı|Sanayi ve Teknoloji Bakanı]]
+|[[Dosya:Mustafa Varank 2022.jpg|orta|100px]]
+|[[Mustafa Varank]]
+! style="background-color:{{Siyasi parti renk|Adalet ve Kalkınma Partisi}}" |
+| rowspan="3" |[[Adalet ve Kalkınma Partisi]]
+|10 Temmuz 2018
+| 4 Haziran 2023
+|-
+| rowspan=2 style="text-align:center;" |[[Dosya:Tarım_ve_Orman_Bakanlığı_logo.svg|70x70pik]]<br/>[[Tarım ve Orman Bakanlığı|Tarım ve Orman Bakanı]]
+|[[Dosya:Bekir Pakdemirli (cropped).jpg|orta|100px]]
+|[[Bekir Pakdemirli]]
+! style="background-color:{{Siyasi parti renk|Adalet ve Kalkınma Partisi}}" |
+|10 Temmuz 2018
+|4 Mart 2022
+|-
+|[[Dosya:Vahit Kirişci (cropped).png|orta|100px]]
+|[[Vahit Kirişci]]
+! style="background-color:{{Siyasi parti renk|Adalet ve Kalkınma Partisi}}" |
+|4 Mart 2022
+| 4 Haziran 2023
+|-
+| rowspan=2 style="text-align:center;" |[[Dosya:Ticaret_Bakanlığı_logo.svg|70x70pik]]<br/>[[Ticaret Bakanlığı (Türkiye)|Ticaret Bakanı]]
+|[[Dosya:Handshake between Ruhsar Pekcan and Phil Hogan (cropped).jpg|orta|100px]]
+|[[Ruhsar Pekcan]]
+! style="background-color:{{Siyasi parti renk|Bağımsız}}" |
+|[[Bağımsız siyasetçi|Bağımsız]]
+|10 Temmuz 2018
+|21 Nisan 2021
+|-
+|[[Dosya:Visit_of_Mehmet_Muş,_Turkish_Miniser_for_Trade,_to_the_European_Commission_(2)_(cropped).jpg|orta|100px]]
+|[[Mehmet Muş]]
+! style="background-color:{{Siyasi parti renk|Adalet ve Kalkınma Partisi}}" |
+|[[Adalet ve Kalkınma Partisi]]
+|21 Nisan 2021
+| 4 Haziran 2023
+|-
+| rowspan=2 style="text-align:center;" |[[Dosya:Türkiye_Cumhuriyeti_Ulaştırma,_Denizcilik_ve_Haberleşme_Bakanlığı_logo.png|70x70pik]]<br/>[[Ulaştırma ve Altyapı Bakanlığı|Ulaştırma ve Altyapı Bakanı]]
+|[[Dosya:Mehmet Cahit Turhan (cropped).jpg|orta|132x132pik]]
+|[[Mehmet Cahit Turhan]]
+! style="background-color:{{Siyasi parti renk|Bağımsız}}" |
+|[[Bağımsız siyasetçi|Bağımsız]]
+|10 Temmuz 2018
+|28 Mart 2020
+|-
+|[[Dosya:Ilham_Aliyev_received_delegation_led_by_Turkish_minister_of_transport_and_infrastructure,_May_2021_02_(cropped).jpg|orta|100px]]
+|[[Adil Karaismailoğlu]]
+! style="background-color:{{Siyasi parti renk|Adalet ve Kalkınma Partisi}}" |
+|[[Adalet ve Kalkınma Partisi]]
+|28 Mart 2020
+| 4 Haziran 2023
+|}
+
+== Not listesi ==
+{{not listesi}}
+
+== Kaynakça ==
+{{Kaynakça}}{{Türkiye hükûmetleri}}{{T.C. 66. Hükûmet}}{{Recep Tayyip Erdoğan}}
+
+[[Kategori:2018'de Türkiye'de kurulan oluşumlar]]
+[[Kategori:66. Hükûmet - IV. Erdoğan Hükûmeti]]
+[[Kategori:Recep Tayyip Erdoğan hükûmetleri]]
+[[Kategori:2023'te Türkiye'de feshedilmiş oluşumlar]]
