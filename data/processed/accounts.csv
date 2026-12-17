@@ -41,7 +41,7 @@ id,name,screen_name,created_at,sn,Full Name,party,role,district,alliance,elected
 1000992011451760643,Semra Güzel,semraguzelhdp,2018-05-28 06:47:47,semraguzelhdp,Semra GÜZEL,HDP,district_politician,Diyarbakır,Emek ve Özgürlük,False,4.958247775496235
 3156559966,Fahrettin Oğuz TOR,oguz_tor,2015-04-11 14:15:48,oguz_tor,Fahrettin Oğuz Tor,MHP,district_politician,Kahramanmaraş,Cumhur,False,8.087611225188228
 3150686573,Hasan Özyer,hasanozyercom,2015-04-09 07:19:23,hasanozyercom,Hasan Özyer,AKP,district_politician,Muğla,Cumhur,False,8.093086926762492
-1487168742,Y. Tuğrul TÜRKEŞ,TugrulTurkes,2013-06-06 08:09:56,tugrulturkes,Yıldırım Tuğrul TÜRKEŞ,AKP,district_politician,Ankara,Cumhur,False,9.932922655715263
+1487168742,Y. Tuğrul TÜRKEŞ,TugrulTurkes,2013-06-06 08:09:56,tugrulturkes,Yıldırım Tuğrul TÜRKEŞ,AKP,district_politician,Ankara,Cumhur,True,9.932922655715263
 256512810,Cemil YAMAN,cemil_yaman,2011-02-23 13:58:15,cemil_yaman,Cemil YAMAN,AKP,district_politician,Kocaeli,Cumhur,True,12.216290212183436
 153387781,Mutlu Aydemir 🇹🇷,mutlaydemir,2010-06-08 12:23:18,mutlaydemir,Pakize Mutlu AYDEMİR,AKP,district_politician,Balıkesir,Cumhur,False,12.928131416837783
 172048868,Ali Sarıkaya,Aliskaya,2010-07-28 20:01:43,aliskaya,Durmuş Ali Sarıkaya,AKP,district_politician,İstanbul,Cumhur,False,12.791238877481177
@@ -84,7 +84,7 @@ id,name,screen_name,created_at,sn,Full Name,party,role,district,alliance,elected
 3071570176,Arzu ERDEM 🇹🇷🇹🇷🇹🇷,arzuerdemDB,2015-03-05 03:58:29,arzuerdemdb,Arzu ERDEM,MHP,district_politician,İstanbul,Cumhur,False,8.188911704312115
 260706834,Feyzullah KIYIKLIK,f_kiyiklik,2011-03-04 12:33:42,f_kiyiklik,Feyzullah Kıyıklık,AKP,district_politician,İstanbul,Cumhur,False,12.191649555099247
 439274548,Süleyman Karaman🇹🇷⚡,SuleymanKrmn,2011-12-17 15:39:36,suleymankrmn,Süleyman KARAMAN,AKP,district_politician,Erzincan,Cumhur,True,11.403148528405202
-3105614560,Saruhan Oluç,SaruhanOluc,2015-03-22 19:28:09,saruhanoluc,Hakkı Saruhan Oluç,HDP,party_executive,,Emek ve Özgürlük,True,8.14236824093087
+3105614560,Saruhan Oluç,SaruhanOluc,2015-03-22 19:28:09,saruhanoluc,Hakkı Saruhan Oluç,HDP,party_executive,,Emek ve Özgürlük,False,8.14236824093087
 1031445982574198784,Dr. Hayati Arkaz,ArkazHayati,2018-08-20 07:41:00,arkazhayati,Hayati ARKAZ,MHP,district_politician,İstanbul,Cumhur,False,4.728268309377139
 1004082405785907201,Zeynel Özen,zeynelozenhdp,2018-06-05 19:27:55,zeynelozenhdp,Zeynel ÖZEN,HDP,district_politician,İstanbul,Emek ve Özgürlük,False,4.936344969199179
 960625829100343303,Gökçe Gökçen,GokceGokcen_,2018-02-05 21:27:00,gokcegokcen_,Gökçe Gökçen,CHP,party_executive,,Millet,True,5.2648870636550305
@@ -124,7 +124,7 @@ id,name,screen_name,created_at,sn,Full Name,party,role,district,alliance,elected
 1662998840,Av. Emine Yavuz Gözgeç,Emine_Gozgec16,2013-08-11 16:56:00,emine_gozgec16,Emine YAVUZ GÖZGEÇ,AKP,district_politician,Bursa,Cumhur,True,9.752224503764545
 3037304259,Mehmet Akif YILMAZ,makif_yilmaz,2015-02-14 18:45:05,makif_yilmaz,,,,,,True,8.240930869267626
 1000095743103897600,İrfan Kartal 🟢,irfankartal_65,2018-05-25 19:26:20,irfankartal_65,İrfan KARTAL,AKP,district_politician,Van,Cumhur,False,4.9664613278576315
-405513581,E. Semih Yalçın,E_SemihYalcin,2011-11-05 12:24:49,e_semihyalcin,Edip Semih Yalçın,MHP,party_executive,,Cumhur,False,11.51813826146475
+405513581,E. Semih Yalçın,E_SemihYalcin,2011-11-05 12:24:49,e_semihyalcin,Edip Semih Yalçın,MHP,party_executive,,Cumhur,True,11.51813826146475
 370646154,Teoman Sancar,teomansancar20,2011-09-09 11:40:38,teomansancar20,Haşim Teoman SANCAR,BAĞIMSIZ,district_politician,Denizli,,False,11.67419575633128
 623808235,🇹🇷Prof. Dr. Ruhi ERSOY,ersoyruhi,2012-07-01 14:44:23,ersoyruhi,Ruhi Ersoy,MHP,district_politician,Osmaniye,Cumhur,False,10.863791923340179
 869325224,Serdal KUYUCUOĞLU,skuyucuoglu33,2012-10-09 06:15:58,skuyucuoglu33,Serdal Kuyucuoğlu,CHP,district_politician,Mersin,Millet,False,10.590006844626968
@@ -135,7 +135,7 @@ id,name,screen_name,created_at,sn,Full Name,party,role,district,alliance,elected
 878455824,Vatan Partisi,Vatan_Partisi,2012-10-13 18:55:32,vatan_partisi,,,,,,False,10.57905544147844
 511055428,Ünal Çeviköz,UnalCevikoz,2012-03-01 23:49:00,unalcevikoz,Ahmet Ünal ÇEVİKÖZ,CHP,district_politician,İstanbul,Millet,False,11.197809719370294
 425819395,Bekir  Bozdağ,bybekirbozdag,2011-12-01 13:33:27,bybekirbozdag,Bekir BOZDAĞ,AKP,district_politician,Yozgat,Cumhur,True,11.446954140999315
-201420159,Çiğdem ERDOĞAN ATABEK,cigdematabek,2010-10-11 20:25:57,cigdematabek,Çiğdem ERDOĞAN ATABEK,AKP,district_politician,Sakarya,Cumhur,False,12.58590006844627
+201420159,Çiğdem ERDOĞAN ATABEK,cigdematabek,2010-10-11 20:25:57,cigdematabek,Çiğdem ERDOĞAN ATABEK,AKP,district_politician,Sakarya,Cumhur,True,12.58590006844627
 1479049381,Deniz Depboylu,DenizDepboylu,2013-06-03 06:47:54,denizdepboylu,Deniz Depboylu,MHP,district_politician,Aydın,Cumhur,False,9.94113620807666
 3439001950,Faruk Özlü,Dr_Faruk_Ozlu,2015-08-25 09:08:16,dr_faruk_ozlu,Faruk Özlü,AKP,district_politician,Düzce,Cumhur,False,7.715263518138261
 858032418,Hüseyin Yayman🇹🇷,HuseyinYayman,2012-10-02 13:16:50,huseyinyayman,Hüseyin YAYMAN,AKP,district_politician,Hatay,Cumhur,True,10.609171800136892
@@ -457,7 +457,7 @@ id,name,screen_name,created_at,sn,Full Name,party,role,district,alliance,elected
 3043691250,Murat BAKAN,CHPMuratBakan,2015-02-26 14:42:57,chpmuratbakan,Murat BAKAN,CHP,district_politician,İzmir,Millet,True,8.208076659822039
 201274084,Ali ŞAHİN,AliSahin501,2010-10-11 13:58:25,alisahin501,Ali ŞAHİN,AKP,district_politician,Gaziantep,Cumhur,True,12.58590006844627
 145941531,Dr.Betül Sayan Kaya 🇹🇷,drbetulsayan,2010-05-20 07:11:58,drbetulsayan,Fatma Betül SAYAN KAYA,AKP,district_politician,İstanbul,Cumhur,False,12.980150581793293
-1060502095990796289,Muhammed Levent BÜLBÜL,M_Levent_Bulbul,2018-11-08 11:59:37,m_levent_bulbul,Muhammed Levent BÜLBÜL,MHP,district_politician,Sakarya,Cumhur,True,4.509240246406571
+1060502095990796289,Muhammed Levent BÜLBÜL,M_Levent_Bulbul,2018-11-08 11:59:37,m_levent_bulbul,Muhammed Levent BÜLBÜL,MHP,district_politician,Sakarya,Cumhur,False,4.509240246406571
 419654154,Ünal DEMİRTAŞ,AvUnaldemirtas,2011-11-23 16:30:54,avunaldemirtas,Ünal DEMİRTAŞ,CHP,district_politician,Zonguldak,Millet,False,11.468856947296372
 161208090,Canan Kalsın,canankalsin,2010-06-30 07:32:48,canankalsin,Canan KALSIN,AKP,district_politician,İstanbul,Cumhur,False,12.867898699520875
 2176899007,Selahattin BEYRİBEY,ysbeyribey,2013-11-05 22:10:45,ysbeyribey,Yusuf Selahattin Beyribey,AKP,district_politician,Kars,Cumhur,False,9.516769336071183
@@ -681,7 +681,7 @@ id,name,screen_name,created_at,sn,Full Name,party,role,district,alliance,elected
 908343776107794433,Orhan Miroğlu,OrhanMiroglu,2017-09-14 14:56:47,orhanmiroglu,Orhan Miroğlu,AKP,district_politician,Mardin,Cumhur,False,5.6591375770020536
 1545452335,Dr. Halil ÖZCAN,halilozcan63,2013-06-25 10:59:59,halilozcan63,Halil ÖZCAN,AKP,district_politician,Şanlıurfa,Cumhur,False,9.880903490759753
 524102272,Ayhan Barut,AyhanBarut01,2012-03-14 07:17:11,ayhanbarut01,Ayhan BARUT,CHP,district_politician,Adana,Millet,True,11.162217659137577
-2329656465,M. Salim ENSARİOĞLU,SalimEnsarioglu,2014-02-07 07:40:23,salimensarioglu,Mehmet Salim Ensarioğlu,IYI,party_executive,,Millet,False,9.259411362080767
+2329656465,M. Salim ENSARİOĞLU,SalimEnsarioglu,2014-02-07 07:40:23,salimensarioglu,Mehmet Salim Ensarioğlu,IYI,party_executive,,Millet,True,9.259411362080767
 283709733,Vedat Demiröz,vedatdemiroz,2011-04-17 21:22:45,vedatdemiroz,Vedat Demiröz,AKP,district_politician,Mali ve İdari İşler Bakanı,Cumhur,False,12.071184120465434
 743680434,Cavit Arı,Mv_CavitAri,2012-08-07 20:29:50,mv_cavitari,Cavit ARI,CHP,district_politician,Antalya,Millet,True,10.76249144421629
 2164881932,Dr. Ravza KAVAKCI KAN 🇹🇷,RavzaKavakci,2013-10-30 14:28:00,ravzakavakci,Ravza KAVAKCI KAN,AKP,district_politician,İstanbul,Cumhur,False,9.533196440793978
@@ -842,7 +842,7 @@ id,name,screen_name,created_at,sn,Full Name,party,role,district,alliance,elected
 541024754,İsmail Kahraman,ikahramanbv,2012-03-30 18:19:54,ikahramanbv,İsmail Kahraman,AKP,district_politician,İstanbul (I),Cumhur,False,11.118412046543463
 2161985859,Mustafa Yel🇹🇷,MustafaYel59,2013-10-31 15:33:56,mustafayel59,Mustafa YEL,AKP,district_politician,Tekirdağ,Cumhur,False,9.530458590006845
 3179706743,Şenal Sarıhan,senalsarihanchp,2015-04-18 14:50:11,senalsarihanchp,Şenal Sarıhan,CHP,district_politician,Ankara,Millet,False,8.068446269678303
-1445709277,Ziya Altunyaldız,ZiyaAltunyaldiz,2013-05-21 07:21:39,ziyaaltunyaldiz,Ziya ALTUNYALDIZ,AKP,district_politician,Konya,Cumhur,True,9.976728268309378
+1445709277,Ziya Altunyaldız,ZiyaAltunyaldiz,2013-05-21 07:21:39,ziyaaltunyaldiz,Ziya ALTUNYALDIZ,AKP,district_politician,Konya,Cumhur,False,9.976728268309378
 1067402047333515270,Şevin Coşkun,sevincoskun_,2018-11-27 12:57:34,sevincoskun_,Şevin COŞKUN,HDP,district_politician,Muş,Emek ve Özgürlük,False,4.457221081451061
 3710390297,Av. Yusuf Beyazıt,yusufbeyazit60,2015-09-19 20:08:24,yusufbeyazit60,Yusuf BEYAZIT,AKP,district_politician,Tokat,Cumhur,True,7.646817248459959
 3078236158,Kazım Arslan,kazimarslan20,2015-03-07 21:57:13,kazimarslan20,Kazım ARSLAN,CHP,district_politician,Denizli,Millet,False,8.183436002737851
@@ -911,7 +911,7 @@ id,name,screen_name,created_at,sn,Full Name,party,role,district,alliance,elected
 243716292,Ayhan EREL,avukatayhanerel,2011-01-27 17:17:04,avukatayhanerel,Ayhan EREL,IYI,district_politician,Aksaray,Millet,False,12.290212183436003
 422861505,Ekrem İmamoğlu,ekrem_imamoglu,2011-11-27 19:45:16,ekrem_imamoglu,Ekrem İMAMOĞLU,CHP,other_politician,,Millet,False,11.457905544147843
 473896369,Av. Yusuf Başer,avyusufbaser,2012-01-25 12:55:54,avyusufbaser,Yusuf BAŞER,AKP,district_politician,Yozgat,Cumhur,False,11.29637234770705
-65907753,Sera Kadıgil,serakadigil,2009-08-15 14:33:27,serakadigil,Saliha Sera KADIGİL SÜTLÜ,TİP,district_politician,İstanbul,Emek ve Özgürlük,True,13.741273100616016
+65907753,Sera Kadıgil,serakadigil,2009-08-15 14:33:27,serakadigil,Saliha Sera KADIGİL SÜTLÜ,TİP,district_politician,İstanbul,Emek ve Özgürlük,False,13.741273100616016
 2265694872,Ahmet TAN 🇹🇷,ahmettan43,2013-12-28 10:10:14,ahmettan43,Ahmet TAN,AKP,district_politician,Kütahya,Cumhur,False,9.371663244353183
 1045628150,Süleyman Girgin,sgirgin48tbmm,2012-12-29 18:25:26,sgirgin48tbmm,Süleyman GİRGİN,CHP,district_politician,Muğla,Millet,False,10.368240930869268
 2726705524,Gülizar Biçer Karaca,GulizarBicer,2014-07-27 20:16:55,gulizarbicer,Gülizar Biçer Karaca,CHP,party_executive,,Millet,True,8.793976728268309
@@ -1387,7 +1387,7 @@ id,name,screen_name,created_at,sn,Full Name,party,role,district,alliance,elected
 1326153200492220416,Prof. Dr. Özlem Güzey,ProfGuzey,2020-11-10 13:22:29,profguzey,Özlem Güzey Kocataş,MEMLEKET,other_politician,,Other,False,2.5023956194387407
 424893128,,sputnik_TR,2011-11-30 09:15:05,sputnik_tr,Sputnik Türkiye,,media,,,False,11.449691991786448
 727160473423106049,Ali Uçak,aliucakTR,2016-05-02 15:39:01,aliucaktr,,,,,,False,7.028062970568104
-3386194335,Mustafa Cihan Paçacı,mcihanpacaci,2015-07-21 19:21:37,mcihanpacaci,,,,,,False,7.811088295687885
+3386194335,Mustafa Cihan Paçacı,mcihanpacaci,2015-07-21 19:21:37,mcihanpacaci,,,,,,True,7.811088295687885
 493286469,Şükrü KIRBOĞA,sukrukirboga,2012-02-15 16:56:04,sukrukirboga,,,,,,False,11.238877481177276
 299518284,Elif Bulut,ElifBulutt,2011-05-16 07:07:43,elifbulutt,,,,,,False,11.991786447638603
 1000650710009176064,Fatih Süleyman Denizolgun,fsdenizolgun,2018-05-27 08:11:35,fsdenizolgun,,,,,,False,4.960985626283367
@@ -1461,7 +1461,7 @@ id,name,screen_name,created_at,sn,Full Name,party,role,district,alliance,elected
 1242067947796996098,Harun Özgür Yıldızlı,harunyildizli1,2020-03-23 12:37:45,harunyildizli1,,,,,,True,3.137577002053388
 1558631016,Özgür Erdem İncesu,oeincesu,2013-06-30 18:35:03,oeincesu,,,,,,True,9.867214236824093
 1098691179300962304,Kayhan TÜRKMENOĞLU,K_Turkmenoglu_V,2019-02-21 21:09:24,k_turkmenoglu_v,,,,,,True,4.2217659137577
-38841226,Cengiz Çandar,CengizCandar,2009-05-09 11:58:08,cengizcandar,,,,,,True,14.009582477754963
+38841226,Cengiz Çandar,CengizCandar,2009-05-09 11:58:08,cengizcandar,,,,,,False,14.009582477754963
 1645149807332282370,İskender Bayhan,iskenderbayhn,2023-04-09 19:41:06,iskenderbayhn,,,,,,True,0.09308692676249145
 1652599852797231104,Ali Yüksel,mvaliyuksel42,2023-04-30 09:05:00,mvaliyuksel42,,,,,,True,0.03559206023271732
 193875975,Büşra Paker 🇹🇷,busrapaker,2010-09-22 21:37:23,busrapaker,,,,,,True,12.63791923340178
@@ -1469,7 +1469,7 @@ id,name,screen_name,created_at,sn,Full Name,party,role,district,alliance,elected
 1593892822842855424,Hulusi AKAR Medya,hulusiakarmedya,2022-11-19 09:04:04,hulusiakarmedya,,,,,,False,0.4791238877481177
 200070486,Hilmi DURGUN,hlmdrgn,2010-10-08 11:22:21,hlmdrgn,,,,,,True,12.594113620807667
 1194867739,Seda Sarıbaş,SedaSaribas09,2013-02-18 20:46:15,sedasaribas09,,,,,,True,10.22861054072553
-321221469,ayşegül doğan,aysegul__dogan,2011-06-21 06:35:22,aysegul__dogan,,,,,,True,11.893223819301848
+321221469,ayşegül doğan,aysegul__dogan,2011-06-21 06:35:22,aysegul__dogan,,,,,,False,11.893223819301848
 2931883570,Mehmet Eyup Özkeçeci,EyupOzkececi,2014-12-19 11:03:35,eyupozkececi,,,,,,True,8.396988364134154
 359881735,Birol AYDIN,birolaydinSP,2011-08-22 09:58:21,birolaydinsp,,,,,,True,11.723477070499658
 1043308405,Serap Ekmekci,serap_ekmekci,2012-12-28 22:34:17,serap_ekmekci,,,,,,False,10.3709787816564
@@ -1588,7 +1588,7 @@ id,name,screen_name,created_at,sn,Full Name,party,role,district,alliance,elected
 156167582,Av.Fatma Öncü,avfatmaoncu,2010-06-16 05:34:19,avfatmaoncu,,,,,,False,12.906228610540726
 1237512022780248064,Dr.Medeni YILMAZ,drmedeniyilmaz,2020-03-10 22:54:03,drmedeniyilmaz,,,,,,False,3.1731690622861053
 1269241291,KAYIHAN PALA,KAYIHANPALA,2013-03-15 08:53:54,kayihanpala,,,,,,True,10.160164271047227
-834833095,Buğra Kavuncu,SBugraKavuncu,2012-09-20 05:22:13,sbugrakavuncu,,,,,,True,10.642026009582478
+834833095,Buğra Kavuncu,SBugraKavuncu,2012-09-20 05:22:13,sbugrakavuncu,,,,,,False,10.642026009582478
 1648278760636989440,Ali TEMÜR,mvalitemur,2023-04-18 10:54:41,mvalitemur,,,,,,True,0.06844626967830253
 399683395,Tahsin Ocaklı,tahsinocakli,2011-10-27 21:43:38,tahsinocakli,,,,,,True,11.542778918548938
 1025685603806064640,Hakan AKSU 🇹🇷,hakanaksu58,2018-08-04 10:11:19,hakanaksu58,,,,,,True,4.772073921971253
@@ -1624,7 +1624,7 @@ id,name,screen_name,created_at,sn,Full Name,party,role,district,alliance,elected
 729279714,Sadettin HÜLAGÜ,ProfDrHulagu,2012-07-31 21:26:36,profdrhulagu,,,,,,True,10.781656399726215
 1569062767,Dr.Murat Cahid CINGI,MuratCahidCINGI,2013-07-04 20:48:10,muratcahidcingi,,,,,,False,9.856262833675565
 285740231,Okan Konuralp,okonuralp,2011-04-21 18:04:50,okonuralp,,,,,,True,12.060232717316905
-97668667,Hikmet Yalım Halıcı,yalimhalici,2009-12-18 13:42:12,yalimhalici,,,,,,False,13.399041752224504
+97668667,Hikmet Yalım Halıcı,yalimhalici,2009-12-18 13:42:12,yalimhalici,,,,,,True,13.399041752224504
 880040366304616448,Nermin Yıldırım Kara,nerminyldrmkara,2017-06-28 12:29:08,nerminyldrmkara,,,,,,True,5.8726899383983575
 1391501395086528512,Cantürk Alagöz,canturkalagoz,2021-05-09 21:12:51,canturkalagoz,,,,,,True,2.0095824777549622
 2986066923,Yıldız Konal Süslü,y_konal,2015-01-19 17:52:25,y_konal,,,,,,True,8.31211498973306
@@ -1652,7 +1652,7 @@ id,name,screen_name,created_at,sn,Full Name,party,role,district,alliance,elected
 371801663,Faruk Aytek,farukaytek,2011-09-11 15:00:29,farukaytek,,,,,,True,11.668720054757015
 837447726,Servet Mullaoğlu,MullaogluServet,2012-09-21 10:08:04,mullaogluservet,,,,,,True,10.639288158795345
 1399652248775540738,Av. Hakan Şeref OLGUN,hakanolgun03,2021-06-01 09:01:28,hakanolgun03,,,,,,False,1.946611909650924
-999758732283260929,Kezban Konukçu,KezbanKonukcu,2018-05-24 21:07:11,kezbankonukcu,,,,,,True,4.969199178644764
+999758732283260929,Kezban Konukçu,KezbanKonukcu,2018-05-24 21:07:11,kezbankonukcu,,,,,,False,4.969199178644764
 3288798964,Arslan Tatar,TatarArslan,2015-05-18 17:48:37,tatararslan,,,,,,True,7.98631074606434
 2311678471,Heval Bozdağ,hevalbozdag,2014-01-26 11:12:03,hevalbozdag,,,,,,True,9.292265571526352
 1093469202885816322,Vezir Parlak,vezirparlak,2019-02-07 11:19:08,vezirparlak,,,,,,False,4.26009582477755
@@ -1723,7 +1723,7 @@ id,name,screen_name,created_at,sn,Full Name,party,role,district,alliance,elected
 892303920994844673,Nail Çiler,nail_ciler,2017-08-01 08:40:07,nail_ciler,,,,,,True,5.779603011635865
 704720958,Yücel Arzen,YucelArzen,2012-07-19 09:23:00,yucelarzen,,,,,,False,10.8145106091718
 1662374751950499841,Dr. Hasan Arslan,MvDrHasanArslan,2023-05-27 08:27:02,mvdrhasanarslan,,,,,,False,-0.038329911019849415
-382263846,can atalay,CanAtalay1,2011-09-29 19:27:54,canatalay1,,,,,,True,11.619438740588638
+382263846,can atalay,CanAtalay1,2011-09-29 19:27:54,canatalay1,,,,,,False,11.619438740588638
 512358651,Orhan Ateş,orhan_ate,2012-03-02 19:21:03,orhan_ate,,,,,,True,11.195071868583161
 1341771205406318598,Mustafa Kaplan 🇹🇷,MKaplan71,2020-12-23 15:42:52,mkaplan71,,,,,,True,2.3846680355920604
 711579469715271680,İrfan Çelikaslan,irfancelikaslan,2016-03-20 15:45:40,irfancelikaslan,,,,,,True,7.145790554414784
@@ -1752,7 +1752,7 @@ id,name,screen_name,created_at,sn,Full Name,party,role,district,alliance,elected
 743749776362004480,Sümeyye Boz,SumeyyeBoz_,2016-06-17 10:18:59,sumeyyeboz_,,,,,,True,6.9021218343600275
 1230800172902383617,Gülderen Varli,gulderenvarli,2020-02-21 10:23:38,gulderenvarli,,,,,,True,3.2224503764544834
 96618941,Av.İbrahim EYYÜPOĞLU,ibrahimeyyupogl,2009-12-13 20:26:07,ibrahimeyyupogl,,,,,,False,13.412731006160165
-1643220557809213440,Abdulkadir Emin Önen,AEminOnenOfis,2023-04-04 11:55:21,aeminonenofis,,,,,,False,0.10677618069815195
+1643220557809213440,Abdulkadir Emin Önen,AEminOnenOfis,2023-04-04 11:55:21,aeminonenofis,,,,,,True,0.10677618069815195
 1641098301486317569,Tahsin Becan,tahsinbecan,2023-03-29 15:22:01,tahsinbecan,,,,,,True,0.12320328542094455
 1145382011596660736,Prof. Dr. Erol Keleş,Keleserol2323,2019-06-30 17:22:06,keleserol2323,,,,,,False,3.868583162217659
 750678211353317376,Mevlüt Kurt 🇹🇷,avmevlutkurt1,2016-07-06 13:10:07,avmevlutkurt1,,,,,,True,6.850102669404517
