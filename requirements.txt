@@ -6,3 +6,4 @@ jupyter
 nbformat
 statsmodels>=0.14
 scikit-posthocs>=0.9
+scikit-learn>=1.3
