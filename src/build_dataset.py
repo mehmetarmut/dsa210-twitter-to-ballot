@@ -121,7 +121,7 @@ def main():
 
     # split by year so each file stays small enough for GitHub's web uploader
     for year, part in daily.groupby(daily["date"].dt.year):
-        part.to_csv(OUT / f"daily_panel_{year}.csv.gz", index=False, compression="gzip")
+        part.to_csv(OUT / f"daily_panel_{year}.csv.gz", index=False, compression={"method": "gzip", "mtime": 0})
     accounts.to_csv(OUT / "accounts.csv", index=False)
     feats.reset_index().to_csv(OUT / "account_features.csv", index=False)
     print(f"daily rows: {len(daily):,} | accounts: {len(accounts):,} | "
